@@ -1,0 +1,111 @@
+{
+ "category": "astro-ph.CO",
+ "fetched_utc": "2026-12-05T18:35:43.573688+00:00",
+ "listing_header": "Reconstructed listing for Thursday, 19 November 2026 (estimated)",
+ "n_new": 11,
+ "papers": [
+  {
+   "id": "2611.23371",
+   "title": "Seeing through the fog: astrophysical priors and the evidence for new physics in pulsar timing arrays",
+   "authors": "Torsten Bringmann, Chris Gordon, Carlo Tasillo",
+   "subjects": "astro-ph.CO; astro-ph.GA; hep-ph",
+   "abstract": "Pulsar timing arrays (PTAs) have found evidence for a gravitational wave background at nHz frequencies. Inspiralling supermassive black hole binaries (SMBHBs) likely contribute to at least part of the signal, but there may be additional cosmological sources from new physics in the early universe. Disentangling the two is complicated by the prohibitively slow modelling of SMBHB spectra based on realistic population models. Here we introduce binaryfog, a surrogate of up-to-date population models also used by the NANOGrav collaboration, that returns the statistical distribution of bent spectra $\\mathcal{O}(10^6)$ faster than direct computation. We use binaryfog to profile over the six astrophysical parameters in fits of four extensively discussed new-physics models: a dark sector phase transition, cosmic superstrings, inflationary gravitational waves, and domain walls. Compared to the widely adopted power-law description of the SMBHB background, the preference for a phase transition drops from $2.8σ$ to $1.5σ$. The other three models follow a similar pattern. We also recommend updated astrophysical priors based on galaxy surveys published since 2014, which for current PTA data still only give a marginal preference of $1.7σ$ for a phase transition. An interpretation of the signal in terms of SMBHBs alone favours binaries that merge within about $2\\,$Gyr after their host galaxies have merged, requiring an efficient mechanism to overcome the final parsec of separation. If binaries need longer than about $6.5\\,$Gyr to merge, the preference for a phase transition exceeds $3σ$ under our recommended updated prior set. binaryfog can help resolve these questions, as it allows users to study the impact of updated astrophysical priors and a realistic SMBHB population model on new-physics searches with PTAs.",
+   "submitted_utc": "2026-11-17T19:00:01+00:00",
+   "estimated_listing_date": "2026-11-19"
+  },
+  {
+   "id": "2611.23580",
+   "title": "Fuzzy Dark Matter as a diffractive barrier: Wave-optics Signatures of Ultralight Fields on Lensed Gravitational Waves",
+   "authors": "Manish Tamta, Han Gil Choi, Diego Blas, Miguel Zumalacárregui",
+   "subjects": "astro-ph.CO; gr-qc; hep-ph",
+   "abstract": "Gravitational waves (GWs) propagate through the universe from sources at high redshift, experiencing the gravitational fields of the intervening matter distribution. Halos composed of ultralight dark matter (ULDM) contain strong density fluctuations, reflecting the interference pattern in the field distribution of the ultralight bosons. In the wave-optics regime, ULDM fluctuations act as a diffractive grating, imprinting frequency-dependent modulations of GWs, in addition to magnification and other gravitational lensing effects. Since lensing depends on the projected surface density, we derive its approximate probability distribution and show how it departs from a Gaussian distribution depending on the halo profile and coherence length. We then quantify how the GW diffraction signatures produced by the granules depend on macroimage magnification and parity. The ULDM interference network imprints stochastic diffraction fluctuations at the $O(1)\\%$ level on GWs moderately lensed by the host when the Fresnel scale is comparable to the granule coherence length $r_F(f)\\sim\\ell_c$. These fluctuations can be enhanced to $\\gtrsim10\\%$ when the host macroimage forms near the critical curve or for Type II macroimages. For massive black hole binaries observed by LISA, the diffraction signature can be detectable around the ULDM particle mass $m_φ\\sim10^{-21}$ eV, providing either a smoking-gun signature of ULDM or new constraints on $m_φ$.",
+   "submitted_utc": "2026-11-17T22:27:36+00:00",
+   "estimated_listing_date": "2026-11-19"
+  },
+  {
+   "id": "2611.23906",
+   "title": "Inverse Reconstruction of Two-Field Potentials for a DESI-Motivated Phantom-Divide Transition",
+   "authors": "Tonghua Liu, Xiaolei Li, Marek Biesiada, Tian-Nuo Li, Jun-Qian Jiang, Arman Shafieloo, Xin Zhang",
+   "subjects": "astro-ph.CO",
+   "abstract": "A phantom-divide transition favored by recent cosmological observations poses an inverse problem: which field potentials realize the inferred expansion history, and what features are uniquely fixed by it? We reconstruct local potentials for a canonical-phantom scalar pair with standard matter and radiation, targeting Metastable Emergent Dark Energy histories constrained by CMB, DESI BAO, and Type Ia supernova data. The coupled-field Friedmann evolution reproduces the target background to numerical accuracy across the transition, with regular perturbations through the crossing. At the phantom divide, the transition slope sets a dimensionless potential-energy release rate insensitive to the partition of kinetic energy. We identify local potential deformations that preserve both background expansion and linear dynamics. This construction gives a classical field realization of the inferred transition and disentangles observationally fixed energy balances from interaction terms requiring additional theoretical input.",
+   "submitted_utc": "2026-11-18T05:59:28+00:00",
+   "estimated_listing_date": "2026-11-19"
+  },
+  {
+   "id": "2611.24281",
+   "title": "Reconstructing the mass-redshift distribution of supermassive black holes using multiband gravitational-wave observations",
+   "authors": "Alorika Kar, Souvik Jana, Enrico Barausse, Parameswaran Ajith",
+   "subjects": "astro-ph.CO; astro-ph.GA; gr-qc",
+   "abstract": "The formation and evolution of supermassive black holes (SMBHs) remain major open questions in astrophysics. Astrophysical models of SMBHs invoke black-hole (BH) seeds formed at high redshift, which subsequently grow through gas accretion and mergers. Although observations of high-redshift quasars and active galactic nuclei constrain these scenarios, the mechanisms governing SMBH formation and growth remain uncertain. Future gravitational-wave (GW) observations across the millihertz, decihertz, and audio-frequency bands will provide a complementary and direct probe of SMBH assembly by tracing their merger history. We investigate the extent to which multiband GW observations can reconstruct the mass-redshift distribution of these mergers. We simulate populations of BH mergers predicted by different astrophysical models and identify those observable by the millihertz detector LISA, the decihertz detector LGWA, and next-generation ground-based detectors operating in the audio-frequency band. We reconstruct the mass-redshift distribution of these mergers using the nonparametric inference code FIGARO. We find that combining observations across frequency bands substantially improves the reconstruction for the light-seed models considered here, whose merger populations span broad ranges of mass and redshift. In contrast, for the heavy-seed models considered here, LISA alone recovers most of the accessible mass-redshift distribution, with little additional improvement from the multiband network.",
+   "submitted_utc": "2026-11-18T11:56:57+00:00",
+   "estimated_listing_date": "2026-11-19"
+  },
+  {
+   "id": "2611.24542",
+   "title": "Interpretable attention-based neural posterior estimation for fast radio burst cosmology",
+   "authors": "Tian-Yang Sun, Ji-Guo Zhang, Wan-Peng Sun, Jing-Fei Zhang, Xin Zhang",
+   "subjects": "astro-ph.CO; astro-ph.HE",
+   "abstract": "Fast radio bursts (FRBs) probe the integrated free-electron density along extragalactic sightlines and can be used to study late-time cosmic evolution. Conventional Bayesian analyses require repeated evaluations of computationally expensive likelihoods, making inference increasingly challenging as FRB catalogs grow. In this work, we develop an interpretable attention-based neural posterior estimator (AttNPE) for rapid posterior inference of the physical parameters from FRB catalogs with measured redshifts. The attention encoder compresses the catalog into a low-dimensional representation, and a conditional masked autoregressive flow maps samples from a base distribution to the seven-dimensional posterior. AttNPE yields posterior distributions in close agreement with Markov chain Monte Carlo (MCMC), recovering the parameter correlations in both simulated and observed FRB catalogs. For the observed catalog, AttNPE generates $5\\times10^4$ posterior samples in $0.036$~s after training, compared with $72.8$~h for the reference MCMC run, giving an elapsed-time ratio of $O(10^6)$. The attention-weight analysis shows that intermediate-redshift FRBs ($0.3\\leq z<0.7$) account for the largest share of the total attention averaged over simulated catalogs following the observed redshift distribution, consistent with the combined influence of source abundance and redshift-dependent sensitivity. These results demonstrate the potential of interpretable neural posterior estimation for efficient and repeated inference in FRB cosmology.",
+   "submitted_utc": "2026-11-18T14:50:00+00:00",
+   "estimated_listing_date": "2026-11-19"
+  },
+  {
+   "id": "2611.24581",
+   "title": "Cosmological First-Order Phase Transitions with Full Nonlinear Gravity",
+   "authors": "Campbell Benedix, Eve Currens, John T. Giblin, Chloe Richards",
+   "subjects": "astro-ph.CO; gr-qc",
+   "abstract": "Cosmological first-order phase transitions can contribute to the stochastic gravitational wave background. For decades, these first-order phase transitions have been studied using a Friedmann--Lemaître--Robertson--Walker background where the gravitational waves are treated as linear perturbations. Here, we present simulations of a first-order phase transition in the presence of fully nonlinear general relativity, using the BSSN formalism. We simulate a universe that contains a scalar field alongside a relativistic radiation fluid. We focus on GUT-scale transitions in which bubbles nucleate near the horizon size. We describe a method to construct initial data that satisfies the Hamiltonian and momentum constraints, starting from a Coleman--de~Luccia-like bubble profile and adjusting the bubble radius. We compute the gravitational wave spectrum directly from the trace-free extrinsic curvature and find a present-day peak amplitude of $Ω_{\\rm GW,0}h^2 \\sim 5\\times 10^{-11}$, consistent with earlier results that do not include nonlinear gravity. The peak frequency depends on the symmetry-breaking scale and could fall anywhere from the LISA band to GHz frequencies. At late times, the field fragments into long-lived oscillons, which push its effective equation of state toward that of matter.",
+   "submitted_utc": "2026-11-18T15:12:41+00:00",
+   "estimated_listing_date": "2026-11-19"
+  },
+  {
+   "id": "2611.24632",
+   "title": "Stratonovich approximation for halo bias: An efficient framework within excursion set theory",
+   "authors": "Milad Noorikuhani, Shant Baghram",
+   "subjects": "astro-ph.CO",
+   "abstract": "We develop an efficient framework for calculating halo multiplicity functions and bias parameters in the excursion-set approach based on the previously presented Hertz and Stratonovich approximations for the first-crossing distribution. The framework enables efficient evaluation of first-crossing distributions for a broad class of moving barriers and filter functions, from which halo biases can be calculated within the peak-background split formalism. We compare halo multiplicity functions and biases obtained from these approximations with those computed from first-crossing distributions obtained from numerically generated ensembles of excursion-set trajectories. We find close agreement between predictions based on the Stratonovich approximation and numerical results across a range of barrier parameters and filter choices, demonstrating that the approximation captures the impact of non-Markovian correlations on first-crossing statistics while substantially reducing the computational cost compared to trajectory-based calculations. Overall, this framework provides a flexible and computationally efficient tool for analyzing halo statistics in cosmological applications.",
+   "submitted_utc": "2026-11-18T15:45:01+00:00",
+   "estimated_listing_date": "2026-11-19"
+  },
+  {
+   "id": "2611.24642",
+   "title": "Towards modelling redshift uncertainties in the photometric void size function",
+   "authors": "Pierre Boccard, Giovanni Verza, Giulia Degni, Nico Schuster, Gideon McFarland, Katayoon Ghaemi, Pauline Vielzeuf, Alice Pisani",
+   "subjects": "astro-ph.CO",
+   "abstract": "We present an extension of the theoretical formalism for the Void Size Function (VSF) to incorporate photometric redshift uncertainties, combining the excursion set with the theory of Lagrangian density peaks. Photometric redshift scatter induces anisotropic line-of-sight smoothing of the density field, which modifies the variance of the field and suppresses the abundance of large voids. We model this effect by damping the variance of the smoothed density field in the theoretical model, and we test it on AbacusSummit halo lightcones with true redshifts and with mock photometric redshifts generated with a Gaussian scatter. The predicted damping of the variance agrees with the one measured in the halo distribution to 1% and the suppression of the VSF due to photometric redshift scatter is well reproduced by the modified model, with recalibrated barrier parameters, for sigma_z <= 0.015 and for voids larger than 40 Mpc/h (about 2.5 mean tracer separations). This work is a first step towards modelling the VSF in modern photometric surveys such as the Vera C. Rubin Observatory Legacy Survey of Space and Time and the Euclid mission.",
+   "submitted_utc": "2026-11-18T15:48:29+00:00",
+   "estimated_listing_date": "2026-11-19"
+  },
+  {
+   "id": "2611.24838",
+   "title": "Deconstructing the cosmic baryon distribution with fast radio bursts",
+   "authors": "Koustav Konar, Yin-Zhe Ma, Léon V. E. Koopmans, P. Daniel Meerburg",
+   "subjects": "astro-ph.CO; astro-ph.HE",
+   "abstract": "The precise distribution of baryons in the Universe remains an open question in cosmology, as their highly diffuse nature hinders direct observation. However, mapping it is integral for precision cosmology in studies of gravitational lensing, galaxy evolution and the cosmic microwave background with current and upcoming surveys. We use fast radio bursts (FRBs) and their dispersion measures (DMs) to probe and localise this baryon distribution in the large-scale structure (LSS). Using IllustrisTNG simulations, we classify the LSS into eight bins of increasing matter density, analogous to voids, filaments, and haloes. We model the DM contribution from each substructure and compare it with the simulated DMs to infer the density estimator, the ratio of electron number to total matter density. The resulting overdetermined system is solved in a Bayesian framework with a simulation-physics-informed model. To demonstrate observational applicability, we create a Euclid-like mock galaxy catalogue and build a density estimator based on luminous matter along FRB sightlines. We apply a bias correction for the underlying dark matter distribution and compare the two density estimators to recover the electron number density across the eight bins. Electrons are predominantly localised in low-density regions, while the ensemble mean across all bins aligns with the global theoretical estimate. Combining the FRB and galaxy density estimators, we recover the density of ionised baryons as $Ω_b f_{ion} = 0.0455^{+0.0028}_{-0.0026}$ (simulation: 0.0462), corresponding to $Ω_b = 0.0479^{+0.0029}_{-0.0027}$ for $f_{ion}=0.95$. Our bin-wise electron density estimate reproduces the simulation ground truth to within 10 per cent and gives gas fractions of $0.186 \\pm 0.012$, $0.179 \\pm 0.015$ and $0.046 \\pm 0.014$ in voids, filaments and haloes, against ground truths of 0.167, 0.173 and 0.067.",
+   "submitted_utc": "2026-11-18T18:03:36+00:00",
+   "estimated_listing_date": "2026-11-19"
+  },
+  {
+   "id": "2611.24900",
+   "title": "New Observational Insights into Generalised Axion-Like Dark Energy",
+   "authors": "Mariam Bouhmadi-López, Hsu-Wen Chiang, Carlos G. Boiza, Thomas J. Broadhust",
+   "subjects": "astro-ph.CO",
+   "abstract": "We consider a quintessence model based on a generalised axion-like scalar field potential, originally introduced as a phenomenological framework to describe the late-time accelerated expansion of the Universe. The model exhibits a tracking regime that alleviates the coincidence problem and naturally leads to a phase of late-time acceleration driven by an effective cosmological constant, without requiring fine-tuning of the scalar field initial conditions. In this work, we confront the background cosmological evolution of this model with current observations by performing a parameter inference analysis using cosmic microwave background distance priors, baryon acoustic oscillation measurements, Type Ia supernovae, the SH0ES distance ladder, cosmic chronometers, and gamma-ray bursts. This analysis allows us to assess the observational viability of the model, its ability to reconcile different cosmological datasets, and its statistical performance relative to $Λ$CDM.",
+   "submitted_utc": "2026-11-18T18:40:26+00:00",
+   "estimated_listing_date": "2026-11-19"
+  },
+  {
+   "id": "2611.24939",
+   "title": "Map-Level Inference of Primordial Gravitational Waves from the CMB with Spherical Neural Networks",
+   "authors": "Anto I. Lonappan, Adrian E. Bayer, Brian Keating, Kam Arnold, Giuseppe Puglisi, Ethan O. Nadler",
+   "subjects": "astro-ph.CO; astro-ph.IM",
+   "abstract": "We train a spherical graph convolutional network to infer the tensor-to-scalar ratio $r$ directly from multifrequency cosmic microwave background (CMB) $B$-mode maps on the cut sky. We test the network on simulations of a generic ground-based experiment including lensed CMB, inhomogeneous noise, and stochastic Galactic dust and synchrotron emission. We compare the network with a multifrequency bandpower likelihood built from the same 20,000 simulations used to train it. Working directly on the maps, with no power-spectrum estimation or component separation, the network reduces the root-mean-square error on $r$ by a factor of 1.3 and gives well-calibrated 68% intervals 1.2 times narrower than the likelihood with the same prior. Saliency maps show that the network learns to favor the deepest regions of the sky and the cleanest frequency channels without being given the survey depth. Both approaches are tied to the foreground model they are built on: the network generalizes to some alternative foreground models without retraining, but not to a three-dimensional dust model with line-of-sight variations. The network can be extended to marginalize over foreground models by training on a broad family, making direct map-level neural inference a promising route to $r$ for future $B$-mode analyses.",
+   "submitted_utc": "2026-11-18T18:59:32+00:00",
+   "estimated_listing_date": "2026-11-19"
+  }
+ ],
+ "backfilled": true,
+ "estimated_listing_date": "2026-11-19",
+ "source": "https://export.arxiv.org/api/query",
+ "date_method": "Reconstructed from arXiv API v1 submission timestamps using the standard 14:00 America/New_York cutoff and known holiday deferrals; listing dates are estimates, not archived daily snapshots. Metadata may reflect later revisions; cross-lists/replacements and moderation delays are not reconstructed."
+}

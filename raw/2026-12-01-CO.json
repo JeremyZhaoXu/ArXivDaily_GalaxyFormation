@@ -1,0 +1,312 @@
+{
+ "category": "astro-ph.CO",
+ "fetched_utc": "2026-12-05T18:35:43.573688+00:00",
+ "listing_header": "Reconstructed listing for Tuesday, 01 December 2026 (estimated)",
+ "n_new": 30,
+ "papers": [
+  {
+   "id": "2611.38173",
+   "title": "Spectral-Distortion Anisotropies: Gauge-Covariant Formulation and Physical Interpretation",
+   "authors": "Wayne Hu, Jens Chluba, David Zegeye",
+   "subjects": "astro-ph.CO; hep-ph",
+   "abstract": "Spectral-distortion anisotropies in the cosmic microwave background probe the thermal history, particle content and primordial perturbations of the Universe. We formulate a gauge-covariant frequency hierarchy for the linear scalar Boltzmann equation, including Thomson and thermalization collision terms. Sources can be specified in gauges adapted to their physical clocks and in their emission rest frames, with Newtonian reconstructions providing inputs to CosmoTherm. We illustrate the method with photons injected by the isotropic decay of a trace cold dark matter component in the chemical potential era. In the long-wavelength adiabatic limit, source-comoving patches share one injection and thermalization history and have no intrinsic chemical-potential fluctuation. In Newtonian gauge, four contributions to the chemical potential combine to describe a temporal displacement along the evolving mean and cancel once the average spectrum becomes static. The resulting stationary anisotropy has the spectrum of a frequency-shifted background Bose-Einstein distribution rather than a temperature-shifted blackbody. Since the orbital dipole shares this frequency dependence, fitting channel gains to a Doppler-shifted blackbody absorbs the stationary distortion response into a single effective temperature map. CosmoTherm reproduces this prediction after we correct its effective low-frequency photon-production source to include the required temperature and spectral-shift responses. Although small in amplitude, the correction removes a spurious intrinsic chemical-potential mode in the long-wavelength limit and restores the stationary frequency-shift response of the final mean. The formulation allows distortion anisotropies to be treated in a gauge tailored to the physical source.",
+   "submitted_utc": "2026-11-27T19:01:02+00:00",
+   "estimated_listing_date": "2026-12-01",
+   "date_warning": "Identifier month differs from estimated listing month; verify announcement date."
+  },
+  {
+   "id": "2611.38207",
+   "title": "Direct Photometric Redshift Calibration of Weak Lensing Surveys for the DESI DR2 Analysis",
+   "authors": "Abigail V. Fisher, Johannes U. Lange, Chris Blake, Xinyi Chen, Zihao Chen, Jean Choppin Haudry de Janvry, Sven Heydenreich, Alex Krolewski, Anna Porredon, Rossana Ruggeri, Agne Semenaite, Zhiwei Shao, Arghavan Souki, Yunhe Wang, Wenshuo Xu, Jessica Nicole Aguilar, Steven Ahlen, Alejandro Aviles, Florian Beutler, Davide Bianchi, David Brooks, Aurelio Carnero Rosell, Francisco Javier Castander, Edmond Chaussidon, Todd Claybaugh, Andrei Cuceu, Axel de la Macorra, Biprateep Dey, Peter Doel, Andreu Font-Ribera, Jaime E. Forero-Romero, Enrique Gaztañaga, Satya Gontcho A Gontcho, Gaston Gutierrez, Boryana Hadzhiyska, ChangHoon Hahn, Hiram K. Herrera-Alcantar, Klaus Honscheid, Stephanie Juneau, Tanveer Karim, David Kirkby, Anthony Kremin, Ofer Lahav, Claire Lamman, Martin Landriau, Laurent Le Guillou, Alexie Leauthaud, Michael Levi, Marc Manera, Aaron Meisner, Ramon Miquel, John Moustakas, Adam Myers, Seshadri Nadathur, Jeffrey A. Newman, Enrique Paillas, Will Percival, Francisco Prada, Ignasi Pérez-Ràfols, Corentin Ravoux, Graziano Rossi, Lado Samushia, Eusebio Sanchez, Christoph Saulder, David Schlegel, Michael Schubnell, Małgorzata Siudek, Gregory Tarlé, Rajeev Vaisakh, Benjamin Alan Weaver",
+   "subjects": "astro-ph.CO",
+   "abstract": "Photometric redshift calibration is a critical step in dark energy studies using weak gravitational lensing. We present a unified photometric redshift calibration of the newest data releases of the four leading stage-III weak lensing surveys: the Dark Energy Camera All Data Everywhere (DECADE) survey, the Dark Energy Survey (DES), the Hyper Suprime-Cam (HSC) survey, and the Kilo-Degree Survey (KiDS). Our analysis builds on previous work by Lange et al. (2026) which uses high-quality redshifts from the Dark Energy Spectroscopic Instrument (DESI) and neural network-based importance weights. In this work, we include DECADE for the first time, update the HSC and KiDS datasets to their latest public releases (HSC Y3 and KiDS-Legacy), expand the spectroscopic calibration sample by adding the zCOSMOS-bright catalog, and include estimates of uncertainties due to the choice of redshift sample. We obtain $n(z)$ constraints with statistical redshift uncertainties on the order of $σ_{\\bar z} \\approx 0.01$. This analysis approach provides a useful cross-check of existing calibration methods in light of recent cosmological tensions. We find modest improvements in spectroscopic coverage from the introduction of zCOSMOS, smaller magnitude shifts in redshift distributions relative to the shifts suggested by the HSC Y3 cosmic shear analysis, mild disagreement with the published KiDS-Legacy results, and overall consistency with the DECADE and DES Y3 analyses. Finally, we discuss the cosmological implications of our results, including their potential impact on measurements of $S_8$ and future dark energy constraints. This work provides photometric redshift calibrations for the joint analysis of DESI DR2 with weak lensing surveys.",
+   "submitted_utc": "2026-11-27T19:29:38+00:00",
+   "estimated_listing_date": "2026-12-01",
+   "date_warning": "Identifier month differs from estimated listing month; verify announcement date."
+  },
+  {
+   "id": "2611.38212",
+   "title": "The joint wavelet $\\ell_1$-norm matches neural compression for tomographic weak-lensing inference",
+   "authors": "Andreas Tersenov, Jean-Luc Starck, Martin Kilbinger",
+   "subjects": "astro-ph.CO",
+   "abstract": "Much of the cosmological information in Stage~IV weak-lensing surveys lies on non-linear scales, where two-point statistics capture only part of it. Learned neural compressors are presented as near-optimal summaries of convergence maps, yet they are rarely tested against a strong hand-crafted statistic. We introduce the joint $\\ell_1$-norm summary statistic, which extends the starlet $\\ell_1$-norm to the tomographic regime, and compare it with a convolutional compressor using simulation-based inference on the cosmoGRID simulations. We also investigate whether the weaker constraints that higher-order statistics give after the Bernardeau--Nishimichi--Taruya (BNT) nulling transform reflect a genuine loss of information. The joint $\\ell_1$-norm performs as well as the optimised neural compressor for cosmological inference. Our fixed wavelet statistic that uses the tomographic maps jointly is as constraining as a trained network, while requiring no training and remaining fully inspectable. We moreover demonstrate that BNT nulling leads to a loss of constraining power only to the extent that information between tomographic bins is incompletely captured.",
+   "submitted_utc": "2026-11-27T19:36:29+00:00",
+   "estimated_listing_date": "2026-12-01",
+   "date_warning": "Identifier month differs from estimated listing month; verify announcement date."
+  },
+  {
+   "id": "2611.38221",
+   "title": "The Epoch of Reionization 21-cm Bispectrum at $z=8.2$ from MWA data III: Improved Constraints Using Multiple Pointings",
+   "authors": "Md Sirajul Basir, Sukhdeep Singh Gill, Somnath Bharadwaj, Khandakar Md Asif Elahi, Shiv K. Sethi, Akash Kumar Patwa",
+   "subjects": "astro-ph.CO; astro-ph.IM",
+   "abstract": "We analyze zenith-pointing $(δ= -26.7^{\\circ})$ Murchison Widefield Array (MWA) drift-scan observations covering $349.0^{\\circ} \\le α\\le 70.0^{\\circ}$, with $163$ pointing centers (PCs) at $0.5^{\\circ}$ interval. The central frequency $ν_c=154.2 \\,{\\rm MHz}$ corresponds to neutral hydrogen (HI) 21-cm radiation from $z=8.2$. Considering the Epoch of Reionization (EoR) HI 21-cm bispectrum, we quantify the level of foreground contamination as a function of $α$ using $Δ^3_A$, the mean-cubed angular fluctuation of the sky brightness temperature. We also estimate $Δ^3$, the mean-cubed 21-cm brightness temperature fluctuations, after applying a smooth component filter (SCF) to mitigate the foregrounds. For both, the PCs around $α\\approx 50^{\\circ}$ are found to be severely contaminated by the bright extended source Fornax A. Considering $Δ^3$, most of the PCs in the range $349^{\\circ}\\lesssimα\\lesssim10^{\\circ}$ and a few PCs in the range $65^{\\circ}\\lesssimα\\lesssim70^{\\circ}$ are consistent with the $2 σ$ expected statistical fluctuations arising from system noise. We use these PCs to constrain $Δ^3$ of the EoR 21-cm signal to lie within $0 \\pm 2 σ$. The tightest constraint from a single PC occurs at $α= 69^{\\circ}$, with $2σ= (8.50 \\times 10^3)^3~{\\rm mK^3}$, and we obtain an even tighter constraint $2σ_c=(4.89\\times10^3)^3~{\\rm mK^3}$ by combining $99$ PCs, both being at $k_1 = 0.281~{\\rm Mpc}^{-1}$ with all triangle shapes collapsed. This is the tightest constraint on the EoR 21-cm bispectrum to date.",
+   "submitted_utc": "2026-11-27T19:38:59+00:00",
+   "estimated_listing_date": "2026-12-01",
+   "date_warning": "Identifier month differs from estimated listing month; verify announcement date."
+  },
+  {
+   "id": "2611.38370",
+   "title": "The Dusty Selection Function: How Reddening-Map Errors Bias Stage-IV Cosmology",
+   "authors": "Tanveer Karim, Abhishek Maniyar",
+   "subjects": "astro-ph.CO",
+   "abstract": "A limiting factor for the cosmological reach of Stage-IV galaxy surveys is how well we know the galaxy selection function. Galaxy samples are selected on photometry that has been corrected for Milky Way extinction, so any error of the reddening map is imprinted on the density of the sample. We measure this imprint in the photometric emission-line galaxies of the DESI Legacy Imaging Surveys, which are selected with the Schlegel, Finkbeiner & Davis (SFD98) map. An error of 10 mmag in E(B-V) changes the density of this sample by 9.5%, and that of the DESI DR1 spectroscopic sample by about 11%. We then measure how much of this imprint survives the corrections in use today. In the photometric sample, a correction with an absolute reddening map leaves 60-80% of its amplitude. In the DR1 sample, the imaging weights estimated with reddening-difference templates still leave 30-50% of the amplitude. Two far-infrared maps---SFD98 and Planck GNILC---also contain large-scale structure, which we detect through their correlation with CMB lensing. For SFD98 this adds at least 5-6% to the galaxy--lensing cross-spectrum. We then study what this means for a Rubin LSST $\\times$ Simons Observatory analysis. For a sample with the same response, $f_{\\rm NL}$ and $Ω_m$ are biased by 1-2$σ$ after a correction with an absolute reddening map. The bias of $σ_8$ exceeds 1$σ$ once the photometric redshift scatter is known to 10% of its value, and reaches 2-3$σ$ when it is known exactly. The neutrino mass is biased by 1-2$σ$ in either direction, including to a formally negative value. A bias below 0.5$σ$ in $f_{\\rm NL}$ requires a response about half that of these galaxies. We recommend that the response to a reddening error be measured for every tomographic bin, and that samples be selected with a reddening map that has been tested for extragalactic signal.",
+   "submitted_utc": "2026-11-27T23:39:18+00:00",
+   "estimated_listing_date": "2026-12-01",
+   "date_warning": "Identifier month differs from estimated listing month; verify announcement date."
+  },
+  {
+   "id": "2611.38373",
+   "title": "Energy injection versus scaling symmetry as solutions to the Hubble tension after ACT DR6 and DESI DR2",
+   "authors": "Asantha Cooray, Alessandro Melchiorri",
+   "subjects": "astro-ph.CO",
+   "abstract": "We test two ways to raise the Hubble constant inferred from the cosmic microwave background, energy injection before recombination and a scaling symmetry of the cosmological observables, using Planck, ACT DR6, CMB lensing, DESI DR2 baryon acoustic oscillations and Pantheon+ supernovae, with and without the SH0ES calibration. Without SH0ES, minimal thermo-coupled early dark energy gives H_0=69.2\\kms at its best fit; at H_0=71\\kms its effective $χ^2$ lies $16.2$ above the \\LCDM{} minimum, while axion-like early dark energy lies $8.7$ below it. Planck polarization at $200\\le\\ell<400$ accounts for most of the penalty in the thermo-coupled model. The scaling symmetry, realized with a mirror dark sector and correlated changes in the fine-structure constant $α$ and the electron mass, admits fits at H_0\\simeq72--75\\kms after refitting the cosmological parameters. At the scaling benchmark $λ=1.077$, the synchronous and exact-copy dark-atom models give a cosmic age of $12.75$\\,Gyr. Relative to \\LCDM{}, their effective $χ^2$ changes by $-1.7$ and $-3.3$ without SH0ES, and by $-31.4$ and $-33.0$ with SH0ES. For a thermal mirror sector present during nucleosynthesis at this benchmark, the best-fit change in $α$ is $-2.43\\%$ when only $α$ varies and $-3.65\\%$ at fixed hydrogen binding energy, for our baseline inputs. Both shifts have the opposite sign to the recombination shift. Electron--positron annihilation can drive the latter through a scalar field. Equivalence-principle tests then require a switch of the coupling, here a second field. In this two-field example the origin of the damping remains open, as does the origin of the mirror baryon asymmetry if the sector is produced after nucleosynthesis. The data thus do not exclude the scaling symmetry, but a complete model that realizes it is still missing.",
+   "submitted_utc": "2026-11-27T23:47:42+00:00",
+   "estimated_listing_date": "2026-12-01",
+   "date_warning": "Identifier month differs from estimated listing month; verify announcement date."
+  },
+  {
+   "id": "2611.38546",
+   "title": "cosmicjellyfish: Fisher-matrix and Monte Carlo forecasts for cosmological surveys in Python and JAX",
+   "authors": "Santiago Casas, Sefa Pamuk, V. M. Sabarish, Ziad Sakr, Domenico Sapone, Matías Leizerovich, Noemi Frusciante, Francesco Pace, Emilio Bellini, Kazuya Koyama, Stefano Camera, Marco Raveri",
+   "subjects": "astro-ph.CO; astro-ph.IM",
+   "abstract": "cosmicjellyfish is a Python package for Fisher-matrix and Monte Carlo forecasts of cosmological surveys. It is the current version of cosmicfishpie, the Python successor of the CosmicFish code, and has been used in about ten publications since the Euclid forecast-validation programme. It computes the observables of photometric galaxy clustering and weak lensing, spectroscopic galaxy clustering, 21cm intensity mapping and the cosmic microwave background, and returns the expected parameter constraints either as a Fisher matrix or as a posterior obtained by nested sampling with Nautilus, both from a single configuration, so that going beyond the Gaussian approximation for a forecast, is only a matter of computing time. Theory predictions are supplied interchangeably by CAMB, CLASS, symbolic emulators, or jax-cosmo; derivatives come from four finite-difference schemes or from automatic differentiation with JAX. Both routes are validated against each other and against the reference MontePython Euclid likelihoods, and a public dashboard compares CAMB and CLASS forecasts for 25 validation cases. The survey specifications, solver settings, source revisions and chains behind every number quoted here are released following the FAIR principles (findable, accessible, interoperable and reusable). The change of name from cosmicfishpie to cosmicjellyfish was motivated by the transition to JAX and the availability of Monte Carlo methods.",
+   "submitted_utc": "2026-11-28T05:43:20+00:00",
+   "estimated_listing_date": "2026-12-01",
+   "date_warning": "Identifier month differs from estimated listing month; verify announcement date."
+  },
+  {
+   "id": "2611.39525",
+   "title": "Free-streaming distance bounds and Lyman-$α$ forest mass limits for nonthermal dark matter",
+   "authors": "Zixuan Xu, Zhongjun Yang, Jiao Zhang",
+   "subjects": "astro-ph.CO",
+   "abstract": "We derive sharp bounds on the mean comoving free-streaming distance that collisionless dark matter travels from the early radiation-dominated era to matter-radiation equality. For a prescribed radiation and matter background, the bounds depend only on the mean and mean square of the present momentum per unit mass. For fermions of known abundance, the Pauli exclusion principle raises the lower bound and lowers the upper bound at fixed moments. These bounds determine the distance-matched mass interval within which the mean distance can equal that of a thermal relic at its observational lower mass limit. For nonthermal dark matter produced solely by decays of thermalized particles, we compare this interval with one-sided 95% credible lower mass limits inferred from Lyman-$α$ absorption in quasar spectra. This comparison tests whether matching the mean distance can reproduce these observational limits for any momentum distribution with the same two moments. When all decay products other than dark matter are massless, a power-law gas temperature history gives 7.4 keV for two-body decay (scalar or fermion) and 4.8 keV (scalar) or 5.0 keV (fermion) for three-body decay. Separate temperatures in four redshift bins lower these limits to 6.3, 4.2, and 4.3 keV, respectively. With a prior uniform in inverse mass, the observational limit can lie outside the mass interval in both two-body and three-body decay under either gas temperature history. In three-body decay, changing the mass prior can move the limit for a scalar inside the interval.",
+   "submitted_utc": "2026-11-29T10:29:35+00:00",
+   "estimated_listing_date": "2026-12-01",
+   "date_warning": "Identifier month differs from estimated listing month; verify announcement date."
+  },
+  {
+   "id": "2611.39700",
+   "title": "Identifying Strongly Lensed Fast Radio Bursts with Optical Galaxy Catalogs",
+   "authors": "Jing-Zhao Qi, Ji-Guo Zhang, Xin Zhang",
+   "subjects": "astro-ph.CO; gr-qc",
+   "abstract": "Strongly lensed fast radio bursts (FRBs) would provide millisecond-precision time delays and thus a measurement of the Hubble constant independent of both the distance ladder and the early Universe. Using them first requires identifying lensed image pairs among tens of thousands of bursts, where burst pairs of unlensed repeaters, alike in position, arrival time, and dispersion measure (DM), outnumber them by more than an order of magnitude. Radio data alone cannot separate them reliably, because a DM-difference cut works only if its threshold matches DM variations of repeaters and lenses that are unknown in advance. We propose a new method that identifies strongly lensed FRBs with optical galaxy catalogs. It tests whether a foreground galaxy could have produced the pair, with position, redshift, and Einstein radius matching the pair and a maximum delay exceeding the observed interval, whereas a repeater's host lies at the source redshift and cannot. In simulations of a five-year all-sky survey, the method raises the fraction of genuine lensed pairs among candidates from 0.35 to 0.97-0.99 at a fixed DM cut, and from 0.02 to 0.46-0.93 for three times larger repeater DM variations, if repeater hosts are largely absent from the catalog. An optimistic catalog of galaxy-galaxy strong lenses keeps it near 0.8 without any DM-based rejection, even when the images have no DM difference. Optical catalogs thus provide an effective route to identifying strongly lensed FRBs and to using them for time-delay cosmology.",
+   "submitted_utc": "2026-11-29T14:26:39+00:00",
+   "estimated_listing_date": "2026-12-01",
+   "date_warning": "Identifier month differs from estimated listing month; verify announcement date."
+  },
+  {
+   "id": "2611.39902",
+   "title": "Probing the end of reionization with 21cm$-$[CII] line intensity mapping cross-correlations",
+   "authors": "Shiriny Akthar, Tirthankar Roy Choudhury, Leon Noble, Suman Majumdar, Manas Mohit Dosibhatla, Yashrajsinh Mahida, Chandra Shekhar Murmu",
+   "subjects": "astro-ph.CO",
+   "abstract": "We investigate the prospects of identifying the end of the epoch of reionization (EoR) through the cross-correlation between the redshifted neutral hydrogen (HI) 21cm signal from both the intergalactic medium (IGM) and dark matter halos and the [CII] line emission tracing star-forming galaxies. We have developed a modified version of the $\\texttt{ReionYuga}$ simulation that incorporates the contribution of the 21cm signal coming from the galaxies hosted in dark matter halos through a halo-based HI prescription, along with the 21cm signal from the IGM, and generates 21cm and [CII] line intensity mapping (LIM) fields throughout the late stages of reionization. We characterize the evolving relationship between the two tracers using the Pearson correlation coefficient (PCC) and the 21cm$-$[CII] LIM cross-power spectrum, which further captures the scale-dependent correlation between the two fields. We find that the cross-correlation evolves from predominantly anti-correlated to correlated as ionized regions grow and eventually merge. This crossover of the 21cm$-$[CII] LIM cross-correlation arises from the competition between an anti-correlated diffuse-IGM component and a positively correlated halo-associated HI component, with the scale dependence of their crossover encoding information about the evolving morphology of the ionized IGM. We have shown that the transition to a positive cross-correlation on all scales considered provides a robust signature of the completion of reionization. As a consistency check of our inferred end-of-reionization redshift, we estimate the mean free path (MFP) of ionizing photons in the late stages of reionization and assess whether the MFP of the ionizing photons is comparable to the length of the simulation box as the entire IGM is ionized. We examine the detectability of the cross-power spectrum in upcoming SKA-Low 21cm and FYST [CII] LIM observations.",
+   "submitted_utc": "2026-11-29T17:21:30+00:00",
+   "estimated_listing_date": "2026-12-01",
+   "date_warning": "Identifier month differs from estimated listing month; verify announcement date."
+  },
+  {
+   "id": "2611.40125",
+   "title": "A tale of two forests -- I. Finding broad 21-cm forest troughs with a Ly$α$-informed matched filter",
+   "authors": "Yuxiang Qin, Andrei Mesinger, Gianni Bernardi, Valentina D'Odorico, Chanasorn Kongprachaya, Tomáš Šoltinský",
+   "subjects": "astro-ph.CO; astro-ph.IM",
+   "abstract": "Increasing evidence for late reionization suggests that extended \"islands\" of neutral intergalactic medium persist below $z{\\sim}6$. These islands can imprint broad 21-cm forest troughs towards radio-bright sources, but the shallow features are easily masked or mimicked by noise and systematic residuals. Here, we demonstrate how to robustly identify such troughs combining (i) a multiscale matched filter, which efficiently identifies localized features in noisy data; and (ii) a mask using the Ly$α$ forest, which penalizes spurious detections by requiring genuine radio troughs are also dark in Ly$α$. We showcase the performance of our method on mock spectra varying radio noise, systematic residuals, gas spin temperature, and optical signal-to-noise in the Ly$α$ forest. Without heating and systematics, the radio-only search recovers 2/3 of the troughs at 0.1mJy channel noise, roughly corresponding to an 18-hr observation with the upgraded Giant Metrewave Radio Telescope. The Ly$α$ mask raises the purity from 82% to 93% with almost no loss of completeness. Sinusoidal residuals with periods of a few MHz create up to ${\\sim}10$ false positives per spectrum at the thermal-noise level. The mask halves this contamination, outperforming the common polynomial continuum fitting that either leaves more false positives or removes additional genuine troughs. Heating leaves almost no troughs deeper than 5%. Recovering shallower troughs at 10--20K requires a thermal noise of 0.05--0.1mJy, achievable with ${\\lesssim}$10-hr integration using the Square Kilometre Array. Our results illustrate a promising new avenue of using multi-wavelength information to map reionization morphology at late stages.",
+   "submitted_utc": "2026-11-29T22:40:04+00:00",
+   "estimated_listing_date": "2026-12-01",
+   "date_warning": "Identifier month differs from estimated listing month; verify announcement date."
+  },
+  {
+   "id": "2611.40222",
+   "title": "Fast finite-width CMB B modes from narrow primordial spectra",
+   "authors": "Yuki Inoue",
+   "subjects": "astro-ph.CO",
+   "abstract": "Direct calculation of the cosmic microwave background (CMB) $B$-mode spectrum sourced by high-wavenumber primordial gravitational waves requires resolving rapidly oscillating tensor evolution and projection kernels, making extensions to higher wavenumbers computationally expensive. We derive analytic expressions for the response to a narrow primordial band using a thin-recombination-layer approximation and the Wentzel--Kramers--Brillouin (WKB) approximation, obtaining the low-multipole scaling $D_\\ell\\propto\\ell(\\ell+1)k_c^{-4}$. We extend this treatment to a semi-analytic calculation that retains the finite width of recombination and the relative phase between the tensor wave and the projection kernel, allowing rapid evaluation at high multipoles. For five bands centered at $k_c=0.78$--$7.81\\,{\\rm Mpc}^{-1}$, the spectra agree with refined CLASS calculations to within 3.8\\% over $2\\leq\\ell\\leq5000$. With precomputed backgrounds, single-thread generation takes 2.6--3.2 CPU seconds per band, corresponding to estimated speedups of $1.5\\times10^3$--$5.8\\times10^4$ relative to CLASS costs inferred from representative subbands. This reduction in computational cost enables us to extend the spectra to $k_c\\simeq140\\,{\\rm Mpc}^{-1}$, where direct calculations are expensive. A conditional application to BICEP/Keck data through the 2015 season illustrates how the high-wavenumber extrapolation affects amplitude bounds.",
+   "submitted_utc": "2026-11-30T00:59:33+00:00",
+   "estimated_listing_date": "2026-12-01",
+   "date_warning": "Identifier month differs from estimated listing month; verify announcement date."
+  },
+  {
+   "id": "2611.40269",
+   "title": "Narrow-band constraints on primordial gravitational waves from CMB temperature and polarization",
+   "authors": "Yuki Inoue, Masashi Hazumi, Hsiang-Yu Huang",
+   "subjects": "astro-ph.CO; gr-qc",
+   "abstract": "We calculate the cosmic microwave background (CMB) response to finite wavenumber bands and derive observational constraints over a broad range of scales without assuming a global shape for the primordial gravitational-wave spectrum. We generalize the semi-analytic EE and BB formalism to TT, TE, and the deflection curl, and combine it with direct CLASS calculations to evaluate 25 bands. The maximum band center, $k_c\\simeq139\\,\\mathrm{Mpc}^{-1}$, extends the numerical analysis of Namikawa et al., whose maximum center is approximately $7.8\\,\\mathrm{Mpc}^{-1}$, by a factor of about 18. We retain the TT-TE-EE correlations in the public Planck, ACT, and SPT covariance matrices and combine five experiments, including BICEP/Keck and POLARBEAR. Assuming independence between experiments, the strongest combined 95\\% credible upper limit on the band-averaged density is $\\langleΩ_{\\rm GW}\\rangle_{k,95}h^2=2.9\\times10^{-16}$ at $k_c\\simeq7.8\\times10^{-3}\\,\\mathrm{Mpc}^{-1}$, a factor of about 2.6 tighter than the published BB limit of Namikawa et al. Near $k\\sim1\\,\\mathrm{Mpc}^{-1}$, the limit reaches $1.6\\times10^{-12}$ in the band centered at $k_c\\simeq0.78\\,\\mathrm{Mpc}^{-1}$, a factor of about 52 tighter than their published TT limit. These comparisons include differences in data, likelihoods, and density-conversion conventions. Maximizing the five-experiment upper limit within a specified common-correlation family, $0\\leρ\\le0.95$, gives limits 1.0-1.5 times those obtained under independence. These conditional limits quantify the temperature and polarization sensitivity to localized primordial gravitational waves up to high wavenumber.",
+   "submitted_utc": "2026-11-30T01:54:29+00:00",
+   "estimated_listing_date": "2026-12-01",
+   "date_warning": "Identifier month differs from estimated listing month; verify announcement date."
+  },
+  {
+   "id": "2611.40399",
+   "title": "Spectator fields in the post-inflationary Starobinsky model after ACT",
+   "authors": "Norma Sidik Risdianto, Romy Hanang Setya Budhi, Muhammad Abdan Syakura",
+   "subjects": "astro-ph.CO; hep-ph",
+   "abstract": "We investigate the post-inflationary dynamics of the conventional Starobinsky model in light of the recent ACT results, focusing on its preheating mechanism. We adopt a matter-dominated era with $w=0$, as naturally predicted by the quadratic scalaron potential near its minimum. Although this scenario lies at the edge of the ACT-LB constraints, it is excluded by P-ACT-LB, which instead favors $w\\simeq 0.5$. Nevertheless, we retain $w=0$ to study preheating within the conventional Starobinsky model. We consider a two-stage preheating scenario: the first stage is driven by scalaron oscillations, while the second is dominated by the spectator field. In the first stage, tachyonic preheating provides an efficient energy transfer from the inflaton. We also investigate the spectator field as a dark matter candidate and constrain its coupling to obtain a viable scenario. Furthermore, we examine primordial black hole formation and find that it occurs predominantly during the early stages of preheating, consistent with previous studies. In the second stage, the quartic spectator-field potential drives the universe into a radiation-dominated era and determines the reheating temperature. This process involves Higgs particle production at the first zero crossing of the spectator field, followed by perturbative decay into $b\\bar{b}$ pairs.",
+   "submitted_utc": "2026-11-30T04:19:49+00:00",
+   "estimated_listing_date": "2026-12-01",
+   "date_warning": "Identifier month differs from estimated listing month; verify announcement date."
+  },
+  {
+   "id": "2611.40423",
+   "title": "Constraining Attohertz Gravitational Waves with the Integrated Sachs-Wolfe Effect",
+   "authors": "Jason Kumar, Tao Xu",
+   "subjects": "astro-ph.CO; hep-ph",
+   "abstract": "We consider the scenario in which very low frequency (attohertz) gravitational waves (GWs) are produced in the epoch after recombination. We show that such GWs can be constrained through their contribution to the integrated Sachs-Wolfe (ISW) effect on the cosmic microwave background. We derive constraints on the GW energy density which can be obtained from the ISW effect, without assuming a specific GW production mechanism. Our results demonstrate that the ISW effect can probe GW production in a frequency regime which cannot be accessed by conventional GW observatories.",
+   "submitted_utc": "2026-11-30T04:37:32+00:00",
+   "estimated_listing_date": "2026-12-01",
+   "date_warning": "Identifier month differs from estimated listing month; verify announcement date."
+  },
+  {
+   "id": "2611.40745",
+   "title": "Impact of source clustering on weak lensing higher-order statistics",
+   "authors": "Seung-gyu Hwang, Natalia Porqueres, Andreas Tersenov, Jean-Luc Starck",
+   "subjects": "astro-ph.CO",
+   "abstract": "Weak gravitational lensing provides a powerful probe of the large-scale structure of the Universe and the dark matter distribution. Upcoming Stage IV surveys will deliver precise measurements of billions of galaxies, motivating the development of higher-order statistics to extract the non-Gaussian information in the weak lensing signal. However, these statistics can be more sensitive to systematics. In particular, source clustering induces correlations between the lensing signal and shape noise, potentially biasing cosmological inference. In this work, we investigate the impact of source clustering on higher-order weak lensing statistics and quantify its consequences for cosmological parameter estimation. Using the Gower Street simulations, we generate convergence maps with and without source clustering and analyse them using 3 summary statistics: third-order moments, wavelet peak counts, and the wavelet $\\ell_1$-norm. We employ simulation-based inference to infer cosmological parameters and assess the impact of source clustering on parameter biases and the figure of merit. We find that source clustering has its largest impact at low redshifts and on small angular scales. When source clustering is present in the data but neglected in the data model, cosmological parameter estimates can be biased by up to $3.3σ$. Third-order moments exhibit the greatest robustness to source clustering, whereas the wavelet $\\ell_1$-norm provides the highest figure of merit. These findings reveal an important trade-off between constraining power and robustness to model misspecification: summary statistics that provide tighter cosmological constraints may also be more sensitive to unaccounted-for systematics. Accounting for source clustering will therefore be important to fully exploit the statistical potential of higher-order weak lensing analyses in Stage IV surveys.",
+   "submitted_utc": "2026-11-30T09:16:23+00:00",
+   "estimated_listing_date": "2026-12-01",
+   "date_warning": "Identifier month differs from estimated listing month; verify announcement date."
+  },
+  {
+   "id": "2611.40755",
+   "title": "Field-level zero-lag statistics of the weak-lensing ratio: methodology and systematics in a CSST-like survey",
+   "authors": "Ji Yao, Yuan Shi, Chengliang Wei, Lin Nie, Huanyuan Shan, Pengjie Zhang",
+   "subjects": "astro-ph.CO",
+   "abstract": "Weak gravitational lensing is a key cosmological probe, but the statistical information extractable from the shear field is far from exhausted. Field-level inference is among the most promising routes beyond two-point statistics, yet a systematic field-level study of the lensing ratio (a geometric probe independent of large-scale structure and galaxy bias) is missing. We develop a field-level lensing ratio estimator based on zero-lag pixel statistics and compare it with the conventional shear two-point (2pt) ratio on a CSST-like mock catalog for a Stage-IV survey. We investigate how estimators and observational systematics affect the measurements and cosmological constraints. Our findings are: [1] The four ratio estimators agree reasonably for each triple and follow the Lambda-CDM redshift geometry, but lie below the n(z)-weighted theoretical prediction, highlighting the importance of accurate modeling. [2] In both pure Gaussian shape noise and cases with intrinsic alignments (IA), the fiducial field-level direct ratio estimator is more powerful than the 2pt ratio, improving the constraining power by about 10 percent (Gaussian noise) to about 40 percent (with IA). Combining both methods further improves the cosmological output. [3] Lens magnification is the largest contamination and significantly biases the cosmology. [4] The field-level slope ratio estimator has a larger bias in cosmology due to problematic covariance, whereas the direct ratio estimator is more robust. Overall, even without machine learning, zero-lag statistics can play an important role in improving the cosmological constraints and benefit large-scale structure and expansion-history studies.",
+   "submitted_utc": "2026-11-30T09:21:31+00:00",
+   "estimated_listing_date": "2026-12-01",
+   "date_warning": "Identifier month differs from estimated listing month; verify announcement date."
+  },
+  {
+   "id": "2611.40789",
+   "title": "Roulettes: A weak lensing formalism for strong lensing -- III. Nonlinear propagation and extended images",
+   "authors": "Chris Clarkson",
+   "subjects": "astro-ph.CO; gr-qc; math-ph",
+   "abstract": "The stretching and bending of a strongly lensed image reflect how gravity acts across a beam of light. The nonlinear geodesic deviation equation is the fundamental equation governing this process: it describes how spacetime curvature changes the separation and relative directions of the rays. Roulettes express the resulting distortion as elementary patterns, extending convergence and shear to the shapes of extended images. We derive their propagation from this equation in general spacetimes, giving a complete local description of gravitational lensing degree by degree. We show how these patterns build strongly distorted images for a variety of lenses, including galaxy clusters, rotating black holes and gravitational waves. The examples reveal how the curvature encountered by a beam generates its image distortions, and how nonlinear propagation changes those distortions as the beam travels. Combining expansions about several rays reconstructs extended images and multiple images beyond the reach of a single expansion, with explicit error bounds for the analytic lens models.",
+   "submitted_utc": "2026-11-30T09:42:54+00:00",
+   "estimated_listing_date": "2026-12-01",
+   "date_warning": "Identifier month differs from estimated listing month; verify announcement date."
+  },
+  {
+   "id": "2611.40843",
+   "title": "Evolving dark energy after DESI: Nearby supernovae and an AdS future",
+   "authors": "Ioannis D. Gialamas",
+   "subjects": "astro-ph.CO",
+   "abstract": "We discuss the indications of evolving dark energy from fits to DESI baryon acoustic oscillation (BAO) measurements, compressed CMB data and the DES-SN5YR supernova sample. In fits using first-year DESI BAO data, excluding supernovae at $z<0.1$ substantially weakens the preference for evolving dark energy. The three-year DESI BAO measurements, however, favour a departure from $Λ$CDM when combined with CMB data alone. Both truncated parametrizations and canonical scalar-field models fit the combined data well without requiring a phantom phase. To explore the implications for the future expansion of the Universe, we consider a simple scalar-field model with a Higgs-like potential that accommodates a recent decrease in the dark energy density. Given the adopted datasets and priors, the posterior probability of a negative potential minimum is $93.8\\%$. Such a minimum would eventually lead to a reversal of the expansion and cosmological collapse.",
+   "submitted_utc": "2026-11-30T10:10:07+00:00",
+   "estimated_listing_date": "2026-12-01",
+   "date_warning": "Identifier month differs from estimated listing month; verify announcement date."
+  },
+  {
+   "id": "2611.40879",
+   "title": "Clustering leakage into estimated survey selection functions: a point-process framework generalising integral constraint",
+   "authors": "Antonio Farina, Alfonso Veropalumbo, Benjamin R. Granett, Enzo Branchini",
+   "subjects": "astro-ph.CO",
+   "abstract": "The selection function of a galaxy survey is usually estimated from the catalogue itself, by comparing the galaxy counts under different observing conditions. Because the counts also fluctuate with the large-scale structure, the estimate absorbs clustering signal. We aim at a common statistical description of the selection-function estimators in use, from binned completeness maps to neural networks, and at a framework to quantify the clustering they absorb and its effects. We describe the catalogue as a Poisson point process whose intensity follows the cosmological density field, thinned by the selection function. A broad class of estimators maximise the Poisson likelihood of unclustered galaxies and differ only in how the selection function is parametrised. Expanding the likelihood to first order in the density fluctuations, we derive, for any parametrisation, the clustering absorbed by the estimate and its effect on the measured correlation function. We test the results for binned maps on 100 simulated halo catalogues with a known selection function and on 1000 unclustered control catalogues, and compute the effect of the selection-function weights of BOSS DR12 CMASS. The absorbed clustering is a weighted average of the density field. The estimate therefore carries a sample-variance error on top of the Poisson one, and the measured correlation function is shifted by a generalised integral constraint, linear in the correlation function, which can be included in the model. For a binned map, each bin absorbs the mean overdensity of the region it occupies, and the global integral constraint is the single-bin case. On the simulated catalogues both effects, and a further term from the Poisson noise of the counts, match the predictions with no free parameter. On BOSS CMASS the leakage is negligible at BAO scales but becomes important at the largest scales, where the signal is weaker.",
+   "submitted_utc": "2026-11-30T10:31:15+00:00",
+   "estimated_listing_date": "2026-12-01",
+   "date_warning": "Identifier month differs from estimated listing month; verify announcement date."
+  },
+  {
+   "id": "2611.41018",
+   "title": "Testing Negative Effective Neutrino Mass Cosmologies with 21 cm Observations",
+   "authors": "YiCheng Dai, Wei Liao",
+   "subjects": "astro-ph.CO; hep-ph",
+   "abstract": "Recent baryon acoustic oscillation (BAO) measurements, when combined with cosmic microwave background (CMB) observations, have shown a preference for negative values of neutrino masses within the $Λ$CDM framework. In this work, we investigate whether future 21 cm observations can distinguish cosmologies with negative effective neutrino masses favored by CMB and BAO data from a reference cosmology with $\\sum m_ν\\simeq 0.06~{\\rm eV}$. Using two phenomenological extrapolation schemes, we obtain three representative cosmologies with negative effective neutrino mass whose predictions for CMB and BAO observables are consistent. We then calculate the corresponding 21 cm power spectra and perform a Fisher matrix analysis for these cosmologies. We find that 21 cm observations alone have limited ability to distinguish the three representative cosmologies from the reference cosmology, primarily due to degeneracies between neutrino mass and other parameters. Extending 21 cm observations to higher redshifts and imposing external Gaussian priors on cosmological parameters from CMB + BAO observations can reduce parameter degeneracies and improve the ability to distinguish cosmologies with negative neutrino mass from those with positive neutrino masses. Our results highlight the importance of combining future 21 cm observations with complementary cosmological constraints from future CMB + BAO observations in testing the negative effective neutrino-mass preference.",
+   "submitted_utc": "2026-11-30T12:16:51+00:00",
+   "estimated_listing_date": "2026-12-01",
+   "date_warning": "Identifier month differs from estimated listing month; verify announcement date."
+  },
+  {
+   "id": "2611.41070",
+   "title": "Gravitational waves from corrugated bubble walls",
+   "authors": "Ariel Megevand, Federico Agustin Membiela",
+   "subjects": "astro-ph.CO; hep-ph",
+   "abstract": "We study the production of gravitational waves during a first-order cosmological phase transition, taking into account a hydrodynamic instability that occurs when the velocity of a bubble wall is below a critical threshold. This instability causes exponential growth of wall deformations on a length scale much smaller than the bubble radius. Additionally, fluid perturbations grow within a thin region next to the bubble wall. We assume that the perturbations stop growing once they become nonlinear. While the gravitational wave spectrum from bubble collisions peaks at a frequency related to the bubble separation, the instability causes an additional peak at a higher frequency, related to the corrugation scale. Wall corrugation also affects the gravitational wave spectrum from bubble collisions, causing it to decrease faster beyond the new scale. We discuss the possibility of observing these effects with future gravitational wave observatories.",
+   "submitted_utc": "2026-11-30T12:41:48+00:00",
+   "estimated_listing_date": "2026-12-01",
+   "date_warning": "Identifier month differs from estimated listing month; verify announcement date."
+  },
+  {
+   "id": "2611.41134",
+   "title": "A statistical framework for the modelling of synchrotron emission",
+   "authors": "Zheng Zhang, Jens Chluba, Robert Watson",
+   "subjects": "astro-ph.CO; astro-ph.GA",
+   "abstract": "Flexible and fast synchrotron models are needed to interpret and separate emission components across radio and cosmic microwave background (CMB) frequencies. We develop a statistical framework for predicting and fitting optically thin synchrotron emission with Faraday rotation. It approximates spectra as linear combinations of basis spectra derived from single-electron radiation, weighted by generalised moments of the electron population, magnetic field and Faraday depth, including the correlations between them. The moments can be fitted as linear unknowns or linked through a specified population model. Tests on power-law, curved and aged electron populations, including correlated ensembles, demonstrate accurate predictions and representations of intensity and linear polarisation. Retaining correlations through joint moments avoids biases that arise when assuming statistical independence. At low noise, the intensity fits also outperform the tested empirical spectral laws for spectra that depart from a curved power law. Extrapolating lower-frequency fits to CMB frequencies, we find that the in-band spectral shape does not by itself fix the high-frequency departure from a power law, because for the examples used here the high-energy electrons that dominate at CMB frequencies are only weakly constrained by lower-frequency data. With broad frequency coverage and low noise, fits without an assumed electron spectrum extrapolate the tested smooth spectra to within a few per cent. An electron-spectrum model that contains the true spectrum reaches this accuracy from narrower bands and noisier data, while an incorrectly chosen model can fit the band within the noise but still miss the extrapolated intensity by tens of per cent. Because the moments are explicitly defined by the distribution, the fits also constrain the underlying physical parameters.",
+   "submitted_utc": "2026-11-30T13:08:03+00:00",
+   "estimated_listing_date": "2026-12-01",
+   "date_warning": "Identifier month differs from estimated listing month; verify announcement date."
+  },
+  {
+   "id": "2611.41188",
+   "title": "Field Realization Mass Function -- a code to investigate collapse barriers in non-Gaussian cosmologies",
+   "authors": "Sergey Pilipenko",
+   "subjects": "astro-ph.CO",
+   "abstract": "FRMF is a code which computes the dark matter halo mass function (MF) with several methods unified by the same principle: the MF is computed from a realization of a linear density field on a 3D grid by passing this density field through a barrier. This computation can be done in three ways: 1) exceedance fraction, which resembles the Press-Schechter method, 2) shoreline, which is an equivalent of excursion set methods, and 3) peak-patch, similar to the Bond and Myers 1996 proposition. For every method, a number of barriers can be applied: static, moving, and diffusing spherical collapse thresholds and ODE-based elliptical collapse criteria. The same density field can be used in FRMF and in simulations, enabling their direct comparison and reproducing the effects of box size, variance, and resolution in FRMF. The code can generate density fields for Gaussian and non-Gaussian cosmologies, including scale-dependent non-Gaussianity. Our analysis shows that the non-Gaussian case at high redshifts is a real challenge for most barriers. Across the tested methods, the best precision for the non-Gaussian MF can be obtained with the shoreline and peak-patch methods applied to the elliptical collapse barrier.",
+   "submitted_utc": "2026-11-30T13:41:38+00:00",
+   "estimated_listing_date": "2026-12-01",
+   "date_warning": "Identifier month differs from estimated listing month; verify announcement date."
+  },
+  {
+   "id": "2611.41301",
+   "title": "Atomic clocks, free-fall tests, and the relativistic galaxy dipole as probes of quintessence coupled to photons and dark matter",
+   "authors": "Alessandro Melchiorri",
+   "subjects": "astro-ph.CO; hep-ph",
+   "abstract": "We consider a light quintessence field that couples to photons through the gauge kinetic function and to cold dark matter through a conformal factor, with baryons minimally coupled, and ask which combination of its two couplings each available observable constrains. Three observables are compared: the secular drift of atomic-clock frequency ratios, the differential free fall of test masses, and the antisymmetric dipole of the cross-correlation function of two galaxy populations, a relativistic effect in a homogeneous background that arises when the two populations respond differently to the gravitational potential. A clock measures the coupling of the scalar to electromagnetism, multiplied by the present rate of change of the field. The background energy transfer measures the coupling of the scalar to cold dark matter, multiplied by the same rate of change; the dipole instead constrains a force-, range- and tracer-dependent combination that is quadratic in that coupling. We give, for each observable, the combination of parameters it constrains, and the assumptions needed to convert one combination into another. For a single unscreened scalar with linear conformal couplings, the rate of change of the field cancels between clock drift and background transfer, so a null clock result and a measured dark-sector transfer rate together bound the ratio of the two couplings without requiring the field trajectory to be known. Current Yb$^+$ data put that ratio below $2\\times10^{-7}$ if the transfer is five percent per Hubble time. Treating the two clock channels jointly, we find that imposing a grand-unified relation between the photon and mass-ratio couplings tightens the photon limit by less than ten percent, and that the mass-ratio channel reaches parity only for a response factor near $10^2$.",
+   "submitted_utc": "2026-11-30T14:39:26+00:00",
+   "estimated_listing_date": "2026-12-01",
+   "date_warning": "Identifier month differs from estimated listing month; verify announcement date."
+  },
+  {
+   "id": "2611.41484",
+   "title": "Helical Inflationary Magnetogenesis through the Dark Photon Portal",
+   "authors": "Debottam Nandi",
+   "subjects": "astro-ph.CO; gr-qc; hep-ph; hep-th",
+   "abstract": "We investigate inflationary helical magnetogenesis through a kinetic portal connecting visible and dark Abelian gauge fields. An inflaton-driven Chern-Simons interaction amplifies the dark gauge field, while kinetic mixing controls its interaction with charged matter. For a given canonical dark-field amplification in the constant-mixing approximation, the visible magnetic power scales quadratically with the effective mixing, whereas Schwinger-induced dissipation scales cubically within the steady-state conductivity approximation. This distinct parametric dependence allows Schwinger dissipation to be suppressed more efficiently than visible magnetic power, without introducing a parametrically small gauge kinetic eigenvalue. We derive analytical consistency conditions and illustrate the framework through coupled gauge-field evolution in a Starobinsky inflationary background. Adopting unity as the nominal threshold for significant background backreaction and cumulative dissipation, we identify representative parameter choices yielding indicative present-day magnetic amplitudes of order $10^{-16}\\,{\\rm G}$ with sub-parsec wavelengths for instantaneous reheating. Current-free estimates approach $10^{-15}\\,{\\rm G}$ near the onset of background backreaction, but exceed the adopted threshold for significant Schwinger dissipation. For an intervening matter-dominated reheating phase, the estimates scale as $T_{\\rm reh}^{1/3}$. The surviving magnetic amplitudes depend on current-induced damping, magnetic survival through reheating and subsequent helical magnetohydrodynamic evolution. The framework also provides potential connections to dark radiation, baryogenesis and chiral gravitational waves.",
+   "submitted_utc": "2026-11-30T16:00:34+00:00",
+   "estimated_listing_date": "2026-12-01",
+   "date_warning": "Identifier month differs from estimated listing month; verify announcement date."
+  },
+  {
+   "id": "2611.41500",
+   "title": "Is Dark Energy Dynamical? A Symbolic Regression Analysis",
+   "authors": "Andressa Mouta, Agripino Sousa-Neto, Jailson Alcaniz",
+   "subjects": "astro-ph.CO",
+   "abstract": "Recent cosmological observations have provided intriguing indications of dynamical dark energy, motivating approaches that can explore its evolution without imposing specific functional forms. In this work, we investigate the redshift dependence of the normalized dark-energy density, $X(z)\\equivρ_{\\rm DE}(z)/ρ_{\\rm DE,0}$, using Exhaustive Symbolic Regression (ESR). Our approach systematically explores analytical expressions within a prescribed space of mathematical operators and symbolic complexity, subject to physically motivated constraints. We constrain the resulting expressions using Type Ia supernovae, baryon acoustic oscillation, and cosmic microwave background observations, and assess their statistical performance and complexity through the Minimum Description Length (MDL) principle. Within the explored symbolic space and the adopted MDL criterion, the constant-density solution $X(z)=1$ is preferred, while several nonconstant expressions remain observationally viable, highlighting the limited ability of current cosmological observations to constrain the evolution of dark energy.",
+   "submitted_utc": "2026-11-30T16:07:02+00:00",
+   "estimated_listing_date": "2026-12-01",
+   "date_warning": "Identifier month differs from estimated listing month; verify announcement date."
+  },
+  {
+   "id": "2611.41581",
+   "title": "Inflationary Origins of Not-Quite-Primordial Black Holes",
+   "authors": "Soubhik Kumar, Gabriella Toryk",
+   "subjects": "astro-ph.CO; astro-ph.GA; hep-ph",
+   "abstract": "Primordial Black Holes (PBHs) provide compelling motivation to study an enhanced primordial power spectrum ($Δ_{\\mathcal{R}}^2$) on scales much smaller than a megaparsec. In single-field inflation models, these enhancements can be generated from extremely flat regions in the potential, often requiring substantial tuning of parameters. The recently proposed Not-Quite-Primordial Black Hole (NQPBH) scenario, motivated by observations of high redshift black holes by the James Webb Space Telescope, instead considers more moderate enhancements of the primordial scalar power spectrum, $Δ_{\\mathcal{R}}^2\\sim10^{-7}$. By focusing on two inflationary mechanisms, we show that these moderate enhancements can be generated with significantly reduced parameter fine tuning. First, we consider a Gaussian feature superimposed on an otherwise smooth background potential, while also providing a microscopic realization of the feature from a two-field model. Second, we investigate a heavy particle-production mechanism in which non-adiabatic production of an additional scalar field sources enhanced $Δ_{\\mathcal{R}}^2$. For the first scenario, we find ${\\cal O}(10\\%)$ tuning of parameters, while for the second essentially no fine tuning is required. Both scenarios can explain the observed abundance of `Little Red Dots' for plausible choices of astrophysical parameters. More generally, these mechanisms provide a way to generate supermassive black hole seeds in the early universe, with possible imprints on dark matter substructure.",
+   "submitted_utc": "2026-11-30T16:38:26+00:00",
+   "estimated_listing_date": "2026-12-01",
+   "date_warning": "Identifier month differs from estimated listing month; verify announcement date."
+  },
+  {
+   "id": "2611.41800",
+   "title": "Evolution of Cosmological Magnetic Fields from Ultralight Dark Matter",
+   "authors": "Abdias Aires",
+   "subjects": "astro-ph.CO; hep-ph",
+   "abstract": "We investigate the possible evolution paths of cosmological magnetic fields generated from ultralight dark matter after recombination. We consider a model in which the Chern-Simons coupling between the electromagnetic field tensor and an oscillating light pseudoscalar induces a tachyonic instability in the electromagnetic field, generating a magnetic field with a narrow peak at the critical resonant scale. By taking account of magnetohydrodynamic effects, we find that this peak is preserved through reionization until present cosmic time for a large region of parameter space, while turbulent decay beginning at generation constitutes a second large region. We also identify parameter values for which turbulent decay is delayed until reionization or the field remains in the overdamped regime from the time of its generation. From their imprints on large-scale structure and other cosmological observables, these evolution paths can be used to distinguish post-recombination from pre-recombination models of magnetogenesis.",
+   "submitted_utc": "2026-11-30T18:22:14+00:00",
+   "estimated_listing_date": "2026-12-01",
+   "date_warning": "Identifier month differs from estimated listing month; verify announcement date."
+  },
+  {
+   "id": "2611.41832",
+   "title": "Phantom crossing and cosmological constraints in a Hu-Sawicki-inspired f(Q) model",
+   "authors": "Giovanni Tuccio, Giovanni Montani, Alessandro Melchiorri",
+   "subjects": "astro-ph.CO",
+   "abstract": "We propose an extension of nonlinear symmetric teleparallel gravity inspired by the Hu-Sawicki model, $f(Q)=Q+2Λ+αμ^2(x-1)/(1+x)^2$, with $x=Q/μ^2$ where a single dimensionless parameter $α$ controls the departure from $Λ$CDM. The effective dark-energy equation of state crosses the phantom divide at $x_\\pm=3\\pm2\\sqrt2$ whatever the value of $α$, as happens for any deformation linear in $α$, while the redshift of the crossing is fixed by the scale $η=μ/H_0$. For $α$ > 0 the crossing is from phantom to quintessence-like behaviour, in the same direction as the DESI fits. Asking for a regular background for every $Q$ ($f_Q>0$ and an invertible Friedmann constraint) limits the deformation to $-1/3<α<0.962$. We test the background expansion against cosmic chronometers, DESI DR2 baryon acoustic oscillations, Planck distance priors and supernovae (Pantheon+, DES-Y5 with the Dovekie recalibration, and Union3), and include $fσ_8$ data only as an exploratory extension. Among the one-parameter extensions considered ($w$CDM, power-law and exponential $f(Q)$) the model gives the largest improvement, between a sixth and a quarter of that of the two-parameter $w_0w_a$ description. The analysis does not address the strong coupling of $f(Q)$ perturbations, and lunar laser ranging requires a screening mechanism not yet known for $f(Q)$.",
+   "submitted_utc": "2026-11-30T18:32:52+00:00",
+   "estimated_listing_date": "2026-12-01",
+   "date_warning": "Identifier month differs from estimated listing month; verify announcement date."
+  }
+ ],
+ "backfilled": true,
+ "estimated_listing_date": "2026-12-01",
+ "source": "https://export.arxiv.org/api/query",
+ "date_method": "Reconstructed from arXiv API v1 submission timestamps using the standard 14:00 America/New_York cutoff and known holiday deferrals; listing dates are estimates, not archived daily snapshots. Metadata may reflect later revisions; cross-lists/replacements and moderation delays are not reconstructed."
+}

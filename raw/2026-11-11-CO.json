@@ -1,0 +1,120 @@
+{
+ "category": "astro-ph.CO",
+ "fetched_utc": "2026-12-05T18:35:43.573688+00:00",
+ "listing_header": "Reconstructed listing for Wednesday, 11 November 2026 (estimated)",
+ "n_new": 12,
+ "papers": [
+  {
+   "id": "2611.13083",
+   "title": "Less is More: Unbiased Galaxy Clustering from Fewer Merger Trees",
+   "authors": "Oscar J. Hickman, Sownak Bose, Kai Wang, Carlton M. Baugh, Baojiu Li",
+   "subjects": "astro-ph.CO",
+   "abstract": "Galaxy clustering could strongly constrain galaxy formation models but is rarely used, because the two-point correlation function (2PCF) requires a complete galaxy catalogue at every point in parameter space. Semi-analytic models (SAMs) process each halo merger tree independently, so running a SAM on $m$ of $k$ disjoint partitions of the trees, each spanning the full box, cuts the cost by $k/m$. Because a halo's galaxies are kept or discarded together, one-halo pairs are diluted less than two-halo pairs, and the naive estimate overstates small-scale clustering by a factor $k/m$. We introduce the Sparse and Unbiased Clustering Estimator (SaUCE), which removes this bias with weights set by $m$ and $k$ alone. It has no free parameters, gives exactly unbiased pair counts, and applies to any catalogue built from a random subset of whole haloes and to any pair-count statistic. Running a SAM on 7 per cent of the P-Millennium merger trees, 68 per cent of random selections recover the full-box $ξ(r)$ at $z=0$ to within 0.05 dex in each bin from 0.03 to $30\\,h^{-1}\\,\\mathrm{Mpc}$, at a density of $10^{-2}\\,h^{3}\\,\\mathrm{Mpc}^{-3}$: a fourteen-fold computational saving. The required fraction rises with redshift and as the number density falls, is the same for two model variants, and transfers between boxes through the galaxy and pair counts. The scatter, derived in closed form, is strongly correlated between bins, so a likelihood must use the full covariance. A recipe for choosing the fraction makes the 2PCF affordable for model calibration and simulation-based inference.",
+   "submitted_utc": "2026-11-09T19:00:02+00:00",
+   "estimated_listing_date": "2026-11-11"
+  },
+  {
+   "id": "2611.13100",
+   "title": "Fast Scrambling Cosmology",
+   "authors": "Aliv Sahoo, Fatima Abbasi, Jake McNaughton, Niayesh Afshordi",
+   "subjects": "astro-ph.CO; gr-qc; hep-th",
+   "abstract": "Quantum gravity arguments such as trans-Planckian censorship suggest that de Sitter space can only last for a time of order $H^{-1}\\ln(M_{\\rm Pl}/H)$, corresponding to the fast-scrambling time of black hole and cosmological horizons. We ask whether this clock leaves an imprint on cosmic expansion, via a minimal modification of the Raychaudhuri equation that adds a term $-ΓH^2/\\ln(M_{\\rm Pl}^2/H^2)$ to $\\dot H$, with $Γ={\\cal O}(1)$. The slowly varying $σ\\equivΓ/\\ln(M_{\\rm Pl}^2/H^2)\\ll 1$ is nearly constant at late times. De Sitter space is replaced by a slowly evolving vacuum (an exact Lambert-$W$ solution), and for constant $σ$ the expansion rate is found in closed form for arbitrary matter sources. The correction acts as dark energy with two components: a vacuum mode with $w=-1+2σ/3$, and a term that integrates over the history of the cosmic fluids, so that any change in the equation of state of a species leaves a permanent residual; e.g., neutrinos becoming non-relativistic shift the dark energy density by ${\\cal O}(σm_ν^4)$. A covariant clock-field completion reproduces this background, and a term that rescales the gravitational constant governing cosmic expansion removes its short-wavelength instability in the dark-energy era. Big Bang nucleosynthesis constraints give a proxy bound $Γ=-3.7\\pm6.1$ (68% confidence), while the negative-$Γ$ branch qualitatively follows the $w_0w_a$CDM dark energy evolution inferred from DESI DR2 at $z\\gtrsim1$. The early-time tracking terms amount to a similar rescaling, for which existing fits to cosmic microwave background (CMB), baryon acoustic oscillation (BAO) and supernova data translate into the proxy estimate $Γ\\simeq-2.8\\pm0.9$ ($σ\\simeq-0.01$ today). These background-level results motivate a dedicated likelihood analysis of structure formation in this theory.",
+   "submitted_utc": "2026-11-09T19:00:06+00:00",
+   "estimated_listing_date": "2026-11-11"
+  },
+  {
+   "id": "2611.13345",
+   "title": "Millimeter-Wavelength Constraints on Circular Polarization of the Cosmic Microwave Background at Arcminute Scales with the Simons Array",
+   "authors": "POLARBEAR Collaboration, Kam Arnold, Darcy R. Barron, Yuji Chinone, Matthew R. Chu, Nicole Farias, Takuro Fujino, Masaya Hasegawa, Masashi Hazumi, Haruaki Hirose, Kailey Hwang, Ethan H. Ish, Jennifer Ito, Brian Keating, Adrian T. Lee, Anto I. Lonappan, Alec Miyashita, Lindsay Ng Lowry, Luke M. Porter, Shahed Shayan Arani, Praween Siritanasak",
+   "subjects": "astro-ph.CO; astro-ph.IM",
+   "abstract": "We present constraints on the cosmic microwave background (CMB) circular polarization anisotropy at arcminute angular scales, using dedicated measurements from the Simons Array taken with a quarter-wave plate and rotating half-wave plate. A detection of circular polarization in the CMB would probe a range of proposed generation mechanisms, from Standard Model astrophysics to physics beyond it. At an observing frequency of 90 GHz, we place constraints over the multipole range $300 \\leq \\ell \\leq 2000$, corresponding to angular scales of 5.4-36 arcmin, in bands of width $Δ\\ell = 100$, roughly tripling the highest multipole previously reached by a $V$-mode power spectrum measurement. Within this domain, we constrain the 95% confidence upper bound of $\\ell (\\ell+1) C_\\ell^{VV} / (2π)$ to range from $\\sim 22\\,μ\\mathrm{K}_\\mathrm{CMB}^2$ at the $\\ell = 350$ bandpower to $\\sim 3.5 \\times 10^3\\,μ\\mathrm{K}_\\mathrm{CMB}^2$ at the $\\ell = 1950$ bandpower. These limits are derived from $\\sim$2.5 months of observations of each of two small regions of the sky located away from the Galactic plane, totaling $\\sim$12 deg$^2$ of effective sky area. Because the methodology of this study marginalizes known foreground contamination, these bounds serve as robust, conservative limits on the true CMB circular polarization signal down to the sensitivity limits of the instrument. Additionally, we provide an experimental and analytical framework for implementing circular polarization observations on other telescopes by utilizing a quarter-wave plate and half-wave plate design.",
+   "submitted_utc": "2026-11-09T23:14:56+00:00",
+   "estimated_listing_date": "2026-11-11"
+  },
+  {
+   "id": "2611.13542",
+   "title": "OASIS: A Fast Dynamical Halo Finding Algorithm",
+   "authors": "Bayli Hayes, Edgar M. Salazar, Eduardo Rozo, Benedikt Diemer, Calvin Osinga, John Hugon, Vadim Bernshteyn, Ze'ev Vladimir",
+   "subjects": "astro-ph.CO",
+   "abstract": "In recent work (García et al. 2023), we advocated for defining a dynamical halo as the collection of particles that orbit their self-generated potential. Here we introduce the Orbiting-mass ASsIgnment Scheme (OASIS), a fast energy-based algorithm for constructing dynamical halo catalogs. Using single-snapshot information, OASIS achieves $\\simeq 9\\%$ scatter in orbiting mass estimates relative to the SPARTA particle-tracking algorithm. As an illustration of the applications enabled by OASIS, we use the Quijote and Erebos simulation suites to show that the $z=0$ dynamical halo mass function is nearly universal with respect to cosmology, and that it is well described by a modified Press-Schechter form with an effective collapse threshold $δ_{\\rm sc} = 1.54$ at intermediate masses. However, this description fails at high masses.",
+   "submitted_utc": "2026-11-10T04:06:12+00:00",
+   "estimated_listing_date": "2026-11-11"
+  },
+  {
+   "id": "2611.13567",
+   "title": "The unified bound dark energy--bound dark matter model confronted with DESI DR2, ACT and SPT-3G, and the Unite supernovae measurements",
+   "authors": "Jose Agustin Lozano Torres, Axel de la Macorra",
+   "subjects": "astro-ph.CO",
+   "abstract": "The unified bound dark energy-bound dark matter (BDE-BDM) model derives the whole dark sector from a single supersymmetric SU(3) dark gauge group, whose lightest meson is the dark energy and whose heavier bound states, created with a velocity $v_c$ when the group condenses, are the dark matter. Because the condensation scale $Λ_c$ is fixed by gauge-coupling unification, the dark-energy sector has no free parameter beyond those of $Λ$CDM, and the dark-matter sector adds only $v_c$. We confront the model with DESI DR2 baryon acoustic oscillations (BAO), the Planck, ACT DR6 and SPT-3G D1 CMB spectra, the combined ACT and SPT CMB lensing and the Unite supernovae. The measured condensation scale, $Λ_c=43.74\\pm0.11$ eV, lies inside the window $34^{+16}_{-11}$ eV predicted by unification, and the dark energy thaws without ever crossing the phantom divide, reaching $w_0=-0.9267\\pm0.0003$ today; it thus reproduces the DESI distances that $w_0w_a$CDM fits with a phantom past. BDE-BDM gives the best fit to the DESI DR2 BAO of the four models, reducing $χ^2_{\\rm BAO}$ by 20% with respect to $Λ$CDM, more than $w_0w_a$CDM, and over the full data combination it is statistically equivalent to both $Λ$CDM and $w_0w_a$CDM, with $\\ln B=-0.50$ and $-0.15$, while having two fewer dark-energy parameters than $w_0w_a$CDM. Within bound dark energy, bound dark matter is moderately preferred over cold dark matter, $\\ln B=+3.2$ with $Δχ^2=-9.0$, mostly from the CMB. The data now constrain the bound velocity from both sides, $v_c=0.37\\pm0.14$, which places the free-streaming cutoff of the matter power spectrum at $k_{1/2}=1.49\\,h$ Mpc$^{-1}$ and lowers the amplitude of structure to $S_8=0.807\\pm0.007$. Future high-redshift and Lyman-$α$ forest data, together with growth and lensing measurements, will therefore provide the decisive tests of the unified dark sector.",
+   "submitted_utc": "2026-11-10T04:36:02+00:00",
+   "estimated_listing_date": "2026-11-11"
+  },
+  {
+   "id": "2611.13733",
+   "title": "Scalar-Induced Gravitational Waves Probing Phase Transitions in the Standard Model and Beyond",
+   "authors": "Peizhi Du, Xiang-Xi Zeng, Jiahang Zhong",
+   "subjects": "astro-ph.CO; hep-ph",
+   "abstract": "Scalar-induced gravitational waves (SIGWs) are unique messengers of physics in the early Universe and possible sources for the observed data from pulsar timing arrays (PTAs). It has been demonstrated that SIGWs have the potential to probe cosmological phase transitions via measurement of the equation of state and sound speed of the cosmic thermal bath, which have non-trivial time dependence during phase transitions. In this work, we improve on existing studies of SIGWs in a time-dependent background with time-dependent initial conditions and an entropy-conserving thermal history of the Standard Model (SM). We provide possible physical explanations for features of the gravitational wave spectrum from phase transitions, the most prominent of which for a scale-invariant curvature spectrum is a step due to entropy dilution. We show that current and future gravitational wave observations across a wide range of frequencies can probe phase transitions in the SM and physics beyond the Standard Model (BSM). Signals from the QCD crossover appear around 10 nHz, inside the observable window of PTAs. We perform data analyses using NANOGrav 15-year data, showing a mild preference for the QCD crossover over standard radiation domination for two choices of curvature spectra. BSM phase transitions in the TeV range lead to signals around mHz, which are accessible in future space-based experiments such as LISA, Taiji and TianQin.",
+   "submitted_utc": "2026-11-10T08:36:39+00:00",
+   "estimated_listing_date": "2026-11-11"
+  },
+  {
+   "id": "2611.13756",
+   "title": "Self-Interacting Neutrinos in NEDE and DRMD Cosmologies: Posteriors, profiles and evidence using CLiENT",
+   "authors": "Magnus Uggerhøj, Tobias Johannessen, Jeppe Pagaard Thybo, Steen Hannestad, Thomas Tram",
+   "subjects": "astro-ph.CO",
+   "abstract": "A large number of extensions of the $Λ$CDM model have been proposed as solutions to the Hubble tension, but they are almost always tested separately. Combinations of such models are rarely studied, and one reason is that their parameter spaces are very costly to explore with standard methods. Here we study a combination of two models which have each been proposed as a solution: self-interacting neutrinos (SI$ν$) and the dark radiation matter decoupling (DRMD) of hot new early dark energy. The SI$ν$+DRMD model has twelve cosmological parameters, a bimodal posterior in the neutrino self-interaction and several flat directions in parameter space, and it can only be investigated in detail because we use the likelihood emulator CLiENT. With emulators trained on about $3\\times 10^5$ likelihood evaluations per dataset we obtain posteriors, best fits and profile likelihoods for the model and for the models nested within it, and all quoted $χ^2$ values are calculated with the true likelihood. We use two data combinations, both with and without the SH0ES calibration: a conservative one consisting of Planck, DESI BAO and Pantheon+ supernovae, and a more aggressive one in which the small-scale CMB spectra come from ACT and SPT. With the most aggressive combination, the SI$ν$+DRMD model provides a much better fit than either SI$ν$ or DRMD on its own, and its posterior gives $H_0 = 70.94\\pm 0.60$ km/s/Mpc. It lowers the $χ^2$ of $Λ$CDM by 27.6, compared with 9.9 for DRMD and 4.0 for SI$ν$, i.e. by more than the sum of the two ($Δ$AIC = -15.7 relative to DRMD, in terms of the Akaike information criterion). This shows that combined models can fit the data considerably better than the individual models, and it demonstrates the value of being able to analyse such complex models in detail.",
+   "submitted_utc": "2026-11-10T08:57:41+00:00",
+   "estimated_listing_date": "2026-11-11"
+  },
+  {
+   "id": "2611.13806",
+   "title": "Impact of Primordial Magnetic Field-induced Small-scale Power on Non-linear Structure Formation and Cosmic Reionization",
+   "authors": "Hiten, Kanhaiya Lal Pandey, Rajesh Mondal, Subinoy Das, Sharanya Sur",
+   "subjects": "astro-ph.CO",
+   "abstract": "Primordial magnetic fields (PMFs) can enhance small-scale matter perturbations and alter halo formation and reionization. We evolve PMF-modified initial spectra with collisionless $N$-body simulations and use the halo catalogues as sources for semi-numerical ionization and 21-cm brightness-temperature fields in the saturated spin-temperature limit. We compare $Λ$CDM with four PMF models, $B_0=100$, $130$, $150$, and $170\\,\\mathrm{pG}$, at $n_B=-2.9$. With cosmology and source prescriptions fixed, the PMF models show enhanced small-scale clustering, more early low-mass haloes and earlier reionization. Their volume-averaged reionization midpoints advance by $Δz_{50}\\simeq0.50$--$2.14$, with changes in ionization morphology and 21-cm power spectra. The Thomson optical depth rises from $τ_{\\rm e}\\simeq0.0547$ for $Λ$CDM to $0.0595$--$0.0786$. These simulation-relative offsets span $0.66$--$3.28$ times the Planck 2018 uncertainty, $σ_τ=0.0073$, and are not exclusion significances. The common source efficiency $N_{\\rm ion}$ is calibrated to a reference history approaching ionization completion near $z\\sim6$ and an optical depth close to Planck 2018, without model-specific retuning. We omit subsequent magnetic-field evolution and dissipative magnetic heating. Observational bounds require joint treatment of astrophysical degeneracies and numerical uncertainties.",
+   "submitted_utc": "2026-11-10T09:38:12+00:00",
+   "estimated_listing_date": "2026-11-11"
+  },
+  {
+   "id": "2611.13829",
+   "title": "Stable cosmology under flexible covariances: Rescaling and cross-survey correlations in DESI BAO and supernova data",
+   "authors": "Eleni-Anna Kolonia, Haoye Li, Hanyu Zhang, Niayesh Afshordi",
+   "subjects": "astro-ph.CO",
+   "abstract": "Combinations of cosmic microwave background (CMB), baryon acoustic oscillation (BAO), and Type Ia supernova (SN) data currently favor evolving dark energy over $Λ$CDM at the $\\sim 3$--$4σ$ level, making it important to test whether this preference could be driven by imperfectly modeled uncertainties. We introduce a phenomenological framework in which the published covariance of each dataset is rescaled by a free parameter and the SN compilations are allowed effective cross-survey correlations. We apply it to DESI DR2 BAO, Planck 2018 temperature and polarization data, and a joint likelihood of Pantheon+, Union3, and DES-Dovekie constructed on a common redshift basis. The DESI, Union3, and DES-Dovekie data are consistent with their published covariances, while Pantheon+ shows a mild preference for additional covariance. In all cases the data still allow error bars up to $\\sim 1.7$ times larger than published at 95% credibility, yet freeing the rescaling parameters improves the best fit by $Δχ^2 < 1$. Pantheon+ and Union3 exhibit a clear positive effective correlation, $r\\simeq 0.4$--$0.5$, plausibly reflecting their shared supernovae; the Pantheon+--DES-Dovekie correlation is weaker and model dependent, and the Union3--DES-Dovekie correlation is consistent with zero. The added covariance freedom broadens the cosmological constraints without shifting them: for the full data combination, the improvement of $w_0w_a$CDM over $Λ$CDM changes only from $Δχ^2 = 12.8$ to $12.3$ (nominally $3.15σ$ to $3.07σ$). The preference for evolving dark energy is therefore robust to covariance misestimation of the form considered here.",
+   "submitted_utc": "2026-11-10T09:56:25+00:00",
+   "estimated_listing_date": "2026-11-11"
+  },
+  {
+   "id": "2611.14086",
+   "title": "Cosmic String Networks with Time-Varying Tension: Field-Theory Simulations and an Analytic Model",
+   "authors": "José Correia, Ivan Rybak",
+   "subjects": "astro-ph.CO; hep-ph",
+   "abstract": "Cosmic string networks are predicted in some early-Universe scenarios, and in certain models, the string tension becomes a function of time. Here, for the first time, we perform numerical field-theory simulations of cosmic string networks with time-varying tension in an expanding Universe. We use a modified Abelian-Higgs model in which the tension varies as a power law of the scale factor $a$, that is, $μ\\propto a^{-2m}$. We perform simulations on grids containing $8192^3$ grid points, with $m\\in[-0.5,0.5]$, during radiation- and matter-dominated epochs. We find that, in our model, a string network forms only when the potential decreases more slowly than the amplitude of field oscillations redshifts due to the expansion of the Universe. Once formed, the network evolves according to the standard scaling behavior predicted by the velocity-dependent one-scale (VOS) model. To interpret these results, we compare the predictions of the VOS model with time-dependent tension to the asymptotic values obtained from the numerical simulations. Overall, we find good agreement between the numerical field-theory simulations and the calibrated VOS model. These results shed light on the evolution of cosmic string networks with time-varying tension and have potential implications for their observational signatures.",
+   "submitted_utc": "2026-11-10T13:49:54+00:00",
+   "estimated_listing_date": "2026-11-11"
+  },
+  {
+   "id": "2611.14456",
+   "title": "Connecting field-level and n-point function measurements of galaxy bias",
+   "authors": "Hsiang-Ming Huang, Henrique Rubira, Fabian Schmidt",
+   "subjects": "astro-ph.CO",
+   "abstract": "Precise measurements of galaxy bias parameters are essential for extracting cosmological information from galaxy surveys. Field-level analyses infer bias coefficients at a finite cutoff $Λ$, typically related to the lattice resolution, while $n$-point function analyses typically adopt renormalization conditions defined in the low-$k$ limit. In this work, we use the renormalization group (RG) to relate field-level measurements at different cutoffs and connect them to $n$-point function measurements. We generate mock galaxy fields with a Lagrangian perturbation theory forward model and a galaxy bias expansion, and then measure the bias parameters across a range of cutoffs. We show that the RG predictions describe the measured running and, in the limit $Λ\\to 0$, agree with the (tree-level) $n$-point function measurements of first-order $b_δ$ and second-order $b_{δ^2}, b_{{G}_2}$. We also measure the running on halo catalogs based on full $N$-body simulations and show that the RG prediction describes the measurements well within the predicted systematic errors. Our results establish the RG flow as a natural formulation for relating galaxy bias measurements at different cutoffs and connecting the schemes used in field-level and $n$-point function analyses.",
+   "submitted_utc": "2026-11-10T18:23:46+00:00",
+   "estimated_listing_date": "2026-11-11"
+  },
+  {
+   "id": "2611.14584",
+   "title": "A Positive Turn: Coupled Quintessence and Cosmological Neutrino Masses",
+   "authors": "Tian-Nuo Li, William Giarè, Guo-Hong Du, Eleonora Di Valentino, Luis A. Anchordoqui, Shao-Jiang Wang, Xin Zhang, Rong-Gen Cai",
+   "subjects": "astro-ph.CO; gr-qc; hep-ph; hep-th",
+   "abstract": "In $Λ$CDM, the CMB and DESI BAO upper limits on the total neutrino mass are in tension with the lower bounds from oscillation experiments, and analyses allowing negative effective masses favor negative values. We investigate whether a coupled quintessence (CQ) model in which dark matter interacts with a canonical scalar field $φ$ through an exponential mass coupling $m_{\\rm c}(φ)\\propto e^{-βφ/M_{\\rm Pl}}$ can alleviate this tension. Combining CMB, DESI, and supernova data, we find that CQ yields neutrino-mass constraints comparable to those obtained in CPL and consistent with oscillation experiments within $2σ$ for normal ordering, without requiring the scalar-field equation of state to cross the phantom divide. We further show that it alleviates the tension more effectively than alternative interacting dark energy models that instead favor more negative effective masses. This comparison shows that whether dark sector interactions can relax neutrino mass bounds ultimately depends on the interplay of their effects on primary CMB anisotropies, geometry, growth, and lensing.",
+   "submitted_utc": "2026-11-10T06:01:31+00:00",
+   "estimated_listing_date": "2026-11-11"
+  }
+ ],
+ "backfilled": true,
+ "estimated_listing_date": "2026-11-11",
+ "source": "https://export.arxiv.org/api/query",
+ "date_method": "Reconstructed from arXiv API v1 submission timestamps using the standard 14:00 America/New_York cutoff and known holiday deferrals; listing dates are estimates, not archived daily snapshots. Metadata may reflect later revisions; cross-lists/replacements and moderation delays are not reconstructed."
+}

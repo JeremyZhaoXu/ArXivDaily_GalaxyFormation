@@ -1,0 +1,138 @@
+{
+ "category": "astro-ph.CO",
+ "fetched_utc": "2026-12-05T18:35:43.573688+00:00",
+ "listing_header": "Reconstructed listing for Monday, 09 November 2026 (estimated)",
+ "n_new": 14,
+ "papers": [
+  {
+   "id": "2611.08583",
+   "title": "DarkMatterFM-Registry: A Machine-Readable Registry of Dark-Matter Models Extracted from the arXiv Literature",
+   "authors": "Ioana A. Zelko, Jo Bovy, Nolan Koblischke",
+   "subjects": "astro-ph.CO; astro-ph.IM; hep-ph",
+   "abstract": "To use a dark-matter model one needs to know what defines it, which observables it affects, which codes and likelihoods evaluate it, and under what assumptions a published bound applies. That information is scattered across tens of thousands of papers. We present DarkMatterFM-Registry, a machine-readable registry of dark-matter models extracted from arXiv full texts by a staged large-language-model (LLM) pipeline: 6,145 structured model cards, validated against a seven-file JSON Schema suite, ranked by expected value for observational follow-up, and enriched for the top ~2,000 with observables, constraints, and theory-to-observable routes. Schema checks pass 97.8% of cards, and an LLM-judged accuracy study on a stratified card sample finds 81% of section verdicts correct, 18% partially correct, and none hallucinated. As a first application we turn the registry into a priority-weighted roadmap of 25 concrete projects the community could build. The roadmap is built by judging every computational step of every enriched model's theory-to-observable routes as available, partial, or missing, and aggregating the resulting typed gaps weighted by model priority. We find that what blocks the most high-priority models is not missing theory but missing shared infrastructure: model files for existing relic-abundance solvers, a general non-cold Boltzmann-code framework, reusable indirect-detection likelihoods, and a Lyman-$α$ forest likelihood for non-cold dark matter (the largest gap for structure-formation probes). The model cards, schemas, roadmap, and ranking are released making the project reproducible and the cards available for the community.",
+   "submitted_utc": "2026-11-05T19:00:01+00:00",
+   "estimated_listing_date": "2026-11-09"
+  },
+  {
+   "id": "2611.08585",
+   "title": "Primordial or Post-Inflationary: Distinguishing the Origin of Scale-Dependent Features in the CMB",
+   "authors": "Matteo Braglia, Wenzer Qin, Xingang Chen, Tracy R. Slatyer",
+   "subjects": "astro-ph.CO; gr-qc; hep-ph",
+   "abstract": "Physics beyond the Standard Model, whether of primordial or post-inflationary origin, can leave scale-dependent signals in the anisotropies of the Cosmic Microwave Background (CMB). In this work, we study how distinguishable these broad classes of signals are and quantify their level of degeneracy. In this initial investigation, for primordial features, we limit ourselves to those of the ``sharp'' and ``resonant'' kinds; for post-inflationary features, we consider two qualitatively distinct models: exotic energy injection, which deposits energy into the primordial plasma and modifies the global thermodynamic history, and early dark energy (EDE), which affects the CMB through the background expansion and gravitational perturbations. By studying representative examples, we find that while primordial features can leave oscillatory signatures in the CMB power spectrum with essentially arbitrary frequency and running, the post-inflationary models considered here produce qualitatively different patterns that cannot generically reproduce the characteristic running of primordial feature oscillations. We verify these findings first with a principal component analysis, and show using only the most significant principal components that there are no significant degeneracies between the primordial and post-inflationary features considered here, and secondly with a full likelihood analysis, which shows that the resulting posteriors do not change significantly when considering individual classes of models or combinations of primordial/post-inflationary features. While the two post-inflationary models probe distinct physical mechanisms and both are implemented in a simplified, phenomenological fashion, the methods used in this work can be generalized to include more realistic signals or other classes of signals.",
+   "submitted_utc": "2026-11-05T19:00:01+00:00",
+   "estimated_listing_date": "2026-11-09"
+  },
+  {
+   "id": "2611.08589",
+   "title": "Anisotropic three-point statistics of the peculiar velocity and galaxy density fields: modelling in Fourier and configuration space",
+   "authors": "M. Guidi, A. Farina, A. Nusser, E. Branchini",
+   "subjects": "astro-ph.CO",
+   "abstract": "By the equivalence principle, large-scale peculiar velocities provide a kinematical probe of the matter distribution independent of the biased galaxy distribution. Their three-point correlation with galaxies assesses the nonlinear coupling between cosmic flows and the surrounding density field. We develop a tree-level model of the anisotropic correlation between one line-of-sight peculiar velocity and two galaxy densities in redshift space, including quadratic and tidal galaxy bias. Starting from the corresponding velocity-divergence bispectrum, we derive predictions in both Fourier and configuration space through a spherical-harmonic expansion. We test the Fourier-space calculation against a closed-form expression and assess the numerical convergence of the configuration-space predictions. For a fiducial model, the signal is dominated by a dipolar dependence on triangle orientation relative to the line of sight, while subdominant multipoles distinguish the responses to growth and galaxy bias. In configuration space, the baryon acoustic oscillation (BAO) feature depends on which triangle side crosses the acoustic scale and on the velocity projection. We also relate the model to the density-weighted statistic measured by peculiar-velocity catalogues and formulate estimators for its observable multipoles. This framework supports future measurements and covariance analyses needed to establish the additional cosmological information carried by velocity-density three-point correlations.",
+   "submitted_utc": "2026-11-05T19:00:03+00:00",
+   "estimated_listing_date": "2026-11-09"
+  },
+  {
+   "id": "2611.08630",
+   "title": "VENUS: Strong Lens Mass Models and Einstein Radii of 60 Galaxy Clusters",
+   "authors": "Masamune Oguri, Vasily Kokorev, Shun Nishida, Yoshinobu Fudamoto, Seiji Fujimoto, Dan Coe, Johan Richard, Jose M. Diego, Fengwu Sun, Lukas J. Furtak, Maruša Bradač, Larry D. Bradley, John Chisholm, Christopher J. Conselice, Miroslava Dessauges-Zavadsky, Henry C. Ferguson, Steven L. Finkelstein, Brenda L. Frye, Mauro González-Otero, Tiger Yu-Yang Hsiao, Kotaro Kohno, Ray A. Lucas, José M. Palencia, Richard Pan, Massimo Ricotti, Gregor Rihtaršič, Luke Robbins, Chris Willott",
+   "subjects": "astro-ph.CO",
+   "abstract": "We present the strong lens mass modeling result of 60 galaxy clusters targeted by Vast Exploration for Nascent, Unexplored Sources (VENUS), the James Webb Space Telescope (JWST) multi-epoch Treasury program. We obtain refined mass models for the 60 clusters with the glafic software by fitting positions of $\\sim 4500$ multiple images, $\\sim 1150$ of which are newly identified multiple images with help of multi-band JWST images. Each cluster contains typically $\\sim 50$ multiple images, thanks to the selection of target clusters based on their high lensing strengths. We validate our models with the Jackknife method. The median Einstein radius is $\\sim 30''$ and the distribution of the Einstein radii extends out to $\\sim 60''$ for the source redshift of 9, which confirms that their lensing strengths are indeed among the highest known to date. For the source redshift of 9, we identify MACS J0717.5+3745, MACS J0600.1$-$2008, and PLCK G287.0+32.9 as clusters with the largest Einstein radii as well as the largest areas of the high-magnification ($|μ|>10$) regions. We find that the observed Einstein radii of VENUS clusters are fully compatible with the standard cold dark matter model.",
+   "submitted_utc": "2026-11-05T19:26:11+00:00",
+   "estimated_listing_date": "2026-11-09"
+  },
+  {
+   "id": "2611.08633",
+   "title": "Short-term optical monitoring of quadruply imaged quasars",
+   "authors": "L. J. Goicoechea, V. N. Shalyapin, A. Esteban-Gutiérrez, R. Gil-Merino, M. Serra-Ricart",
+   "subjects": "astro-ph.CO",
+   "abstract": "We present two case studies to demonstrate that short-term optical monitoring campaigns of quadruply imaged quasars (quads) reveal their astrophysical potential. Using the Liverpool Telescope and the third facility of the Two-meter Twin Telescope (TTT3), we monitored the quads QSO 2237+0305 and PS J0147+4630 in the gr bands between July 2025 and January 2026. For QSO 2237+0305, the resulting light curves revealed microlensing variability over a timescale of ~150 days. The g-band difference light curve between images A and B was then used to reliably constrain the half-light radius of the g-band source within the 3.5-16 lt-day range (1σ confidence level). For PS J0147+4630, we derived new constraints on the AB and AC time delays from the r-band light curves of the ABC images in an arc-like configuration, obtaining 2σ uncertainties of ~2 days. These constraints were used to shed light on the lensing mass distribution. Overall, our results validate the design of short-term optical monitoring campaigns of quads as valuable astrophysical tools in the era of large-scale surveys. The proof of concept relies on observations with ground-based 2mclass telescopes that lack sophisticated systems to correct for optical distortions caused by atmospheric turbulence, and we indicate the astro-photometric properties of the targets and the monitoring strategies needed to achieve success with these telescopes. Additionally, this work represents the first validation of the TTT3 facility for precision photometric monitoring of gravitationally lensed quasars.",
+   "submitted_utc": "2026-11-05T19:29:16+00:00",
+   "estimated_listing_date": "2026-11-09"
+  },
+  {
+   "id": "2611.08636",
+   "title": "Nonstandard Dark Matter at Nonlinear Scales",
+   "authors": "Rafael C. Nunes",
+   "subjects": "astro-ph.CO; hep-ph",
+   "abstract": "We investigate how two extensions of the standard $Λ$CDM scenario affect the evolution of the matter density and velocity divergence fields, from the linear regime to deeply nonlinear scales, using $N$-body simulations. We consider two well-motivated scenarios in which the canonical properties of dark matter (DM) are modified. In the first scenario, DM interacts with dark energy (DM--DE interaction). In the second scenario, we allow the DM equation-of-state parameter to deviate from the canonical pressureless limit, $w_{\\rm DM}=0$. For the coupled DM--DE scenario, we find significant and scale-dependent deviations from $Λ$CDM of order $50$--$100\\%$ in the matter power spectrum, persisting throughout the nonlinear regime, with the velocity divergence spectra providing complementary and partially independent sensitivity. For the $w_{\\rm DM} \\neq 0$ scenario, we find systematic but remarkably small deviations confined within $5\\%$ across all scales probed. Our results identify which scales carry the greatest discriminatory power between these nonstandard scenarios and $Λ$CDM. We show that testing these models with current and forthcoming LSS surveys, through the analysis of density and/or velocity fields, will require a deeper theoretical understanding and accurate nonlinear modelling before robust constraints can be derived from observational data.",
+   "submitted_utc": "2026-11-05T19:32:03+00:00",
+   "estimated_listing_date": "2026-11-09"
+  },
+  {
+   "id": "2611.08702",
+   "title": "Modified Newtonian Dynamics and galaxy clusters",
+   "authors": "Francoise Combes",
+   "subjects": "astro-ph.CO",
+   "abstract": "First proposed by Milgrom in 1983 as an alternative to the standard Cold Dark Matter (CDM) paradigm, Modified Newtonian Dynamics (MOND) has gained renewed momentum in light of persistent non-detections of exotic dark matter particles and growing tensions facing CDM on galactic scales. While MOND perfectly reproduces galactic rotation curves, it encounters notable challenges in explaining the equilibrium of galaxy clusters. Although it reduces the overall dark matter budget in these massive systems, an unidentified mass component remains required. This paper investigates the hypothesis that this missing mass is baryonic: composed of non-radiating ordinary matter such as stellar remnants, gas too diffuse to initiate star formation, or compact, ultra-dense clouds of cold molecular gas with low volume filling factors. Using a sample of 106 clusters mapped in X-rays, emitted by the hot intra-cluster medium (ICM) composing most of the visible mass, we derive first the total mass within the Newtonian dynamics, assuming hydrostatic equilibrium and spherical symmetry. Then, with the modified Poisson equation, we reconstruct the spatial distribution of the invisible missing matter within the MOND framework. In the sample, the relaxed systems harboring cooling flows, known as cool-core clusters, have the highest peaks of dark missing mass. Its density profile reveals a pronounced central concentration bounded by a steep truncation immediately beyond a core radius of 20-30 kpc, confirming previous studies. MOND reduces the necessary dynamical mass by a factor of 4 to 10. The residual missing mass is proportional to the total gas mass, being roughly twice lower.",
+   "submitted_utc": "2026-11-05T21:00:42+00:00",
+   "estimated_listing_date": "2026-11-09"
+  },
+  {
+   "id": "2611.09362",
+   "title": "Primordial non-Gaussianity as a large-scale cosmic-web bias",
+   "authors": "Kilian Peraza Vera, Francisco-Shu Kitaura, Francesco Sinigaglia",
+   "subjects": "astro-ph.CO; gr-qc; hep-th",
+   "abstract": "Primordial non-Gaussianity is a unique probe of the physics of inflation, but its large-scale-structure signature is difficult to measure because it appears on the largest, most cosmic-variance-limited modes. The standard view of local-type primordial non-Gaussianity is isotropic: it induces a scale-dependent correction to tracer bias, $Δb(k)\\propto f_{\\rm NL}k^{-2}$, on large scales. Here we show that the same large-scale response can be reformulated as an anisotropic, nonlocal environmental-bias effect. Motivated by the spectral cosmic-web hierarchy of Kitaura and Sinigaglia, we define a Hessian field $\\mathcal{H}_{ij}(\\bf{x})\\equiv\\partial_i\\partial_j\\nabla^{-4}δ(\\bf{x})$, whose trace obeys $\\mathrm{Tr}\\mathcal{H}=\\nabla^{-2}δ$ and therefore carries the same $k^{-2}$ enhancement that appears in the Dalal et al. scale-dependent-bias term. Diagonalizing $\\mathcal{H}_{ij}$ defines four large-scale web environments, analogous to knots, filaments, sheets, and voids, although operating on scales much larger than the conventional nonlinear cosmic web. We assign one weight to each environment and test the construction with the AbacusPNG suite of local-PNG $N$-body simulations, using $f_{\\rm NL}=\\{-100,-30,30,100\\}$. We show that these four weights reproduce the large-scale $k^{-2}$ rise of the tracer bias. We further show that existing halo catalogs without PNG can be post-processed to imprint an effective $f_{\\rm NL}$ signature. Beyond mock generation, the resulting cosmic-web response motivates an observational statistic based on changes in tracer occupation of large-scale environments relative to a matched Gaussian reference, complementary to the conventional low-$k$ power spectrum.",
+   "submitted_utc": "2026-11-06T12:01:52+00:00",
+   "estimated_listing_date": "2026-11-09"
+  },
+  {
+   "id": "2611.09546",
+   "title": "Through Ups and Downs: the Transient Lensing Behaviour of SIDM halos undergoing Core Collapse",
+   "authors": "Frank C. van den Bosch, Yarone M. Tokayer",
+   "subjects": "astro-ph.CO; astro-ph.GA",
+   "abstract": "Self-interacting dark matter (SIDM) haloes can become extremely dense following gravothermal core collapse, motivating their use as explanations for unusually concentrated gravitational lenses. Using an emulator calibrated on gravothermal fluid calculations, we investigate whether increasing central density necessarily strengthens lensing. We follow initially Navarro-Frenk-White (NFW) haloes through core formation and collapse deep into the short-mean-free-path regime, and compute finite-source magnifications, critical curves, and source-plane lensing cross sections for isolated spherical haloes with elastic, velocity-independent self-interactions, including external shear in selected calculations. Lensing strength evolves non-monotonically: it initially decreases during core formation, rises during early collapse, and generally declines at later stages despite continued growth of the central density. This decline accompanies the emergence of a dense inner core whose mass and radius decrease within a more extended, lower-density core. Time-averaged enhancement relative to NFW haloes depends on the lensing statistic, halo concentration, and interaction cross section. Generalized NFW haloes with central cusps $ρ\\propto r^{-γ}$ with $γ\\geq 2$ always have larger lensing efficacies than core-collapsed SIDM haloes of equal mass and are therefore poor proxies, including in terms of the demographics (size and radial thickness) of arcs and Einstein rings. The core collapse stage at which SIDM haloes are optimal lenses coincides with the epoch at which the characteristic core surface density is close to critical, which typically occurs during the early stages of core collapse. These results demonstrate that central density alone is insufficient to characterize SIDM lensing and that its evolving mass distribution must be modelled explicitly.",
+   "submitted_utc": "2026-11-06T14:54:10+00:00",
+   "estimated_listing_date": "2026-11-09"
+  },
+  {
+   "id": "2611.09743",
+   "title": "Does DESI point towards transient cosmic acceleration?",
+   "authors": "Muhammad Ahmad, Saddam Hussain, Ayodeji Ibitoye, Yi'an Zhao, Ming Zhang, Lang Cui",
+   "subjects": "astro-ph.CO; gr-qc",
+   "abstract": "We investigate an oscillatory equation of state for dark energy that oscillates around the mean value $-1$ and includes a source term proportional to the cube of the number of e-folds. Due to this source term, the oscillation amplitude shifts towards the $w_{\\rm de}<-1$ regime at higher redshifts, whereas in the future, the source term drives the oscillation amplitude towards the $w_{\\rm de}>-1$ regime. As the equation of state enters the $w_{\\rm de}>-1$ regime in the future, the dark energy density dilutes, causing the Hubble parameter to decrease asymptotically towards zero, so that the present acceleration is transient: the Universe transitions to decelerated expansion and approaches a static state as $a\\to\\infty$, without ever contracting. We compare this equation of state with BellDE, CPL and flat $Λ$CDM. We confront the model with a combination of datasets, including Planck, DESI BAO and three different supernova compilations: Pantheon+, Union3 and DES-Dovekie. We compare the log-evidence of each model with that of $Λ$CDM. The dynamical dark energy models yield $H_0$ values in the range $66.0^{+0.80}_{-0.79}$--$67.84^{+0.69}_{-0.74}\\,{\\rm km\\,s^{-1}\\,Mpc^{-1}}$, with matter density values in the range $Ω_{\\rm m}=0.3067^{+0.0073}_{-0.0072}$--$0.3271^{+0.0083}_{-0.0080}$ across all the combinations. These values are consistent with those of the baseline model, apart from a mild upward shift in $Ω_{\\rm m}$ for the Union3 combination. Among all the models, BellDE yields comparatively stronger Bayesian evidence than the other models, with weak evidence for the Pantheon+ compilation and moderate evidence for the Union3 and DES-Dovekie compilations. The sourced oscillatory model yields inconclusive evidence for Pantheon + and Union3, while weak evidence for DES-Dovekie relative to $Λ$CDM.",
+   "submitted_utc": "2026-11-06T17:16:01+00:00",
+   "estimated_listing_date": "2026-11-09"
+  },
+  {
+   "id": "2611.09829",
+   "title": "Odd Loops: What Structures Can Produce a Parity-Violating Inflationary Trispectrum?",
+   "authors": "William Ortolá Leonard, Zachary Slepian",
+   "subjects": "astro-ph.CO",
+   "abstract": "Non-Gaussian perturbations generated during inflation can often be described perturbatively via integrals of kernels acting on Gaussian fields. In this work, we investigate, in a model-independent manner, whether these kernels can produce parity-violating (PV) contributions to the trispectrum, and which Wick's theorem contraction configurations of the Gaussian fields lead to them. In detail, we evaluate all possible contraction configurations arising from the third- and second-order density perturbations. We find that, for the third-order perturbations, only one configuration can support PV contributions, as it retains three independent wave-vectors. In contrast, none of the four second-order perturbation contraction configurations can produce a PV contribution under statistical isotropy. These results offer a first step toward deriving kernels from inflationary models capable of generating a PV trispectrum. Such kernels could then be used to perform PV searches with current and upcoming galaxy redshift surveys such as DESI, Roman, SPHEREx, and Euclid, and photometric efforts such as LSST. Our results also offer a guide for exploration of PV with CMB data-sets such as Planck.",
+   "submitted_utc": "2026-11-06T18:16:06+00:00",
+   "estimated_listing_date": "2026-11-09"
+  },
+  {
+   "id": "2611.09856",
+   "title": "Lessons from double-plane lenses for galaxy profiles, the Hubble tension, and the mass-sheet degeneracy",
+   "authors": "Daniel P. Johnson, Martin Millon, Pierre Fleury, Giacomo Queirolo, Tian Li, Wolfgang J. R. Enzi, Daniel J. Ballard, Duncan Bowden, Thomas E. Collett, Daniel Gilman",
+   "subjects": "astro-ph.CO",
+   "abstract": "Double-plane lenses, like single-plane lenses, are subject to the mass-sheet degeneracy, a fundamental limit to our knowledge of the deflector mass profiles from lensing. However, with a prior on the relative expansion history, unlike in the single-plane case, this degeneracy can be constrained with the modelling of lens images, without the need for time delays, velocity dispersion measurements or a prior on the Hubble constant $H_0$. We show that double-plane lenses are sensitive to a specific combination of the mass-sheet components of the two lens planes. Using literature values of the cosmological scaling factor from the double-plane lenses J0946 and AGEL0353, a measurement from the point-source images of J1721 (the ``Einstein zig-zag'' lens), and a reference value of $Ω_\\mathrm{m}$, we show the constraints that can be placed on the mass-sheet component of each of these systems. We show that the additional information brought by images of a second source can improve measurements of $H_0$ from individual time-delay lenses by up to $\\sim50\\%$, depending on certain key assumptions. Using forecasted Euclid and LSST double-plane lens samples, we show that these samples will enable strong constraints on the population of mass sheets in lens galaxies. Such population constraints will have implications for a range of strong-lensing science applications, in particular in constraining $H_0$, dark energy, and the dark matter profiles of galaxies.",
+   "submitted_utc": "2026-11-06T18:40:15+00:00",
+   "estimated_listing_date": "2026-11-09"
+  },
+  {
+   "id": "2611.10084",
+   "title": "Optimal summary statistics to constrain w0waCDM with the DESI BGS",
+   "authors": "Simon Bouchard",
+   "subjects": "astro-ph.CO",
+   "abstract": "The Dark Energy Spectroscopic Instrument (DESI) is the first stage-4 spectroscopic instrument installed on the 4-m Mayall Telescope at Kitt Peak National Observatory in Arizona. It contains 5000 robotically positioned fibers, allowing the measurement of as many galaxy spectra in one observation (~20 minutes). The data acquisition (2021--2028) aims at constraining the cosmological parameters, and especially the parameters describing the evolution of the dark energy with time. However, standard clustering analysis based on 2-point statistics only capture the Gaussian information of the matter density field, while the analytical models used to match these statistical probe are limited to quasi-linear scales, as they are based on perturbation theory. Therefore, the non-Gaussian and non-linear information of the density field is not exploited. To go beyond these limitations, several alternative clustering methods have been developed that rely on a simulation-based pipeline. In this presentation, we focus on the DESI Bright Galaxy Survey, a magnitude-limited sample of bright galaxies in the redshift range of 0.1 < z < 0.4. We present how accessing the non-linear and non-Gaussian information of the density field allows around 40% improvement on the constraints of some $Λ$CDM parameters. We are also extending the method to constrain w0waCDM in order to improve DESI's sensibility at low redshift where the Universe is dominated by dark energy.",
+   "submitted_utc": "2026-11-06T14:31:36+00:00",
+   "estimated_listing_date": "2026-11-09"
+  },
+  {
+   "id": "2611.10090",
+   "title": "Gravitational Production of Non-minimally Coupled Vector Dark Matter in Warm Inflation",
+   "authors": "Phongsakorn Sereewat",
+   "subjects": "astro-ph.CO; gr-qc; hep-ph",
+   "abstract": "We study the purely gravitational production of a massive vector dark matter with a non-minimal coupling to the Einstein tensor, $ξG_{μν}X^μX^ν$, in warm inflation. The background, $V=λφ^4$ with a dissipation coefficient linear in temperature, is constrained by CMB observations and parametrized by the dissipation ratio $10^{-4}\\le Q_0\\le1$. We consider both unavoidable production channels: freeze-in from the Standard Model bath through graviton exchange, and cosmological gravitational particle production (CGPP). For freeze-in, we compute the scattering amplitudes including the contact interaction induced by $ξ$, which enhances the production of light dark matter through the longitudinal mode and suppresses that of heavy dark matter through destructive interference. For CGPP, the slow-roll parameter is not small during warm inflation, which enhances the production of light dark matter by up to three orders of magnitude relative to cold inflation. Combining both channels, CGPP excludes most of the light freeze-in branch, leaving $m_X\\lesssim2.4\\times10^{-5}$ GeV, a narrow window around $10^{10}$ GeV for strong dissipation, and $m_X\\gtrsim10^{14}$--$10^{15}$ GeV. Only the heavy branch remains viable for all $|ξ|\\lesssim1$.",
+   "submitted_utc": "2026-11-06T16:36:53+00:00",
+   "estimated_listing_date": "2026-11-09"
+  }
+ ],
+ "backfilled": true,
+ "estimated_listing_date": "2026-11-09",
+ "source": "https://export.arxiv.org/api/query",
+ "date_method": "Reconstructed from arXiv API v1 submission timestamps using the standard 14:00 America/New_York cutoff and known holiday deferrals; listing dates are estimates, not archived daily snapshots. Metadata may reflect later revisions; cross-lists/replacements and moderation delays are not reconstructed."
+}

@@ -1,0 +1,210 @@
+{
+ "category": "astro-ph.CO",
+ "fetched_utc": "2026-12-05T18:35:43.573688+00:00",
+ "listing_header": "Reconstructed listing for Tuesday, 24 November 2026 (estimated)",
+ "n_new": 22,
+ "papers": [
+  {
+   "id": "2611.28218",
+   "title": "On the distribution function for cross-correlation estimators in cosmology and beyond",
+   "authors": "Robert N. Cahn, Marc Kamionkowski",
+   "subjects": "astro-ph.CO; physics.data-an",
+   "abstract": "The ubiquitous Gaussian distribution, $e^{-x^2/2}/\\sqrt{2π}$, has mean of zero and variance of 1. It is well known that the estimator $\\widehat{x^2} = N^{-1}\\sum_{i=1}^N x_i^2$ for the variance obtained from $N$ samples $x_i$ is drawn from a $χ_n^2$ distribution, a result used often to assess the implications of data for a model. One often also needs to measure the covariance, or cross-correlation, of two different variables $x$ and $y$. If the distributions for $x$ and $y$ are both gaussian but independent of each other, the estimator $N^{-1}\\sum_i x_i y_i$ for the cross-correlation is distributed about its expectation value (zero) with variance unity. The distribution function for this estimator may also be required to interpret data, for example in the measurement of cosmological cross-correlations. This distribution---the cross-correlation analog of the $χ_n^2$ distribution---appears in the literature, but it has not been widely internalized by many in the field. We therefore here present two pedagogical derivations of this distribution and discuss some of its properties. We discuss in particular the connection to cosmological observables, but note several other areas of physics where these results may apply.",
+   "submitted_utc": "2026-11-20T19:00:05+00:00",
+   "estimated_listing_date": "2026-11-24"
+  },
+  {
+   "id": "2611.28463",
+   "title": "Scalar dynamics in a subclass Ia mimetic DHOST bounce",
+   "authors": "Idaiane L. Machado, Yi-Fu Cai",
+   "subjects": "astro-ph.CO",
+   "abstract": "We study scalar perturbations in a quadratic subclass Ia degenerate higher-order scalar-tensor (DHOST) realization of a nonsingular bouncing cosmology previously analyzed in higher-derivative mimetic gravity. After a constant rescaling of the scalar potential, the subclass Ia model reproduces the same scale-factor history as the original model, although the associated mimetic Lagrange multiplier generally differs. For the comparison with the original mimetic model, we focus on the branch $0<γ<2/3$, for which the scalar sound speed of the original model is positive. We perform an ADM and Hamiltonian reduction of the scalar sector and show that, imposing the mimetic and momentum constraints, the reduced canonical scalar mode contains no spatial-gradient contribution. The physical scalar sound speed therefore vanishes, $c_s^2=0$, in agreement with the known vacuum behavior of the \\(α_L=0\\) mimetic-DHOST sector. On the matched bouncing background, the resulting effective frequency squared is independent of the comoving wavenumber and approaches zero from below in the remote contracting phase. Consequently, the asymptotic oscillatory regime used in the previous mimetic model to impose positive-frequency initial conditions is absent. Although canonical normalization can still be imposed through the Wronskian condition, it does not select the initial state uniquely. Without an additional state prescription, the asymptotic dynamics therefore does not uniquely determine the primordial scalar spectrum.",
+   "submitted_utc": "2026-11-21T01:34:21+00:00",
+   "estimated_listing_date": "2026-11-24"
+  },
+  {
+   "id": "2611.28695",
+   "title": "Wavelet-CFM for the extragalactic millimeter-wave sky",
+   "authors": "M. Mebratu, W. L. K. Wu, S. Gasiorowski",
+   "subjects": "astro-ph.CO; cs.LG",
+   "abstract": "We develop a Wavelet-factorized Conditional Flow Matching (Wavelet-CFM) framework to generate fast, accurate simulations of correlated astrophysical fields including gravitational lensing convergence ($κ$), the kinetic and thermal Sunyaev-Zel'dovich (kSZ and tSZ) effects, and cosmic infrared background (CIB) emission. Together these make up every bright extragalactic component of the millimeter-wave (mm-wave) sky apart from radio sources. Our approach combines multi-scale wavelet decomposition with conditional flow matching models, trained on $\\sim$9$\\times$9 deg$^2$ patches at 1-arcminute resolution. The four fields are generated jointly, including their cross couplings, and the model has a tractable likelihood, which to our knowledge has not previously been achieved for this set of components. The power spectra, one-point distributions and Minkowski functionals of the generated maps match a validation set to a few percent. These results show promise for enabling field-level cosmological analyses of mm-wave data.",
+   "submitted_utc": "2026-11-21T09:42:03+00:00",
+   "estimated_listing_date": "2026-11-24"
+  },
+  {
+   "id": "2611.29007",
+   "title": "Scale-dependent Dark Matter in a Multi-component Cosmological Framework: Distinct Components Governing Galactic and Cosmological Dynamics",
+   "authors": "V. K. Oikonomou",
+   "subjects": "astro-ph.CO; gr-qc",
+   "abstract": "In this work we generalize the concept of scale-dependent equation of state dark matter from galactic to cosmological scales. At galactic scales, the scale-dependent equation of state which successfully describes dark matter dominated galaxies has a nearly isothermal equation of state of the form $P(r)=K(r)ρ(r)$, where the entropy function $K(r)$ is radius dependent and slowly varying with the galactic radius. Using appropriate theoretical arguments, the successful galactic scale dark matter model is generalized to have a universal equation of state of the form $\\langle P(χ)\\rangle =\\langle ρ(χ)\\rangle \\langle σ_{DM}^2\\rangle$, where $χ$ is the scale of the system under study and it can describe cosmological or galactic scales and $σ_{DM}$ is the characteristic velocity dispersion of dark matter at the relevant scales. This results to the entropy function behaving universally as $K(χ)=\\langle σ_{DM}^2\\rangle$. We investigate the cosmological implications of scale-dependent equation of state dark matter, and we conclude that this scale-dependent equation of state dark matter cannot be the sole component of dark matter in the Universe. Also the second aim of this work is to provide a sufficient explanation for the question why $K_0$ changes for each galaxy, where $K_0$ is the value of $K(r)$ at intermediate and large radii from the core of the galaxy. Furthermore, we introduce the concept of having distinct dark matter components which cluster differently, and thus controlling differently the dynamics of the Universe at various scales. Scale-dependent equation of state dark matter can control the galactic scales, while another component can dominate at cosmological scales and thus control the Universe at cosmological scales.",
+   "submitted_utc": "2026-11-21T19:36:17+00:00",
+   "estimated_listing_date": "2026-11-24"
+  },
+  {
+   "id": "2611.29428",
+   "title": "On the subtleties of statistical isotropy in cosmic topology",
+   "authors": "Ralf Aurich, Martin J France, Frank Steiner",
+   "subjects": "astro-ph.CO",
+   "abstract": "The cosmological principle assumes homogeneity and isotropy on the largest scales for which the cosmic microwave background (CMB) provides the best testing grounds. Here, an analysis of the statistical isotropy for the CMB in the case of the cubic 3-torus topology is presented. Since the statistical anisotropy in the CMB 3-torus sky maps is very tiny, the analysis requires very large ensembles consisting of 100000 CMB simulations in order to reveal deviations from the isotropy. Orbit sum rules, which also have applications in quantum chaos, are used to describe the anisotropy structures found in the torus ensembles. They relate the length of orbits, which connect a given point on the surface of last scattering with the topological mirror points of the CMB observer, to the anisotropy pattern. It is found that the positions on the surface of last scattering which are closest to mirror observers possess the largest deviations from the statistical isotropy. Furthermore, the anisotropy of the normalised modulus of the gradient of the CMB temperature field is discussed.",
+   "submitted_utc": "2026-11-22T12:07:31+00:00",
+   "estimated_listing_date": "2026-11-24"
+  },
+  {
+   "id": "2611.29597",
+   "title": "Using fixed $w$ to reproduce evolving $w_0$-$w_a$ dark energy at the field level",
+   "authors": "Yuxi Meng, Daniela Saadeh, Cheng-Zong Ruan, Baojiu Li, Kazuya Koyama",
+   "subjects": "astro-ph.CO",
+   "abstract": "Recent results from the Dark Energy Spectroscopic Instrument (DESI) hint at dynamical dark energy, making the accurate modelling of such cosmologies increasingly important for future analyses. In this work, we show that because, when written in superconformal time $τ$, the $N$-body equations of motion depend on the background cosmology only through the expansion history $a(τ)$, matching $a(τ)$ allows us to map one cosmology onto another. As a first, observationally relevant, application of this new method, we match a Chevallier--Polarski--Linder (CPL) cosmology to a constant-$w$ cosmology with the closest $a(τ)$. This allows us to use a single fixed-$w$ simulation to reproduce the simulation predictions of the target CPL cosmology at the field level at redshifts $0\\le z\\le3$. We validate this matching with 100 pairs of CPL and fixed-$w$ \\textsc{mg-glam} simulations, spanning $0.1\\leΩ_{\\rm m}\\le0.5$, $-1.4\\le w_0\\le-0.5$ and $-1.8\\le w_a\\le-0.15$. For a DESI-like cosmology, the matter power spectra of the matched and target simulations agree to 0.24\\% for $k\\lesssim1\\,h\\,{\\rm Mpc}^{-1}$ and 0.8\\% up to $k\\lesssim3\\,h\\,{\\rm Mpc}^{-1}$ at $0\\le z\\le3$, and the density phases are reproduced with a stochasticity below 0.02\\%. Displacements, velocities, momenta, redshift-space multipoles, bispectra and the halo and void abundances are similarly well predicted. For most models we consider, we achieve subpercent error in the power spectrum up to scales $k\\lesssim1\\,h\\,{\\rm Mpc}^{-1}$ at all redshifts, with density stochasticity below 0.03\\% over the same scales. The method allows constant-$w$ simulations and field-level emulators to be used for CPL cosmologies, and generalises to any cosmology with no additional scale dependence.",
+   "submitted_utc": "2026-11-22T16:35:51+00:00",
+   "estimated_listing_date": "2026-11-24"
+  },
+  {
+   "id": "2611.29776",
+   "title": "$w_0$ Is All You Need: Field-Level Matching of General Dark Energy Models to $w_0$CDM Simulations",
+   "authors": "Pavel Demidov, Carolina Cuesta-Lazaro, Peter L. Taylor",
+   "subjects": "astro-ph.CO",
+   "abstract": "We show that clustering in general dynamical dark energy models $w(z)$ can be predicted with constant dark energy $w_0\\text{CDM}$ models at the field level via spectral equivalence. The prescription of this method requires equating comoving distances to the last scattering surface between predictor and target models, which is equivalent to requiring equal recent background expansion history averages. Dark energy models with the same distance thus form approximate equivalence classes, with nearly identical matter fields. To test the precision of spectral equivalence beyond the CPL parametrization, we run $N$-body simulations with various dynamical dark energy models, including spline-based $w(z)$, all matched to a single $w_0\\text{CDM}$ run. Our measurements show that the power spectra of all matched dark energies agree with the predictor within $0.2\\%$ up to $k = 0.5\\,h\\,{\\rm Mpc}^{-1}$ and within $0.6\\%$ up to $k = 1\\,h\\,{\\rm Mpc}^{-1}$. We also compare the non-Gaussian information contained in the simulated fields. Bispectra differ by at most $0.26\\%$ across all runs up to $k = 0.5\\,h\\,{\\rm Mpc}^{-1}$ and $1.75\\%$ up to $k = 1\\,h\\,{\\rm Mpc}^{-1}$, while wavelet scattering transform coefficients are all within $0.05\\%$. The decorrelation, $1 - r^2$, between each matched field and the predictor stays below $0.006\\%$ up to $k = 1\\,h\\,{\\rm Mpc}^{-1}$. We run a toy power spectrum analysis in the CPL parametrization demonstrating that a $w_0$-only emulator could produce the same posterior without any knowledge of the full $w_0w_a$ model. This matching prescription thus offers a new tool to constrain dynamical dark energy models with arbitrary equations of state at the field level, without running additional simulation suites.",
+   "submitted_utc": "2026-11-22T21:17:10+00:00",
+   "estimated_listing_date": "2026-11-24"
+  },
+  {
+   "id": "2611.29894",
+   "title": "Binning is Sinning: Absolution for the Unbinned Supernova Hubble Diagram",
+   "authors": "Ayan Mitra, Anish Mukherjee, Richard Kessler",
+   "subjects": "astro-ph.CO",
+   "abstract": "Cosmological analyses of Type Ia supernovae use a covariance matrix to describe statistical noise and systematic uncertainties. To fit a Hubble diagram with an unbinned covariance matrix, the CPU cost scales as O(N^3) for N supernovae, which has motivated compression into bins that loses information and reduces self-calibration power. To remove the need for lossy compression, we present a method that greatly reduces CPU time for matrix inversion and cosmology fitting, as well as matrix storage. For systematic covariances constructed from K per-supernova distance-shift vectors, we retain the exact representation C = D + U U^T, with diagonal statistical covariance D, and use the Woodbury factorization identity to efficiently invert C, significantly reducing computing time and disk storage without losing information. We implement this method in SNANA and validate it on simulated samples for LSST (N ~ 5,300, K = 18), Roman+LSST (N ~ 15,000, K = 30), and 10-yr LSST (N ~ 134,400, K = 18). For 10-yr LSST, matrix inversion and cosmology fit time is ~10 weeks using a dense (unbinned) matrix with 18 billion elements, and is reduced to ~1.5 hr using the factorization method. It also reduces covariance matrix disk storage by a factor of 1,800 (36 GB to 20 MB). In all validation tests, the best-fit cosmological parameters are nearly identical to the unbinned fit, and the dark energy figure of merit (FoM) agrees to better than 0.1% accuracy; the small differences are likely due to numerical artifacts in the pipeline. For the LSST and Roman era, this factorization method enables large unbinned supernova analyses with significantly reduced computing resources compared to previous analyses using a dense matrix, while preserving all information in the covariance model.",
+   "submitted_utc": "2026-11-23T01:49:32+00:00",
+   "estimated_listing_date": "2026-11-24"
+  },
+  {
+   "id": "2611.29911",
+   "title": "Modelling of post-reconstruction galaxy clustering with a hybrid bias expansion",
+   "authors": "Vicente Izzo Dominguez, Raul E. Angulo, Antonio D. Montero-Dorta, Marcos Pellejero-Ibáñez",
+   "subjects": "astro-ph.CO",
+   "abstract": "Density-field reconstruction sharpens the baryon acoustic oscillation (BAO) feature and recovers part of the cosmological information lost from two-point statistics through nonlinear evolution. Exploiting reconstructed clustering beyond BAO measurements requires modelling nonlinear evolution and galaxy formation physics. We extend the hybrid Lagrangian bias expansion to post-reconstruction galaxy clustering in configuration space and determine its range of validity. We apply a single reconstruction displacement to each Eulerian basis field of a second-order hybrid expansion, retaining the same bias parameters before and after reconstruction. We fit the correlation-function multipoles of subhalo abundance-matching mocks in real and redshift space, considering RecIso and RecSym, and use a Fisher analysis to forecast constraints on $σ_8$ and $Ω_{\\rm m}$. The model reproduces the pre- and post-reconstruction multipoles for $r>35 h^{-1}\\mathrm{Mpc}$ with a single set of Lagrangian bias parameters. For a $3 h^{-3}\\mathrm{Gpc}^3$ volume at $z\\simeq0$ with $\\bar{n}=5\\times10^{-4} h^3\\mathrm{Mpc}^{-3}$, post-reconstruction clustering (POST) alone tightens the marginalised constraint on $Ω_{\\rm m}$ by a factor of $\\sim1.3$ relative to pre-reconstruction clustering (PRE), but slightly weakens that on $σ_8$ when the reconstruction bias is inferred from the observed clustering amplitude. Combining PRE and POST reduces both marginalised uncertainties by about one third and increases the figure of merit by a factor of $\\sim2.2$, mainly by breaking degeneracies between bias and cosmology. Pre- and post-reconstruction clustering contain complementary cosmological information and can be modelled within the same hybrid Lagrangian bias expansion. The framework is well suited to emulation and future joint full-shape analyses of galaxy surveys.",
+   "submitted_utc": "2026-11-23T02:09:13+00:00",
+   "estimated_listing_date": "2026-11-24"
+  },
+  {
+   "id": "2611.30321",
+   "title": "Dark matter mass fraction in axion stars",
+   "authors": "A. S. Dmitriev, D. G. Levkov, A. G. Panin, I. I. Tkachev",
+   "subjects": "astro-ph.CO; astro-ph.GA; cond-mat.stat-mech; hep-ph",
+   "abstract": "QCD axion dark matter is fragmented into small mass miniclusters of high density. With the natural parameters of miniclusters, the time for Bose-Einstein condensation is less than the age of the Universe, which leads to the formation of Bose stars inside these structures. Recently, the problem of the subsequent growth of Bose stars was solved analytically (Dmitriev et al, Phys. Rev. Lett. 132, 091001 (2024)). We use this solution to determine present day mass fraction of dark matter in Bose stars and their mass function.",
+   "submitted_utc": "2026-11-23T09:03:14+00:00",
+   "estimated_listing_date": "2026-11-24"
+  },
+  {
+   "id": "2611.30444",
+   "title": "A Cross-Domain Simulator and Benchmark for Uncertainty Quantification in Global 21-cm Inference",
+   "authors": "Jacob Tutt, Harry Bevins, James Alvey, Dominic Anstey, John Cumner, Eloy de Lera Acedo, Anastasia Fialkov",
+   "subjects": "astro-ph.CO",
+   "abstract": "End-to-end uncertainty propagation in scientific inference often requires repeated evaluation of coupled simulators spanning multiple physical domains, often at prohibitive computational cost. Global 21-cm cosmology is an extreme example: a millikelvin cosmological signal must be separated from radio foregrounds and instrumental effects four orders of magnitude larger, making inference acutely sensitive to model misspecification. Reliable recovery is therefore contingent on an exceptionally accurate model that jointly propagates uncertainty through the complete observational chain. We present a differentiable, GPU-accelerated hybrid forward model combining neural emulation of the cosmological signal, a physics-informed multi-resolution parameterisation of the galactic foregrounds, and a linear surrogate model of the antenna. This unifies simulators spanning astrophysics and computational electromagnetics while reducing evaluation time by a factor of $7.2\\times10^{7}$. Using GPU-accelerated Nested Slice Sampling, we benchmark the framework across 100 unseen signal realisations and find that 94 injected profiles lie entirely within their corresponding 95% credible bands. Together, the simulator and reference Nested Slice Sampling results provide a demanding benchmark of posterior calibration, mode coverage, and evidence accuracy across next-generation stochastic samplers, simulation-based inference, and variational inference frameworks.",
+   "submitted_utc": "2026-11-23T10:34:54+00:00",
+   "estimated_listing_date": "2026-11-24"
+  },
+  {
+   "id": "2611.30487",
+   "title": "Constraints on ultralight dark matter couplings from orbital perturbations of binary pulsars",
+   "authors": "Federico Huxhagen, Diana López Nacir",
+   "subjects": "astro-ph.CO; astro-ph.HE; gr-qc; hep-th",
+   "abstract": "Ultralight dark matter coupled directly to ordinary matter perturbs the orbits of binary pulsars, and the perturbation grows secularly when its frequency matches a harmonic of the orbital motion. We use this effect to constrain three couplings with the wideband timing data for the $50$ binary pulsars of the NANOGrav 15 yr data set: a linear and a quadratic universal coupling of a scalar field to matter, and a vector field coupled to baryon minus lepton number ($B-L$). For every system and for masses between $10^{-23}$ and $10^{-18}\\,$eV, we build the timing signature from the perturbed orbital elements. We then sample the coupling together with the local amplitude, phase and direction of the field and the red noise of the pulsar, marginalizing analytically over the timing model, and combine the single-pulsar likelihoods into $95\\%$ credible upper limits at each mass. For a universal linear coupling, the orbital resonances of the eccentric systems bring the limit close to the Cassini bound. For the quadratic coupling, treating the neutron star as a point particle, the limits are the strongest available between $2\\times10^{-22}$ and $2\\times10^{-21}\\,$eV. In the case of vector ultralight dark matter, the limit is comparable to the PPTA and Eöt-Wash bounds between $3\\times10^{-22}$ and $10^{-21}\\,$eV and reaches or beats the Eöt-Wash bound at isolated orbital resonances, while MICROSCOPE remains stronger over the entire mass range.",
+   "submitted_utc": "2026-11-23T11:09:55+00:00",
+   "estimated_listing_date": "2026-11-24"
+  },
+  {
+   "id": "2611.30596",
+   "title": "Redshift-space 3$\\times$2pt statistics of galaxy clustering and intrinsic alignments at one-loop order",
+   "authors": "Toshiki Kurita, Atsushi Taruya, Teppei Okumura",
+   "subjects": "astro-ph.CO",
+   "abstract": "Intrinsic alignments of galaxies, long regarded as a systematic in weak lensing, are now recognized as a cosmological probe complementary to galaxy clustering. Exploiting them with spectroscopic surveys requires accurate models in redshift space beyond the linear regime. In this work, we derive the galaxy density--shape cross-power spectrum and shape auto-power spectra at one-loop order in redshift space. We consider two models, one based on the effective field theory (EFT) and the other on the Taruya--Nishimichi--Saito (TNS) prescription. They share the bias expansion but differ in how they treat small-scale velocities along the line of sight. The EFT model expands the effects of these velocities perturbatively and absorbs their sensitivity to small scales into counterterms. We show that, for the sky-projected shape field, this model requires six renormalized bias parameters and two counterterms. Up to order $k^2$, the stochastic terms require two parameters for the cross spectrum and four parameters for the auto spectra. The TNS-based model keeps the one-point velocity dispersion in an unexpanded damping factor and treats it as a single free parameter. We extend our previous linear-bias TNS-based model of the cross spectrum to nonlinear bias and the shape auto spectra. We find that all loop integrals reduce to those already used for shape spectra in real space and galaxy clustering in redshift space, and we evaluate them with FFTLog. We compare both models with power spectra measured from halos in $N$-body simulations and find good agreement on mildly nonlinear scales. These models provide a basis for joint cosmological analyses of galaxy clustering and intrinsic alignments with imaging and spectroscopic galaxy surveys, in which intrinsic alignments are utilized as a cosmological probe.",
+   "submitted_utc": "2026-11-23T12:33:07+00:00",
+   "estimated_listing_date": "2026-11-24"
+  },
+  {
+   "id": "2611.30647",
+   "title": "Accuracy, Convergence and Consistency of Dark Matter Evolution with the PhotoNs-3 Code",
+   "authors": "Xiaoyang Zhang, Ming Li, Qiao Wang, Liang Gao",
+   "subjects": "astro-ph.CO",
+   "abstract": "We systematically investigate the accuracy and convergence of PhotoNs-3, a cosmological N-body code employed for the HyperMillennium simulation. In particular, we examine its convergence with respect to parameters that affect the accuracy of the force calculation and the time evolution, such as the softening length and the adaptive time-stepping scheme, and find that it converges very well. Furthermore, using GADGET as the benchmark, we design four sets of simulations to compare the mutual consistency. We compare the power spectrum of the density field, halo density profiles, and the halo and subhalo mass functions. The difference between PhotoNs-3 and the Gadget codes is at the same level as that between Gadget-3 and Gadget-4. Meanwhile, PhotoNs-3 generally achieves a significant computational speedup. This work establishes that the accuracy and reliability of PhotoNs-3 and its simulations are sufficient for Stage IV galaxy surveys.",
+   "submitted_utc": "2026-11-23T13:10:35+00:00",
+   "estimated_listing_date": "2026-11-24"
+  },
+  {
+   "id": "2611.30862",
+   "title": "An Intergalactic medium centred parametrisation of the 21-cm power spectrum from the Epoch of Reionization",
+   "authors": "Ivelin Georgiev, Saleem Zaroubi, Raghunath Ghara, Abinash Kumar Shaw, Garrelt Mellema, Benedetta Ciardi, L. V. E. Koopmans, Anshuman Acharya, Sambit K. Giri, Ilian T. Iliev, Qing-bo Ma",
+   "subjects": "astro-ph.CO",
+   "abstract": "The 21-cm signal from the intergalactic medium (IGM) is a key probe of the Epoch of Reionization (EoR). In this work, we present a model of the 21-cm power spectrum centred on the state of the IGM. The framework combines aspects of perturbation and percolation theory to deduce a physically informed parametrisation of the power spectrum. Moreover, it complements classical interpretation methods, centred on modelling the properties of the first ionising sources. We define the IGM parameters driving the shape and amplitude of the 21-cm signal, from the globally averaged volume- and mass-weighted ionisation fractions ($\\bar{x}_{HII}$ and $\\bar{x}_{HIIm}$), the clustering of sources, through the halo bias ($b_{\\mathrm{h}}$), and the characteristic sizes of ionised regions ($R_{i}$) and neutral islands ($R_{n}$). We extend this analysis to model the redshift dependence of the power spectrum, constraining parameters such as the midpoint and duration of reionization. We test the IGM framework on three reionization simulations (C2-Ray, 21cmFAST, and POLAR) with varying cosmologies, astrophysics, and numerical assumptions. The framework constrains the IGM parameter space, recovers the midpoint and duration of the EoR as well as the minimum mass of halos hosting ionising sources $M_{\\mathrm{min}}$, and the redshift evolution of the global ionisation fraction, the evolution of ionised and neutral regions (measured with the radial mean free path method by Georgiev et al. (2026b, submitted)). Moreover, the IGM framework lends itself to joint analysis with other EoR probes, such as high-redshift galaxies and quasars and the Cosmic Microwave Background.",
+   "submitted_utc": "2026-11-23T15:38:01+00:00",
+   "estimated_listing_date": "2026-11-24"
+  },
+  {
+   "id": "2611.30863",
+   "title": "Radial mean free path bubble size distribution (RMFP-BSD) from the Epoch of Reionization",
+   "authors": "Ivelin Georgiev, Robert Crawford, Saleem Zaroubi, Raghunath Ghara, Abinash Kumar Shaw, Garrelt Mellema, Benedetta Ciardi, L. V. E. Koopmans, Anshuman Acharya, Sambit K. Giri, Ilian T. Iliev, Qing-bo Ma",
+   "subjects": "astro-ph.CO",
+   "abstract": "Among the many statistics used to characterise ionised regions during the Epoch of Reionization (EoR), we introduce one which, while closely related to the mean free path bubble size distribution method from Mesinger et al. 2007, is analytically tractable and substantially less dispersive than that method. The radial mean free path (rmfp) method casts six rays along the Cartesian axes in a 3D volume from a random origin to a neutral hydrogen island. This allows us to better quantify the role of overlap during the EoR, identify isolated or interconnected clusters in the simulation, and study the characteristic peak in the ionisation power spectrum, which is important for 21-cm studies of the intergalactic medium. Moreover, we find the method informative about the properties of neutral H I islands during the final phases of the EoR. We also show that applying both methods in tandem can further improve our insight into the morphology of reionization.",
+   "submitted_utc": "2026-11-23T15:38:06+00:00",
+   "estimated_listing_date": "2026-11-24"
+  },
+  {
+   "id": "2611.30959",
+   "title": "Extragalactic carbon-monoxide (CO) as a CMB foreground: an analytic halo model for the CO auto-spectrum and its correlation with the Cosmic Infrared Background",
+   "authors": "Giorgia Zagatti, Marian Douspis, Giulio Fabbian, Laura Salvati",
+   "subjects": "astro-ph.CO",
+   "abstract": "Context. Carbon Monoxide (CO) lines emitted by star-forming galaxies are redshifted into the frequency bands of the Cosmic Microwave Background (CMB) experiments. Their correlation with the Cosmic Infrared Background (CIB) may be a non-negligible small-scale foreground. Aims. We develop an analytic, full-shape halo model framework for the CO auto-spectrum and for the CO$\\times$CIB cross-spectrum in CMB bands, and assess its impact on current and future high-resolution CMB experiments. Methods. We use a luminosity-weighted halo model with separate occupation distributions of central and satellite galaxies for CO and CIB emitters, CO transitions up to $J=13$, and all auto- and cross-frequency spectra. Line and infrared luminosities derive from the same star formation rate. We perform Fisher analysis for ACT-like and CMB-HD-like experiments. Results. At $\\ell=3000$, the CO$\\times$CIB contribution to the sky power is 0.4, 0.7, and 1.9 $μ$K$^2$ at 90, 150, and 220 GHz, and the CO auto-spectrum is $\\simeq0.02\\,μ$K$^2$. For an ACT-like experiment, the CO occupation parameters are essentially unconstrained, and neglecting CO leaves the cosmological parameters unbiased, but shifts the radio and SZ parameters by $\\sim2σ$ and $\\simeq1σ$, respectively. For a CMB-HD-like experiment, CO is detected with high significance and the minimum halo masses of CO and CIB emitters are constrained; neglecting CO biases the cosmological parameters up to $\\sim2σ$ when all multipoles are used in the analysis. Conclusions. CO should be included in the foreground model of future high-resolution CMB analyses; our framework describes it analytically and consistently with the CIB, and the code implementing it is publicly available.",
+   "submitted_utc": "2026-11-23T16:31:28+00:00",
+   "estimated_listing_date": "2026-11-24"
+  },
+  {
+   "id": "2611.31041",
+   "title": "Closure of averaged Einstein equations by DESI data",
+   "authors": "Thomas Buchert",
+   "subjects": "astro-ph.CO",
+   "abstract": "We benchmark the hypothesis that the redshift dependence of postulated dark energy in the standard model, measured by the DESI collaboration, is a natural outcome of dark energy-free models of structure formation in general relativity. We recall fundamental results and the properties of averaged dust cosmologies that suggest to replace the dark energy equation of state through the nonperturbative impact of the inhomogeneous geometry. The relevant mechanism can be phrased in terms of an effective mean field description of inhomogeneities using the fluid analogy of a scalar field (the `morphon'). Without violating energy conditions this effective field exhibits a cross-over to phantom behaviour, compatible with observations. The exact dark energy-free framework needs a single closure condition that we implement in terms of parametrizations of the 3-years data of the DESI team. The resulting redshift dependence of effective cosmological characteristics is then illustrated and subject to physical interpretation. The aim of this paper is to set a benchmark that has to be met by any structure formation model or simulation investigated within general relativity in a flow-orthogonal foliation of spacetime, given the hypothesis.",
+   "submitted_utc": "2026-11-23T17:12:07+00:00",
+   "estimated_listing_date": "2026-11-24"
+  },
+  {
+   "id": "2611.31069",
+   "title": "A hybrid effective field theory description of diffuse baryons",
+   "authors": "Ryan Raikman, Kiyoshi Masui, James M. Sullivan, Josh Borrow",
+   "subjects": "astro-ph.CO",
+   "abstract": "Galaxy feedback mechanisms that displace baryonic gas on large scales are a dominant uncertainty in many cosmological analyses. Measurements that directly probe the baryonic component, such as Fast Radio Burst Dispersion Measure (FRB DM) and the kinetic Sunyaev-Zeldovich effect, can therefore be used to place constraints on feedback and inform other analyses, such as weak lensing. Thus far, analytic methods to model the effects of feedback are either limited to large scales, missing the regime of high signal-to-noise, or have many parameters, weakening constraining power. We propose a Hybrid Effective Field Theory (HEFT) approach, relying on the full gravitational displacement field computed in an $N$-body simulation. We account for feedback via a Lorentzian suppression with a single effective parameter, $c_f^2$. To describe the diffuse baryon field, we extend the arguments by Andrew et al. (arXiv:2604.25828), leveraging most baryons being in a diffuse state to reduce a full bias expansion to just the linear bias, $b_{1,d}^L$. With just these two parameters, we fit the diffuse gas power spectrum in most variants of the FLAMINGO suite of cosmological simulations at percent-level accuracy out to $k=1\\,h/\\mathrm{Mpc}$ at redshift $z=0.5$ and $k=1.5\\,h/\\mathrm{Mpc}$ at $z=1$. Further, by fitting the diffuse gas power spectrum including terms argued to be negligible, we show that their contribution is minimal. Applying this prescription for diffuse electron gas enables constraints on both cosmology and astrophysics without the need to marginalize over many unknown parameters.",
+   "submitted_utc": "2026-11-23T17:24:58+00:00",
+   "estimated_listing_date": "2026-11-24"
+  },
+  {
+   "id": "2611.31167",
+   "title": "Interpretable morphology-based marked statistics",
+   "authors": "Federico Semenzato, Benjamin D. Wandelt, Michele Liguori, Alvise Raccanelli",
+   "subjects": "astro-ph.CO",
+   "abstract": "The shapes and environments of cosmic structures carry cosmological information beyond the matter power spectrum. Recovering this information while retaining a physical understanding is a central challenge for cosmological inference. We construct an interpretable, rotation-equivariant neural marking scheme that reweights the matter field, combining learned density responses with explicit measures of local morphology. This approach enables direct inspection of the learned transformations, while retaining the advantages of a two-point function analysis. We employ a contrastive learning framework to align the marked summaries with the respective cosmological parameters. In real-space matter simulations, the learned marked spectra recover information beyond the ordinary power spectrum, tightening marginalized Fisher constraints on $σ_8$ and $Ω_m$ by factors of $1.7\\times$ and $1.5\\times$ relative to the power spectrum plus bispectrum at $k_{\\mathrm{max}}=0.3\\,h\\,\\mathrm{Mpc}^{-1}$. Without retraining, our mark also improves a neutrino-mass forecast by a factor of $1.5\\times$ relative to the power spectrum at the same scale cut. Across the cosmological prior, our marking scheme also improve the prediction errors in both parameters by $1.3\\times$ over the best tested classical mark at $k_{\\mathrm{max}}=0.2\\,h\\,\\mathrm{Mpc}^{-1}$. A qualitative comparison with neural forecasts motivates the possibility that these different compressions approach a common information level. Neural marked statistics thus offer a route to extracting non-Gaussian information from cosmological surveys, combining interpretable, physically motivated transformations with the practical advantages of two-point estimators.",
+   "submitted_utc": "2026-11-23T18:28:54+00:00",
+   "estimated_listing_date": "2026-11-24"
+  },
+  {
+   "id": "2611.31183",
+   "title": "Four consistent estimates of $H_0$ from a $Λ$CDM inference network given CMB data",
+   "authors": "Gabriel P. Lynch, Lloyd Knox",
+   "subjects": "astro-ph.CO",
+   "abstract": "We organize inferences from cosmic microwave background (CMB) data, of the current rate of expansion, $H_0$, into a network whose structure is informed by a scaling symmetry of the Einstein-Boltzmann evolution equations. There are four distinct routes through this network from a calibrating anchor to $H_0$. Given key assumptions of the $Λ$CDM model, they are mutually consistent. This consistency is a significant feature of the $Λ$CDM model's compatibility with CMB data. The redundancy in $H_0$ determinations illuminates a hurdle to resolving the $H_0$ tension with alternative cosmological models.",
+   "submitted_utc": "2026-11-23T18:38:12+00:00",
+   "estimated_listing_date": "2026-11-24"
+  },
+  {
+   "id": "2611.31235",
+   "title": "The Simons Observatory: Analysis of methods for polarization calibration of multiple instruments",
+   "authors": "Anto I. Lonappan, Patricia Diego-Palazuelos, Carlos Hervías-Caimapo, Kam Arnold, Susanna Azzoni, Carlo Baccigalupi, Matteo Billi, Erminia Calabrese, Yuji Chinone, Matthew Chu, Mark Devlin, Josquin Errard, Nicholas Galitzki, Bradley R. Johnson, Brian Keating, Andréa Landais, Toshiya Namikawa, Federico Nati, Giuseppe Puglisi, Christian L. Reichardt, Kevin Wolz",
+   "subjects": "astro-ph.CO; astro-ph.IM",
+   "abstract": "Cosmic birefringence, the rotation of the CMB linear polarization plane across the Universe, is a powerful test of parity-violating physics beyond the Standard Model. Static isotropic rotation, however, is limited by an instrument's absolute polarization-angle calibration. We present a method for transferring absolute calibration between Simons Observatory (SO) instruments, validated on map-level simulations of the Large Aperture Telescope (LAT) and Small Aperture Telescopes (SATs) with lensed CMB polarization, polarized Galactic foregrounds, correlated instrumental noise, and polarization-angle miscalibration. We develop two pipelines: a joint LAT+SAT likelihood transferring calibration through their overlap, and the Minami-Komatsu foreground-based method, which separates cosmic birefringence from instrumental miscalibration using Galactic dust polarization without an external angle prior. We derive a general variance budget showing that calibration transfer improves sensitivity only when the combined reference and overlap transfer uncertainties remain below the receiving instrument's calibration uncertainty. While transfer does not lower the absolute-angle floor for isotropic $β$, it anchors the receiving instrument's multipole range. The relative-angle uncertainty is $\\sim 0.1^\\circ$ for $\\ell_{\\max}^{\\mathrm{SAT}}=300$, improving to $\\sim 0.04^\\circ$ at $\\ell_{\\max}^{\\mathrm{SAT}}=600$, subject to SAT beam and transfer-function control. Finally, for $β=0.3^\\circ$, we show how the LAT's $\\ell$-range distinguishes scale-independent dark-energy rotation from scale-dependent axion dark-matter models via $C_\\ell^{EB}$.",
+   "submitted_utc": "2026-11-23T18:59:30+00:00",
+   "estimated_listing_date": "2026-11-24"
+  }
+ ],
+ "backfilled": true,
+ "estimated_listing_date": "2026-11-24",
+ "source": "https://export.arxiv.org/api/query",
+ "date_method": "Reconstructed from arXiv API v1 submission timestamps using the standard 14:00 America/New_York cutoff and known holiday deferrals; listing dates are estimates, not archived daily snapshots. Metadata may reflect later revisions; cross-lists/replacements and moderation delays are not reconstructed."
+}

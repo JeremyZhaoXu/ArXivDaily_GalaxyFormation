@@ -1,0 +1,75 @@
+{
+ "category": "astro-ph.CO",
+ "fetched_utc": "2026-12-05T18:35:43.573688+00:00",
+ "listing_header": "Reconstructed listing for Monday, 23 November 2026 (estimated)",
+ "n_new": 7,
+ "papers": [
+  {
+   "id": "2611.26785",
+   "title": "SciPIC-lite: A flexible Halo Occupation Distribution pipeline aimed at clustering observables",
+   "authors": "Gabriele Parimbelli, Martin Crocce, Giosuè Gambardella, Alexander Eggemeier, Pablo Fosalba, Elizabeth J. Gonzalez, Sujatha Ramakrishnan, Isaac Tutusaus, Zahra Baghkhani, Jorge Carretero, Francisco Castander, Andrea Pezzotta, Pau Tallada-Crespí",
+   "subjects": "astro-ph.CO",
+   "abstract": "The Halo Occupation Distribution (HOD) framework provides a flexible approach to modelling the galaxy--halo connection in cosmological simulations, encoding the statistical relationship between galaxies and their host dark matter haloes. We present SciPIC-lite, a new public Python library for fast, flexible, and user-friendly HOD modelling, designed to populate dark matter haloes extracted from cosmological simulations with galaxies and to provide a comprehensive suite of tools for their subsequent analysis. The library is built around a modular and extensible codebase that incorporates the full breadth of the HOD framework, from the core occupation functions to a wide range of physically motivated extensions, making it suitable for a broad spectrum of galaxy clustering applications. We validate and characterise the performance of SciPIC-lite by developing a pipeline to fit the two-point correlation functions of H$α$-selected galaxies from the Flagship~2 simulation across multiple redshift bins. To this end, we populate AbacusSummit dark matter haloes with galaxies according to a variety of HOD parametrisations. We assess the robustness of the fits with respect to the choice of HOD parametrisation and the inclusion of physically motivated extensions, including assembly bias, velocity bias, conformity, and halo profile rescaling. The best-fit models are found to be remarkably robust across different HOD parametrisations and fitting configurations, with reduced $χ^2$ values clustering tightly around a common value regardless of the model adopted. We exploit these results to generate new AbacusSummit-based galaxy mocks that accurately reproduce the clustering properties of the Flagship~2 H$α$ galaxy population.",
+   "submitted_utc": "2026-11-19T20:23:55+00:00",
+   "estimated_listing_date": "2026-11-23"
+  },
+  {
+   "id": "2611.26822",
+   "title": "Kinetic Sunyaev Zel'dovich Velocity Reconstruction Using Vision Transformers",
+   "authors": "Sophie Coulombe, Matthew C. Johnson",
+   "subjects": "astro-ph.CO",
+   "abstract": "Kinetic Sunyaev Zel'dovich (kSZ) velocity reconstruction uses correlations between maps of the cosmic microwave background (CMB) and a tracer of large scale structure (LSS) to infer the large-scale peculiar velocity field. Standard approaches to kSZ velocity reconstruction use quadratic estimators that are Fisher optimal for purely Gaussian fields. Here, we develop a pipeline for kSZ velocity reconstruction based on Vision Transformers (ViT) and show that this approach can improve the fidelity of velocity reconstruction. This is consistent with the network utilizing non-Gaussian information in the inputs that the quadratic estimators do not, though with the single simulation realization we have access to, we cannot exclude overfitting. Our approach can be applied to full-resolution maps from existing and near-term CMB and LSS datasets.",
+   "submitted_utc": "2026-11-19T21:19:35+00:00",
+   "estimated_listing_date": "2026-11-23"
+  },
+  {
+   "id": "2611.26864",
+   "title": "Information-Criterion-Driven, Non-linear Deprojection of Angular Imaging Systematics for the SPHEREx Galaxy Clustering Sample",
+   "authors": "James R. Cheshire, Sean T. Bruton, Charuhas W. Shiveshwarkar",
+   "subjects": "astro-ph.CO",
+   "abstract": "Imaging systematics that inject false, or suppress true, galaxy clustering signals are of primary concern for current- and next-generation galaxy surveys, such as the Spectro-Photometer for the History of the Universe, Epoch of Reionization, and Ices Explorer (SPHEREx) in its search for local primordial non-Gaussianity $f_{\\rm NL}$. As statistical errors shrink with growing galaxy samples, systematic rather than statistical uncertainties come to dominate the cosmological error budget. For effects whose spatial patterns are known or well-modelled \\emph{a priori}, a common mitigation approach regresses (deprojects) the density variation associated with a known angular template. In this work we present and demonstrate novel aspects of this procedure as will be applied to the SPHEREx galaxy clustering sample. These include flexible -- but, crucially, constrained and interpretable -- non-linear basis regression with polynomial/spline bases, and aggressive information criterion-driven automated template selection with an associated unbiased two-stage regression, using agreement between two independent selectors as a consistency diagnostic. The method automatically selects a template set of minimal-but-sufficient complexity while limiting the number of templates actually regressed, minimising cosmological information loss and making modern additive-plus-multiplicative approaches tractable. We demonstrate these features on SPHEREx-like lognormal mock catalogues with injected contamination of various spatial profiles, amplitudes, and levels of complexity. Principled, signal-preserving deprojection of the kind demonstrated here is a crucial step towards achieving SPHEREx's goal of $σ(f_{\\rm NL}) < 0.5$.",
+   "submitted_utc": "2026-11-19T22:28:48+00:00",
+   "estimated_listing_date": "2026-11-23"
+  },
+  {
+   "id": "2611.27069",
+   "title": "Beyond the Peak: Constraining early dark energy with the damping tail",
+   "authors": "Hao Wang, Gen Ye, Yun-Song Piao",
+   "subjects": "astro-ph.CO; hep-th",
+   "abstract": "Early dark energy is commonly characterized by the amplitude and location of its primary energy-injection peak. We show that its post-peak evolution, which we call the \\emph{EDE tail}, provides an additional observable probe of the underlying scalar dynamics and can materially affect its ability to alleviate the Hubble tension. We construct a simple phenomenological framework in which distinct regions of a multiscale scalar potential govern the dynamics at different field scales. As a representative realization, we consider a potential that combines axion-like and $α$-attractor-like regimes, thereby allowing the EDE tail to be reshaped through reflection and asymmetric oscillations. Confronting this framework with cosmic microwave background, baryon acoustic oscillation, and supernova observations, we find an improved fit to the high-$\\ell$ CMB data together with a higher inferred bestfit $H_0$. Our results show that the EDE tail retains observable information about the underlying scalar potential that is not captured by the conventional peak parameters alone. This provides a complementary route for constructing and observationally distinguishing EDE scenarios, and potentially for further alleviating the Hubble tension.",
+   "submitted_utc": "2026-11-20T03:37:52+00:00",
+   "estimated_listing_date": "2026-11-23"
+  },
+  {
+   "id": "2611.27151",
+   "title": "Fast and accurate large-volume Lyman-$α$ forest mocks with three-dimensional U-Net trained on IllustrisTNG and FLAMINGO",
+   "authors": "Bhaskar Arya, Soumak Maitra, Shadab Alam",
+   "subjects": "astro-ph.CO",
+   "abstract": "The Lyman-$α$ forest probes matter structure at $z\\gtrsim2$, constraining baryon acoustic oscillations, neutrino masses, and dark matter properties. Interpreting current and upcoming spectroscopic surveys requires mock catalogues spanning Gpc-scale volumes while capturing small-scale intergalactic medium physics. This combination of high resolution and large volume is prohibitively expensive for hydrodynamical simulations. We present a field-level emulator, based on a three-dimensional U-Net, that maps approximate density and velocity fields directly to Ly$α$ optical depth and transmitted flux. At $z\\sim3$, we train in small volumes and test on much larger, independent ones in two settings: IllustrisTNG (training on a $110\\,\\mathrm{cMpc}$ box and testing on a $300\\,\\mathrm{cMpc}$ box with 2LPT and $N$-body inputs) and FLAMINGO (training on $1\\,\\mathrm{cGpc}$ and testing on $2.8\\,\\mathrm{cGpc}$ with $N$-body inputs). The hydrodynamical statistics of TNG and FLAMINGO differ appreciably over their common $k$-range, by $\\sim15\\%$ in $P_{\\rm 1D}$, $\\sim17\\%$ in the bispectrum, and $\\sim40\\%$ in the connected trispectrum, although their normalized power-spectrum correlation structures remain broadly similar. Within each suite, the emulator reproduces $P_{\\rm 1D}$ to $2.8\\%$ in TNG and $5.6\\%$ in FLAMINGO, the bispectrum to $4$--$5\\%$, and the trispectrum to $10$--$16\\%$, while also recovering the flux PDF and broad correlation structure. Field-level emulation thus provides a practical route to large-volume Ly$α$-forest mocks for current and future surveys.",
+   "submitted_utc": "2026-11-20T05:33:42+00:00",
+   "estimated_listing_date": "2026-11-23"
+  },
+  {
+   "id": "2611.27249",
+   "title": "Baryon-Enhanced Strong Lensing Signatures of Self-Interacting Dark Matter Subhalos",
+   "authors": "Meiwen Yang, Daneng Yang, Siyuan Hou, Yi-Ying Wang, Yiping Shu, Yue-Lin Sming Tsai",
+   "subjects": "astro-ph.CO; astro-ph.GA",
+   "abstract": "Self-interacting dark matter (SIDM) is generally expected to suppress subhalo strong lensing through core formation, with subsequent gravothermal collapse potentially enhancing it. We show that compact stars can make a viable population of galaxy-hosting SIDM subhalos more efficient lenses than their cold dark matter (CDM) counterparts. When the baryonic potential weakens or reverses the inner velocity-dispersion gradient, SIDM halos suppress or bypass core formation, allowing inner densities to grow from early times. The evolved SIDM subhalos produce larger deflection angles and tangential caustics than in CDM. Such galaxy-hosting subhalos also dominate the galaxy-galaxy strong-lensing (GGSL) budget in clusters, yet lie far below the resolution of cosmological simulations. We calibrate a baryonic parametric SIDM model to predict their effects in the three most massive TNG300-1 clusters, finding GGSL cross sections 1.4--2.7 times those in CDM, comparable to the excess inferred in recent analyses. Baryon-enhanced SIDM lensing can thus account for the observed GGSL excess and predicts stronger perturbations from luminous satellites, testable through resolved distortions of background arcs and rings.",
+   "submitted_utc": "2026-11-20T07:55:24+00:00",
+   "estimated_listing_date": "2026-11-23"
+  },
+  {
+   "id": "2611.27265",
+   "title": "Features investigated: A detailed study of axion monodromy inflation using CLiENT",
+   "authors": "Steen Hannestad, Rasmus Lumbye, Andreas Nygaard, Thomas Tram",
+   "subjects": "astro-ph.CO; hep-ph",
+   "abstract": "We investigate features in the primordial power spectrum from inflation, specifically those predicted by the axion monodromy model, using recent observational data. In order to compute posteriors, profile likelihoods and Bayesian evidence accurately for the complex likelihood surfaces arising in this model we have used the CLiENT emulator framework. As our data combinations we use both a \"conservative\" set consisting of Planck PR4 temperature, polarisation and lensing data together with DESI DR2 BAO and Pantheon+ supernovae, and a more \"aggressive\" set which also includes small-scale CMB data from ACT and SPT. We find no robust oscillatory feature in current data. With the conservative data the best fit lies at a frequency $ω\\simeq 51$ and lowers $χ^2$ by 10.1 relative to a featureless spectrum. However, this feature is disfavoured by the more aggressive data combination, whose best fit lies at $ω\\simeq 31$ and lowers $χ^2$ by 7.4. Fits to featureless data are known to give similar improvements, and the Akaike information criterion, the Bayes factors and the look-elsewhere effect all indicate that neither improvement is significant. The amplitude is limited to $A_\\mathrm{osc} < 0.056$ and $A_\\mathrm{osc} < 0.062$ (95%) for the two datasets. The emulators reproduce the true log-likelihood at samples of their posteriors with rms errors of 0.07 and 0.16, and the profile likelihoods are calculated with the true likelihood, using the profile capability of CLiENT.",
+   "submitted_utc": "2026-11-20T08:04:21+00:00",
+   "estimated_listing_date": "2026-11-23"
+  }
+ ],
+ "backfilled": true,
+ "estimated_listing_date": "2026-11-23",
+ "source": "https://export.arxiv.org/api/query",
+ "date_method": "Reconstructed from arXiv API v1 submission timestamps using the standard 14:00 America/New_York cutoff and known holiday deferrals; listing dates are estimates, not archived daily snapshots. Metadata may reflect later revisions; cross-lists/replacements and moderation delays are not reconstructed."
+}

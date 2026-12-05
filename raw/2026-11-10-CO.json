@@ -1,0 +1,120 @@
+{
+ "category": "astro-ph.CO",
+ "fetched_utc": "2026-12-05T18:35:43.573688+00:00",
+ "listing_header": "Reconstructed listing for Tuesday, 10 November 2026 (estimated)",
+ "n_new": 12,
+ "papers": [
+  {
+   "id": "2611.10228",
+   "title": "FAIR Universe Weak Lensing ML Uncertainty Challenge: Dataset and Cosmological Inference Competition",
+   "authors": "Biwei Dai, Po-Wen Chang, Erwan Allys, Wahid Bhimji, Boris Bolliet, Thomas Borrett, Paolo Calafiura, Ragansu Chakkappai, Yuan-Tang Chou, Noé Dia, Sascha Diefenbacher, Ibrahim Elsharkawy, Steven Farrell, Sacha Guerrini, Isabelle Guyon, Chris Harris, Shih-Chieh Hsu, Wassim Kablan, François Lanusse, Celia Lecat, Julia Linhart, Yuezhou Ma, Benjamin Nachman, Shubhojit Naskar, Andy Nilipour, Laurence Perreault-Levasseur, Sébastien Pierre, Benjamin Remy, David Rousseau, Uroš Seljak, Haonan Shangguan, Sammy Nasser Sharief, Yuanxu Sun, Andreas Tersenov, Ihsan Ullah, Huikun Weng, Licong Xu, Justine Zeghal, Yulei Zhang, Hang Zhou",
+   "subjects": "astro-ph.CO; cs.AI; cs.CV; cs.LG; physics.data-an",
+   "abstract": "Weak gravitational lensing is a powerful cosmological probe that enables direct mapping of the matter distribution and precise constraints on the fundamental parameters governing structure formation in the universe. In recent years, machine learning has shown strong potential for extracting cosmological information from weak-lensing data beyond traditional summary statistics. However, progress has been limited by the lack of standardized benchmarks that capture the complexity of the dataset, simulator imperfections, and various systematic biases encountered in realistic analyses. To address this gap, we present the FAIR Universe Weak Lensing Machine Learning Uncertainty Challenge, one of the NeurIPS 2025 competitions, as a benchmark dataset and evaluation study. Our dataset reflects realistic weak-lensing observations, incorporating multiple systematic biases, and thereby providing a controlled testbed for robust cosmological inference under uncertainties. We summarize the main methodological advances developed by the winners of our challenge, including data augmentation with conditional optimal transport, an AI-agent-driven approach for parameter inference, ensemble learning, Vision Transformer-based architectures, and physics-informed feature integration. By unifying the benchmark dataset and the winning solutions, this work provides a community resource for developing and evaluating machine learning methods for weak lensing cosmology and, more broadly, for scientific inference under systematic uncertainties.",
+   "submitted_utc": "2026-11-06T21:16:37+00:00",
+   "estimated_listing_date": "2026-11-10"
+  },
+  {
+   "id": "2611.10596",
+   "title": "Constraining Cosmic Deceleration using the Solar System",
+   "authors": "Paridhi Jain, Oem Trivedi, Maxim Khlopov, Jackson Levi Said, Maxim Krasnov",
+   "subjects": "astro-ph.CO; astro-ph.EP; gr-qc",
+   "abstract": "We investigate whether Solar System dynamics can provide independent constraints on the present day cosmological deceleration parameter $q_0$, offering a complementary approach to conventional cosmological probes. By relating cosmic acceleration to a weak Hooke type radial perturbation, we derive bounds using planetary perihelion precession, trans-Neptunian objects, and Oort cloud dynamics. We obtain relatively robust planetary bounds of $|q_0|\\lesssim 10^9$, while the outer Solar System yields potentially stronger, albeit more model dependent, constraints approaching $10^5$. Through Monte Carlo uncertainty propagation and sensitivity analyses, we explore the statistical robustness of these estimates and their dependence on orbital measurements. Finally, we demonstrate how future precision astrometry and outer planet missions could improve these limits by several orders of magnitude, establishing Solar System dynamics as a complementary laboratory for probing cosmological acceleration.",
+   "submitted_utc": "2026-11-07T09:02:53+00:00",
+   "estimated_listing_date": "2026-11-10"
+  },
+  {
+   "id": "2611.11094",
+   "title": "Is Dark Energy Inhomogeneous?",
+   "authors": "Oem Trivedi, Abraham Loeb",
+   "subjects": "astro-ph.CO; gr-qc",
+   "abstract": "The discovery of dark matter deficient galaxies motivates a fundamental question: Could sufficiently large regions of the Universe be deficient in dark energy as well? We investigate this possibility by developing a phenomenological framework that distinguishes genuine dark energy deficiencies from ordinary matter voids through nonlinear expansion, coherent peculiar velocities and density-momentum correlations. We show that a $10\\%$ dark energy deficiency can suppress the expansion of a representative nonlinear void by approximately $2.7\\%$, generating peculiar velocity residuals of order $60$-$100\\,\\mathrm{km\\,s^{-1}}$ across scales of $30$-$50\\, Mpc$. Intriguingly, we find that deficiencies of order $20\\%$ extending over several hundred megaparsecs could also influence the locally inferred Hubble constant, potentially contributing to the $H_0$ tension, subject to stringent isotropy and dynamical consistency constraints. We identify observational strategies involving DESI, Rubin, peculiar velocity surveys, and cosmic void catalogues, opening a new avenue for testing whether the dark energy driving cosmic acceleration is truly homogeneous.",
+   "submitted_utc": "2026-11-08T03:17:24+00:00",
+   "estimated_listing_date": "2026-11-10"
+  },
+  {
+   "id": "2611.11587",
+   "title": "Detecting Baryon Acoustic Oscillations from Galaxy Clusters: Distance Constraints",
+   "authors": "Xiaoyun Shao, Paula S. Ferreira, Carlos A. P. Bengaly, Rodrigo S. Gonçalves, Diego Garcia Lambas, Jailson Alcaniz",
+   "subjects": "astro-ph.CO",
+   "abstract": "We present a measurement of the baryon acoustic oscillation (BAO) feature using the largest galaxy cluster sample with spectroscopic redshift information to date, comprising 169,679 clusters selected from the WH24 catalogue based on the DESI Legacy Imaging Surveys. We measure the two-point correlation function in two redshift bins, $0.17\\leq z<0.35$ and $0.35\\leq z<0.5$, corresponding to effective redshifts of $z_{\\rm eff}=0.25$ and $0.43$, with the BAO feature detected at approximately the $4σ$ level or above in both bins. By fitting the measured correlation functions, we obtain dilation parameters of $α=0.97\\pm0.07$ and $α=1.01\\pm0.04$, corresponding to volume-averaged distance measurements of $D_V/r_d=6.70\\pm0.48$ and $D_V/r_d=11.25\\pm0.47$, respectively. Using the Planck 2018 sound horizon calibration, we obtain $H_0=66.6 \\pm 4.9 \\,\\mathrm{km\\,s^{-1}\\,Mpc^{-1}}$ within the flat $Λ$CDM framework. We further combine our cluster BAO measurements with cosmic microwave background and Pantheon+ Type Ia supernova observations to constrain dynamical dark energy within the Chevallier--Polarski--Linder parametrization. The resulting constraints are consistent with $Λ$CDM, which lies within the $68\\%$ joint credible region in the $w_0$--$w_a$ plane. Our results demonstrate the potential of galaxy clusters as complementary tracers for BAO measurements and cosmological constraints.",
+   "submitted_utc": "2026-11-08T20:03:26+00:00",
+   "estimated_listing_date": "2026-11-10"
+  },
+  {
+   "id": "2611.11835",
+   "title": "Vacuum energy interacting with dark matter and dark radiation: alleviating the $H_0$-$S_8$ seesaw",
+   "authors": "Li-Yang Gao, She-Sheng Xue, Xin Zhang",
+   "subjects": "astro-ph.CO; gr-qc",
+   "abstract": "Extensions of $Λ$CDM that raise $H_0$ with additional energy before recombination, such as dark radiation and early dark energy (EDE), also raise $S_8$. We study whether a late-time energy exchange between the vacuum and the dark sector can offset this increase. The coupling rate scales as $\\bar m H^α$ and is negligible before recombination for $α\\le -2$; the energy is transferred along the four-velocity of geodesic cold dark matter, so the dark matter produced by the vacuum carries no density perturbation and slows the growth of structure. We add the exchange to dark radiation ($\\bar m\\tildeΛ$CDM) and to a one-parameter EDE model ($\\bar m$EDE), and constrain the models with Planck 2018, DESI DR2 BAO and Pantheon+ data (CBS), and with the SH0ES calibration added (CBSH) to test the exchange when $H_0$ is held at a high value. For CBS the posteriors favour an energy flow from the vacuum into dark matter at 1.8-2.7$σ$, and the exchange lowers $S_8$ by 0.02-0.08 but does not raise $H_0$: $\\bar m\\tildeΛ$CDM gives $H_0 = 68.83 \\pm 0.91$ km s$^{-1}$ Mpc$^{-1}$, 3.1$σ$ below SH0ES. For CBSH the exchange removes the increase of $S_8$ caused by dark radiation, giving $S_8 = 0.800 \\pm 0.016$ at $H_0 = 71.34 \\pm 0.70$ km s$^{-1}$ Mpc$^{-1}$, and about a third of that caused by EDE for $α= -2$, with the coupling at 1.1-2.0$σ$. The reduction of $S_8$ is concentrated at $z \\lesssim 0.3$: at the redshifts probed by KiDS-Legacy the lensing amplitude decreases by only 1-2%, the shear $χ^2$ of the dark-radiation models changes by less than 3, and the exchange reduces but does not remove the excess shear $χ^2$ of EDE. A late-time exchange can therefore offset part of the $S_8$ increase of early-time solutions, but it does not ease the Hubble tension, and current data do not require it.",
+   "submitted_utc": "2026-11-09T03:51:23+00:00",
+   "estimated_listing_date": "2026-11-10"
+  },
+  {
+   "id": "2611.12123",
+   "title": "CMB Bounds on Primordial Black Holes via Radiation Capture: Linear Perturbations",
+   "authors": "M. Farhang, S. M. S. Movahed",
+   "subjects": "astro-ph.CO",
+   "abstract": "We investigate the gravitational interaction between primordial radiation, consisting of photons and ultra-relativistic neutrinos, and primordial black holes (PBHs), and study its imprint on the anisotropies of the cosmic microwave background (CMB). Assuming that PBHs are immersed in the cosmic radiation background, we introduce a covariant energy-momentum transfer four-vector to describe the gravitational capture of radiation by PBHs. We extend the background-level framework of M. Farhang and S. M. S. Movahed [Phys. Rev. D 114, 083533 (2026)] to an inhomogeneous Universe at linear order by consistently modifying the perturbed continuity and Euler equations to account for both energy and momentum transfer. We use the imprint of this interaction on the CMB to place novel constraints on the PBH abundance, $f_{\\rm pbh}$. We show that these constraints are up to two orders of magnitude tighter than those obtained from background-only analyses and exhibit a strong dependence on the PBH mass. Using Planck temperature and polarization data, we constrain the PBH fraction to $f_{\\rm pbh} \\lesssim 0.05-0.002$ for $M$ in the range $10^{15}-10^{17} M_\\odot$. Furthermore, sensitivity forecasts for a cosmic-variance-limited survey with $\\ell_{\\rm max}=7000$, assuming a fiducial $f_{\\rm pbh}=0$, yield projected bounds of $f_{\\rm pbh} \\lesssim 10^{-2}-2\\times 10^{-4}$ over the mass range $10^{13}-10^{17} M_\\odot$.",
+   "submitted_utc": "2026-11-09T09:40:55+00:00",
+   "estimated_listing_date": "2026-11-10"
+  },
+  {
+   "id": "2611.12179",
+   "title": "Investigating the Viability of Dedicated Microhertz Gravitational Wave Pulsar Timing",
+   "authors": "C. F. Sheridan, E. F. Keane",
+   "subjects": "astro-ph.CO; astro-ph.IM",
+   "abstract": "The microhertz gravitational wave (GW) frequency regime remains one of the least explored regions of the GW spectrum. This is due to the physical limitations of our current and upcoming GW observatories such as LIGO and LISA, which are tuned to dHz and mHz respectively. Proposed experiments targeting the $μ$Hz regime are ambitious, expensive and unlikely to be operational within the next 20 years. Pulsar Timing Arrays (PTAs), with their Galaxy-sized baselines, occupy the other end of the spectrum; the frequencies they are sensitive to are a function of the observing cadence and total dataset timespan. Existing PTA campaigns have cadences and timespans corresponding to the nanohertz regime, however the possibility exists that they can be 'pushed' to detect higher frequencies. This paper investigates the viability of a custom microhertz-sensitive PTA, observing a small number of millisecond pulsars with a daily cadence, over the course of 1 and 2 years respectively. We assume the use of both 100-m and 500-m class radio telescopes for these observations, and an idealised noise model with negligible systematics to determine the most optimistic detection threshold. We compute the sensitivity of our proposed high-cadence PTA configurations to power-law signals and individual GW sources. We find that a 500-m class telescope would likely be able to set new upper limits on individual sources and GW background signals in the $0.1-1~μ$Hz range; while a 100-m class telescope would, in the best case, only match that of the performance of the EPTA second data release in the same range. Finally we consider a possible $μ$Hz PTA consisting of SKA-Mid and DSA observing 24 pulsars; we find this performs on par with the 500-m class while using far less telescope time, presenting a more feasible solution to microhertz-GW pulsar timing.",
+   "submitted_utc": "2026-11-09T10:30:44+00:00",
+   "estimated_listing_date": "2026-11-10"
+  },
+  {
+   "id": "2611.12372",
+   "title": "Ultralight scalar field domain walls and Galileo GNSS atomic clocks",
+   "authors": "Alessandro Di Marco, Feliciana Sapio, Massimo Visco, David Lucchesi, Marco Cinelli, Emiliano Fiorenza, Carlo Lefevre, Pasqualino Loffredo, Marco Lucente, Carmelo Magnafico, Roberto Peron, Francesco Santoli, Francesco Vespe",
+   "subjects": "astro-ph.CO",
+   "abstract": "In this article, we study the impact of an Earth-sized ultralight scalar field domain wall (DW) on the European Galileo Global Navigation Satellite System constellation and the feasibility of a related detection. In particular, a set of statistical procedures is developed and implemented to characterize the statistical properties of the background noise for a subnetwork of $N$ Galileo satellite clocks, including a false-alarm rate estimation and a detection efficiency analysis. These methods allow to implement a coincidence analysis and establish a preliminary statistical framework for a robust and controlled search for domain-wall crossings in clock data, and for deriving constraints on the associated fundamental particle physics parameters. The activity is addressed from the point of view of the scientific objectives of the Galileo for Science (G4S$\\_2.0$) project.",
+   "submitted_utc": "2026-11-09T13:16:54+00:00",
+   "estimated_listing_date": "2026-11-10"
+  },
+  {
+   "id": "2611.12556",
+   "title": "BAO and Type Ia Supernovae in LTB Cosmology: Constraints on Radial Inhomogeneity and Acoustic-Ruler Evolution",
+   "authors": "Myrto Magklara, Leandros Perivolaropoulos",
+   "subjects": "astro-ph.CO",
+   "abstract": "We investigate how baryon acoustic oscillations (BAO) and Type Ia supernovae constrain radial density profiles and acoustic-ruler evolution in Lemaître-Tolman-Bondi (LTB) cosmology with a cosmological constant. A consistent extension of a homogeneous analysis requires modified distances and unequal radial and transverse ruler stretching. Transverse BAO and supernovae isolate ruler evolution without fixing its absolute length. We connect this test to exact nonlinear, compensated density profiles with free depth, width, shell location and exterior matter density, keeping the observer at the symmetry centre. We fit DESI DR2 BAO and DES-Dovekie supernovae with full covariances and matched calibration freedom in LTB and flat $Λ$CDM. Conditional on evaluating BAO predictions at effective redshifts, LTB improves the full-sample $χ^2$ by 8.5 with three additional parameters. DESI rejects the specific deep profile preferred without it, while distinct profiles remain nearly degenerate. Selecting DES supernovae alone gives a shallower shell and a gain of 7.44, almost entirely from BAO and unchanged by an additional magnitude-uncertainty cut. Two illustrative redshift-window tests retain a DES-only gain close to 7 at this geometry. The preferred profile and ruler history depend on the supernova selection. The full-sample gain occurs in at least 7% of simulated flat-$Λ$CDM data sets and does not establish an inhomogeneity detection; this calibration is not transferred to DES-only fits. Small finite-ruler corrections do not validate survey-bin averaging. In the local approximation, common LTB ruler evolution shifts angular and transverse three-dimensional BAO together and cannot by itself explain their discrepancy.",
+   "submitted_utc": "2026-11-09T15:23:52+00:00",
+   "estimated_listing_date": "2026-11-10"
+  },
+  {
+   "id": "2611.12772",
+   "title": "Gravitational waves and the exit from de Sitter in Inflation without an Inflaton",
+   "authors": "Daniele Bertacca, Raul Jimenez, Sabino Matarrese, Mariam Abdelaziz, Marisol Traforetti",
+   "subjects": "astro-ph.CO; gr-qc; hep-th",
+   "abstract": "In Inflation without an Inflaton (IWI), second-order de Sitter (dS) gravitons generate primordial curvature as the Coulomb-type potential of their gradient stress. Each pair contributes $(p/k)^2$, yielding exponential enhancement over the contributing e-folds. With exact Bunch-Davies evolution, this solution satisfies all four scalar second-order Einstein equations in pure dS. The retarded transverse-traceless solution instead has a UV kernel of order unity, $(k/p)^2$ below the scalar kernel, and a one-loop correction $Δ^2_{h,2}/Δ^2_h\\simeq0.04\\,Δ^2_h$. Its source acts before internal freeze-out, but oscillatory cancellations prevent tensor enhancement. We evolve the curvature through a smooth exit into radiation domination. Conserved curvature resides on the vacuum-decay hypersurface. A global depletion clock holds each scale on zero-shear time for $N_{\\rm w}$ e-folds after horizon exit before local release, giving all scales equal enhancement. Energy-momentum conservation feeds the depleted vacuum energy into a non-vacuum sector, modeled as radiation. Deep in radiation domination, $Δ^2_ζ=c_wΔ_h^4e^{N_{\\rm w}}/20$, with clock-dependent $c_w$, $n_s-1=-4ε$, and $n_T=-2ε$. The spectrum is adiabatic and Gaussian; super-horizon $ζ$ is conserved to better than $10^{-4}$, and changing the adiabatic exit fluid alters it by less than $0.2\\%$. A direct radiation exit requires $31\\lesssim N_{\\rm w}\\lesssim50$, or $3\\times10^{-6}\\lesssim r\\lesssim0.036$. At interferometer frequencies, $Ω_{\\rm GW}h^2\\simeq2\\times10^{-21}$--$3\\times10^{-17}$, accessible to BBO for $r\\gtrsim0.01$ and ultimate DECIGO for $r\\gtrsim10^{-5}$; CMB B-mode searches probe $r\\gtrsim10^{-3}$. Above $k_{\\rm end}e^{-N_{\\rm w}}$, the scalar spectrum steepens to $k^{-1}$, suppressing $μ$-distortions for sharp release when $N_{\\rm w}\\gtrsim45$.",
+   "submitted_utc": "2026-11-09T17:46:07+00:00",
+   "estimated_listing_date": "2026-11-10"
+  },
+  {
+   "id": "2611.12792",
+   "title": "Coupled dark energy and apparent phantom crossing: a potential-independent lower bound",
+   "authors": "Domenico Sapone, Esteban Arratia",
+   "subjects": "astro-ph.CO; gr-qc",
+   "abstract": "Baryon acoustic oscillation measurements from the Dark Energy Spectroscopic Instrument (DESI), combined with the cosmic microwave background (CMB) and type Ia supernovae, prefer a dark energy whose equation of state was below $-1$ in the past and is above $-1$ today. A canonical scalar field cannot cross this line, but it can appear to do so if it is coupled to dark matter, and we ask how strong this coupling must be, for any potential. We show that the apparent crossing requires the dark matter to lose a minimum fraction of its mass after recombination, fixed by the expansion history $H(z)$. For a constant coupling $β=d\\ln m/dφ$, the mass can change only as fast as the field moves, and the speed of the field is itself set by $H(z)$, so that the coupling must be larger than a minimum value $β_{\\rm min}[H(z)]$. This bound holds for any potential, applies to the largest value of the coupling when the coupling depends on the field, and is reached exactly when the field comes to rest within the observed range. For the DESI DR2 best fits, the dark matter must lose about 5-7% of its mass by $z\\simeq 0.8$, which requires $β_{\\rm min}=0.047$-$0.058$; including the uncertainties of the data, the public DESI DR2 chains give the 95% lower limit $|β|>0.025$-$0.038$. We also apply the bound to published fits of coupled quintessence: all of them respect it, and those with a constant coupling reproduce only a shallow version of the crossing. Since the coupling cannot be smaller than $β_{\\rm min}$, two known effects of the coupling have a minimum size: an extra attraction between dark matter particles of at least a few tenths of a per cent of gravity, and a lensing signal at least a few per cent weaker than the clustering of dark matter would suggest.",
+   "submitted_utc": "2026-11-09T17:59:27+00:00",
+   "estimated_listing_date": "2026-11-10"
+  },
+  {
+   "id": "2611.12861",
+   "title": "Little Red Dots from Primordial Black Holes: Non-Gaussianity and Accretion Evade $μ$-Distortion Constraints",
+   "authors": "Shyam Balaji, Bryce Cyr, Sarah R. Geller, David I. Kaiser, Dario L. Lorenzoni, Evan McDonough, Wenzer Qin",
+   "subjects": "astro-ph.CO; gr-qc; hep-ph",
+   "abstract": "Recent JWST observations of \"Little Red Dots\" (LRDs) at $z \\gtrsim 4$ suggest the existence of early supermassive black holes (SMBHs) with masses $\\gtrsim 10^6\\,M_\\odot$. Their rapid emergence challenges conventional seeding and growth scenarios based on accretion and mergers of Population III stellar remnants, motivating renewed interest in primordial black holes (PBHs) formed from primordial perturbations. Explaining such massive seeds requires power spectrum enhancements that are constrained by cosmic microwave background (CMB) spectral distortions. In this work we perform the first comprehensive Bayesian exploration of non-Gaussian primordial perturbations capable of producing SMBH seeds while remaining consistent with CMB spectral distortion constraints, and examine the role of accretion history in constraining these models. We perform a suite of Markov chain Monte Carlo analyses of power spectrum enhancements (lognormal and cut-power-law) with varying local non-Gaussianity and accretion histories, satisfying the COBE/FIRAS $μ$-distortion constraint with and without the requirement that the model produces SMBH seeds. We find that both models can seed LRDs and evade $μ$-distortion bounds for $|f_{\\rm NL}|= O(1)$ and peak amplitude $A= O(10^{-3})$, when standard Eddington-limited accretion is also incorporated. Interestingly, the results exhibit a preference for both positive and negative values of $f_{\\rm NL}$. The preference for negative $f_{\\rm NL}$ is strongly dependent on the accretion history, and is removed if the black holes have a small duty cycle, $f_{\\rm duty}\\lesssim 0.1$. These results demonstrate that the JWST high-$z$ LRD population can be seeded by primordial perturbations while remaining compatible with CMB data, and highlight the importance of next-generation CMB spectral distortion missions to test this hypothesis.",
+   "submitted_utc": "2026-11-09T18:50:22+00:00",
+   "estimated_listing_date": "2026-11-10"
+  }
+ ],
+ "backfilled": true,
+ "estimated_listing_date": "2026-11-10",
+ "source": "https://export.arxiv.org/api/query",
+ "date_method": "Reconstructed from arXiv API v1 submission timestamps using the standard 14:00 America/New_York cutoff and known holiday deferrals; listing dates are estimates, not archived daily snapshots. Metadata may reflect later revisions; cross-lists/replacements and moderation delays are not reconstructed."
+}

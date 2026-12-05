@@ -1,0 +1,183 @@
+{
+ "category": "astro-ph.CO",
+ "fetched_utc": "2026-12-05T18:35:43.573688+00:00",
+ "listing_header": "Reconstructed listing for Wednesday, 02 December 2026 (estimated)",
+ "n_new": 19,
+ "papers": [
+  {
+   "id": "2612.00138",
+   "title": "The youth of the intracluster medium. II. A parametric model for the electron number density profiles of $z \\simeq 2$ protoclusters",
+   "authors": "David Vallés-Pérez, Annalisa Bonafede, Klaus Dolag",
+   "subjects": "astro-ph.CO; astro-ph.GA; astro-ph.HE",
+   "abstract": "Context. Observing the proto-ICM at $z \\simeq 2$ is challenging for current and upcoming instruments due to its faintness and small angular size. In Paper I, we used a large-volume cosmological simulation to study their electron number density profiles, $n_e(r)$, and their trends with halo, stellar and AGN properties. Aims. We construct a predictive parametric model for $n_e(r)$ as a function of three key global protocluster core properties: its spherical overdensity mass ($M_\\mathrm{500c}$), the stellar mass ratio between the two most massive galaxies ($M_{12}$), and the Eddington ratio of the central SMBH ($\\bar f_\\mathrm{Edd}$). Methods. We analyse 3818 protoclusters from the Magneticum Box2b/hr simulation at $z \\simeq 2$, with Subfind masses $M_\\mathrm{500c} > 10^{13} \\, h^{-1} M_\\odot$. We perform a hierarchical, regularised maximum-likelihood fit, assuming an 8-parameter modified double-$β$ functional form whose parameters depend quadratically on the protocluster properties. Results. The individual profiles are well-fit by the modified double-$β$ model. The global fit reproduces the marginal trends with $M_\\mathrm{500c}$, $M_{12}$ and $\\bar f_\\mathrm{Edd}$ found in Paper I. The intrinsic scatter depends on the global properties and ranges from $\\sim 0.05 \\, \\mathrm{dex}$ at $r \\sim 0.5R_\\mathrm{500c}$ to $\\sim (0.15-0.4) \\, \\mathrm{dex}$ at $r \\sim 0.01R_\\mathrm{500c}$. We also model the BCG-ICM offsets and the distribution of systems in the space of global properties. Conclusions. We provide a compact parametric description of the proto-ICM comoving $n_e(r)$ profiles at $z \\simeq 2$, within the Magneticum model. A Python package implementing the model is released, enabling forward modelling of observables tracing the ionised gas (e.g. SZ, X-ray, Faraday rotation), which may be useful for future observational analyses.",
+   "submitted_utc": "2026-11-30T19:00:16+00:00",
+   "estimated_listing_date": "2026-12-02"
+  },
+  {
+   "id": "2612.00145",
+   "title": "A deep learning measurement of self-interacting dark matter in the massive galaxy cluster A2744",
+   "authors": "David Harvey, Ismail Nejjar, Ethan Tregidga, Felix Vecchi, Matthieu Schaller, Joop Schaye, Olga Fink",
+   "subjects": "astro-ph.CO; cs.LG",
+   "abstract": "Galaxy clusters are uniquely suited to test the self-interacting nature of dark matter since they are abundant, massive, and dominated by dark matter. Deep learning methods have been shown to be five times more sensitive to self-interactions in clusters than classical approaches; however, they had not been shown to be general beyond the simulations they were trained on. Here we present a deep-learning framework that is robust across independent simulations of collisionless and self-interacting dark matter (SIDM), and apply it to JWST weak-lensing observations of the galaxy cluster A2744. We train a convolutional neural network to classify binned weak-lensing shear maps of galaxy clusters on two independent SIDM simulation suites, BAHAMAS-SIDM and DARKSKIES. We compare the observations to four independent suites of CDM simulations (BAHAMAS, DARKSKIES, TNG-Cluster, and FLAMINGO) and infer a cross-section by interpolating the ensemble output as a function of cross-section. We find that A2744 is inconsistent with CDM at 95\\% one-tailed confidence ($1.7σ$), inferring a cross-section of $σ_{\\rm DM}/m = 1.36^{+2.87}_{-0.86}$cm$^2$g$^{-1}$. Sensitivity maps show that the signal originates from mass regions between and around the merging halos, consistent with dark matter particles scattered during the merger. The result is robust to the galaxy selection, map resolution, merger state, mass, projection depth, source-redshift bias, shape-measurement bias, and cluster-member contamination. The inferred cross-section is consistent with independent astrophysical constraints and supports a velocity-dependent SIDM model. This study is the first application of deep learning to cluster-scale gravitational-lensing observations and establishes a scalable blueprint for the analysis of next-generation space-based datasets.",
+   "submitted_utc": "2026-11-30T19:00:21+00:00",
+   "estimated_listing_date": "2026-12-02"
+  },
+  {
+   "id": "2612.00166",
+   "title": "Cosmic Distances from Neutrino Spectra",
+   "authors": "Gonzalo Herrera",
+   "subjects": "astro-ph.CO; astro-ph.GA; astro-ph.HE; hep-ph",
+   "abstract": "The cosmic distance ladder has so far been built almost entirely with photons. Here we show that high-energy neutrinos can measure cosmic distances with their own spectra. In the coronae of accreting supermassive black holes, the maximum proton energy sets both the neutrino luminosity and the spectral index seen by neutrino telescopes, so that brighter sources appear harder, much as brighter type Ia supernovae fade more slowly. The spectrum fixes where the proton cutoff lies but not how much power is injected below it, but in coronal models that normalization is expected to follow the black hole mass. Calibrated on nearby sources with redshift-independent distances, the relation would turn neutrino telescopes into a distance ladder able to measure the Hubble constant below 10% precision and to test the opacity of the Universe to high-energy neutrinos. The two currently brightest Seyfert galaxies in IceCube data, NGC 1068 and NGC 4151, are consistent with the predicted relation. Once established with a larger population of sources, this luminosity-hardness calibration would enable an independent, direct neutrino cosmology.",
+   "submitted_utc": "2026-11-30T19:00:55+00:00",
+   "estimated_listing_date": "2026-12-02"
+  },
+  {
+   "id": "2612.00177",
+   "title": "Differentiable forward modelling for field-level inference in Stage IV weak lensing surveys",
+   "authors": "Wassim Kabalan, François Lanusse, Alexandre Boucaud, Natalia Porqueres",
+   "subjects": "astro-ph.CO; astro-ph.IM",
+   "abstract": "Field-level inference extracts the full information content of the cosmological fields, including the non-Gaussian features that the two-point function cannot capture. To fully exploit the non-Gaussian information in cosmic shear analysis, we need a forward model that resolves non-linear scales over a full survey volume. Such differentiable forward models exist, but they simulate only small volumes and produce flat-sky projections. In this work, we present a differentiable hierarchical forward model for Stage IV cosmic shear, built on JaxPM and jaxDecomp, which we extend to a distributed gravity solver with a spherical lightcone and a lensing model through jax-healpy. A full lightcone simulation on a $4096^3$ mesh runs in under 80 s on 512 GPUs. We compare our forward model against the CosmoGridV1 simulations used in the DES Y3 simulation-based analysis. Our forward model reproduces the convergence power spectra of the second and third DES Y3 source bins within 8% up to $\\ell \\approx 225$ and 300. We also demonstrate this forward model on the reconstruction of initial conditions over a $1200^3$ initial density mesh, with DES Y3-like convergence maps as the observable. Through this work, we provide a forward model that can be used for inference from real Stage IV survey data, with the performance and scalability that these surveys require. The model is differentiable end-to-end and compatible with gradient-based samplers such as NUTS and MCLMC. The code is publicly available at https://github.com/DifferentiableUniverseInitiative/jax-fli.",
+   "submitted_utc": "2026-11-30T19:02:01+00:00",
+   "estimated_listing_date": "2026-12-02"
+  },
+  {
+   "id": "2612.00204",
+   "title": "Wish You Were Heard: Supermassive Black-Hole Binaries Hidden by their Own Gravitational-Wave Background in Lunar and Satellite Laser Ranging",
+   "authors": "Yann Gouttenoire, Antonio Iovino, Sokratis Trifinopoulos, Miguel Vanvlasselaer",
+   "subjects": "astro-ph.CO; gr-qc; hep-ph",
+   "abstract": "Gravitational-wave observations offer unprecedented access to phenomena across the Universe, with pulsar timing arrays (PTAs) already constraining the population of merging supermassive black holes (SMBHs) at nano-Hertz frequencies. Lunar laser ranging (LLR) and satellite laser ranging (SLR), here benchmarked on the proposed GUEST mission, could probe the micro-Hertz gap between PTAs and LISA, testing the hypothesis that the PTA signal originates from a population of SMBH binaries. Using representative astrophysical population models informed by PTA observations, we investigate the detectability of individual SMBH binaries and their stochastic gravitational-wave background. We find that the GW background may be detectable under optimistic assumptions, namely white ranging noise and a known initial orbit, while individual binaries generally remain buried beneath the unresolved GW background produced by the same population.",
+   "submitted_utc": "2026-11-30T19:07:45+00:00",
+   "estimated_listing_date": "2026-12-02"
+  },
+  {
+   "id": "2612.00264",
+   "title": "Relativistic Signatures in Galaxy-HI Cross Power",
+   "authors": "Mponeng Kopana, James Chibueze",
+   "subjects": "astro-ph.CO",
+   "abstract": "Neutral-hydrogen (HI) intensity mapping and spectroscopic galaxy surveys trace the same large-scale structure while having different clustering biases, selection responses, noise levels, and instrumental effects. We forecast the general relativistic galaxy-HI cross-power spectrum for complementary survey configurations involving DESI ELG, and Euclid H$α$ galaxies, paired with SKAO or MeerKAT HI intensity mapping. We model density, redshift space distortions, and the local relativistic contributions to the observed spectra, including HI beam and foreground responses and Alcock-Paczynski distortions. We project the cross-spectrum onto its monopole, dipole, quadrupole, and hexadecapole, where the relativistic dipole is the imaginary, odd component. Using a Gaussian covariance and cumulative, multipole by multipole signal to noise ratios, we find that the even multipoles can be highly significant while the relativistic dipole remains comparatively weak. For example, the dipole SNR is approximately 3.38 for DESI ELG x SKAO Band 1, 2.00 for DESI ELG x MeerKAT UHF and 1.47 for Euclid H$α$ x SKAO Band 1 under our adopted assumptions. These results show that strong clustering signals do not alone guarantee a detectable relativistic dipole, detectability also depends on tracer responses, redshift overlap, survey sensitivity, and observational effects. Our forecasts provide a baseline for evaluating relativistic observables in galaxy-HI cross-correlations and for future multi-tracer studies.",
+   "submitted_utc": "2026-11-30T19:38:20+00:00",
+   "estimated_listing_date": "2026-12-02"
+  },
+  {
+   "id": "2612.00286",
+   "title": "Testing Coupled Quintessence with Galaxy--HI Cross-Power",
+   "authors": "Mponeng Kopana, James Chibueze",
+   "subjects": "astro-ph.CO",
+   "abstract": "We forecast the sensitivity of galaxy-HI intensity mapping cross-power spectrum multipoles to a cold-dark matter coupled quintessence model. In this model a late-acting fifth force changes the growth of structure, while the relativistic dipole probes the odd-parity contribution to the cross-correlation. We combine DESI-like spectroscopic galaxy samples with SKAO-like HI surveys, incorporating beam smoothing, foreground removal, instrumental noise and galaxy shot noise in the signal and covariance as appropriate. For the fiducial DESI BGS $\\times$ SKAO Band~2 configuration, the even multipoles provide substantially greater sensitivity to the differences between the coupled-quintessence and GR predictions than the relativistic dipole. The latter remains weak for the tracer and survey assumptions considered here; changing the fifth-force range or extending the redshift coverage does not by itself produce a strong dipole detection.",
+   "submitted_utc": "2026-11-30T20:00:41+00:00",
+   "estimated_listing_date": "2026-12-02"
+  },
+  {
+   "id": "2612.00370",
+   "title": "Bridging Galaxy Formation and Cosmology: Infusing Empirical Knowledge from Galaxy Properties into Priors on $3\\times 2$-point Analyses",
+   "authors": "Zhengyangguang Gong, Andrés N. Salcedo, João Rebouças, Fabian Hervas-Peters, Dhayaa Anbajagane, Tim Eifler",
+   "subjects": "astro-ph.CO",
+   "abstract": "Standard $3\\times2$-point cosmological analyses utilize galaxy samples as direct tracers of the large-scale structure, which introduces significant theoretical challenges due to their complex connections with the underlying dark matter field. To mitigate these modeling uncertainties, we construct physics-informed priors on the linear galaxy bias ($b_1$) by coupling the UniverseMachine empirical galaxy formation predictions with the Balrog synthetic photometric injections to accurately capture clustering and selection effects. We apply this methodology to a $3\\times2$-point forecast for a future Dark Energy Survey Year 6 (DES Y6) lens-equal-source analysis. This approach bypasses the traditional division of galaxies into separate foreground lens and background source populations, thus reducing systematic parameterizations. Implemented within the CoCoA framework, our forecasts show that the lens-equal-source paradigm with uninformative priors is already competitive with standard $3\\times2$-point analyses. Crucially, incorporating our physics-informed $b_1$ priors significantly tightens cosmological constraints on $Ω_{\\rm m}$ and $σ_8$ in the $Λ$CDM model by $50\\%-70\\%$ in their 1$σ$ credible interval, as well as around $40\\%$ improvement for $(w_0, w_a)$ in the $w_0w_a$CDM model. Furthermore, this framework naturally facilitates the self-calibration of photometric redshift uncertainties, driven primarily by galaxy-galaxy lensing and supplemented by galaxy clustering. By simultaneously compressing the systematic parameter space and shrinking the prior volume, this unified approach offers a scalable and robust framework for next-generation surveys. and supplemented by galaxy clustering. By simultaneously compressing the systematic parameter space and shrinking the prior volume, this unified approach offers a scalable and robust framework for next-generation surveys.",
+   "submitted_utc": "2026-11-30T21:07:17+00:00",
+   "estimated_listing_date": "2026-12-02"
+  },
+  {
+   "id": "2612.00497",
+   "title": "Gandalf - Emulating the Galaxy Survey Transfer Function for Photometric Redshift Calibration",
+   "authors": "Patrick Gebhardt, Justin Myles, Daniel Gruen, Spencer Everett, Luca Tortorelli, Silvan Fischbacher, Gary M. Bernstein, Yin Boyan, Eric M. Huff, Nikolay Kuropatkin, Yuanyuan Zhang, Michel Aguena, Alex Alarcon, Sahar Allam, David Bacon, David Brooks, David L. Burke, Ryan Camilleri, Jorge Carretero, Luiz N. da Costa, Tamara Davis, Juan De Vicente, Shantanu Desai, Juan Garcia-Bellido, Giulia Giannini, Devon L. Hollowood, Klaus Honscheid, Ofer Lahav, Jennifer L. Marshall, Juan Mena-Fernández, Ramon Miquel, Andrés A. Plazas Malagón, Simon Samuroff, Eusebio Sanchez, David Sanchez Cid, Ignacio Sevilla-Noarbe, Eric Suchyta, Molly E. C. Swanson, Vinu Vikram, Noah Weaverdyck, Philip Wiseman",
+   "subjects": "astro-ph.CO",
+   "abstract": "Characterizing the galaxy survey transfer function that maps intrinsic galaxy properties to observed photometry is essential for calibrating lensing signals to infer cosmological physics. This transfer function influences the observed galaxy sample through selection biases and measurement effects that depend on varying observing conditions, which complicates calibration of galaxy sample properties including redshift distributions, clustering, and lensing statistics. In this work, we present Gandalf, an efficient emulator for the Balrog synthetic source injection technique. The Balrog injection pipeline developed in the Dark Energy Survey (DES) injects well-characterized deep-field galaxies into images, which are then reprocessed through the DES photometric pipeline to build a dataset with both `true' and `observed' photometric properties. However, the high computational cost of Balrog limits its scalability for upcoming large surveys. Gandalf is a machine-learning emulator that efficiently generates Balrog-like catalogs by combining a probabilistic classifier with a conditional normalizing flow to jointly model galaxy selection effects and the photometric measurement process. We obtain tomographic bin mean-redshift differences of $Δ_{\\langle z\\rangle}=(0.0049,\\ -0.0028,\\ -0.0123,\\ -0.0071)$ when using Gandalf to emulate the DES Year 3 transfer function for photometric redshift calibration. These results indicate that Gandalf can complement Balrog by efficiently generating additional catalogs from a model trained on a finite set of image-level injections.",
+   "submitted_utc": "2026-11-30T22:51:28+00:00",
+   "estimated_listing_date": "2026-12-02"
+  },
+  {
+   "id": "2612.00546",
+   "title": "A Semi-Analytical Method for Estimating the Impact of Post-Recombination Accretion on the Merger Rate of Primordial Black Hole Binaries Dynamically Formed in Virialized Dark Matter Halos",
+   "authors": "A. Konovalov",
+   "subjects": "astro-ph.CO; astro-ph.HE",
+   "abstract": "Primordial black holes (PBHs) could have formed in the early Universe and constitute a significant fraction of cold dark matter (DM). Their masses can grow substantially after the recombination epoch due to baryon accretion, leading to an increase in the PBH fraction in DM and a modification of the mass spectrum. Both parameters affect the formation rate of dynamically captured PBH binaries in virialized DM halos (VDMHs) at redshifts $z \\sim 7\\text{--}15$. Dynamically formed PBH pairs merge via gravitational-wave emission and thus serve as additional sources for ground- and space-based laser interferometers. The treatment of post-recombination matter accretion onto PBHs is strongly model-dependent. In this work, the relation between the final and initial masses of an accreting PBH is approximated by two time-dependent parameters: the Eddington mass-growth factor and the characteristic mass scale for entering the efficient accretion regime. Simple formulas and their asymptotics are derived for the enhancement factors of the PBH fraction in DM, the merger rates of PBH binaries in VDMHs, and the evolution of merging binary parameters for an arbitrary initial PBH mass spectrum.",
+   "submitted_utc": "2026-11-30T23:31:18+00:00",
+   "estimated_listing_date": "2026-12-02"
+  },
+  {
+   "id": "2612.01072",
+   "title": "BAO reconstruction in the presence of photometric redshift uncertainty",
+   "authors": "Tianrui Wu, Enrique Paillas, Tim Eifler",
+   "subjects": "astro-ph.CO",
+   "abstract": "Density-field reconstruction improves baryon acoustic oscillation (BAO) measurements, but redshift uncertainty suppresses radial modes used to estimate displacements. To guide analyses of surveys with photometric redshifts, we test standard reconstruction using AbacusSummit mock catalogs with added Gaussian redshift errors and number densities motivated by the Spectro-Photometer for the History of the Universe, Epoch of Reionization, and Ices Explorer (SPHEREx). We fit two-point correlation functions before and after reconstruction. For redshift errors up to $σ_z/(1+z) = 0.003$, reconstruction improves the precision of the isotropic BAO dilation by up to 50% in sufficiently dense samples. We also find that applying a displacement field estimated from the highest-precision sample to lower-precision samples does not consistently improve their BAO constraints, because that sample is too sparse in our mocks. We identify $σ_z/(1+z) \\lesssim 0.003$ and $\\bar nP_0 \\gtrsim 0.4$, where $\\bar n$ is the number density and $P_0$ is a characteristic galaxy power on BAO scales, as an approximate operating range for standard reconstruction. These limits inform sample selection and reconstruction choices for future photometric surveys.",
+   "submitted_utc": "2026-12-01T06:17:15+00:00",
+   "estimated_listing_date": "2026-12-02"
+  },
+  {
+   "id": "2612.01157",
+   "title": "Benchmarking spherical neural networks for CMB non-Gaussianity",
+   "authors": "Suro Kim, Jinn-Ouk Gong, Sungwook E. Hong, Chunglee Kim",
+   "subjects": "astro-ph.CO",
+   "abstract": "We investigate the estimation of local-type primordial non-Gaussianity from simulated cosmic microwave background temperature maps pixelized using HEALPix using three neural network architectures designed for spherical data: a pixel-based HEALPix CNN, DeepSphere, and a HEALPix graph transformer. The simulated maps have a HEALPix resolution of $N_{\\rm side}=64$ and a harmonic band limit of $\\ell_{\\rm max}=191$. We benchmark their performance against the Komatsu-Spergel-Wandelt (KSW) bispectrum estimator under four observational conditions: clean, noisy, masked, and combined noisy-and-masked skies. At $f_{\\rm NL}=0$, the KSW estimator approaches the Cramér-Rao bound on the full sky and outperforms all three neural networks under all four observational conditions. However, at larger non-Gaussianity amplitudes, the best-performing neural network achieves a lower root-mean-square error than KSW across all four conditions, consistent with the limitations of the weak-non-Gaussianity approximation underlying the KSW estimator. This improvement occurs predominantly at amplitudes well beyond current observational constraints and does not imply improved sensitivity near the Gaussian limit. We further demonstrate that averaging predictions from five independently trained networks consistently improves the full-range estimation accuracy of all three neural architectures.",
+   "submitted_utc": "2026-12-01T07:16:40+00:00",
+   "estimated_listing_date": "2026-12-02"
+  },
+  {
+   "id": "2612.01841",
+   "title": "A Model-Free Multi-Tracer Probe of Cosmic Geometry and Growth",
+   "authors": "Hanyu Zhang, Will J. Percival, Cheng Zhao",
+   "subjects": "astro-ph.CO",
+   "abstract": "We present a new method for jointly measuring Alcock--Paczyński geometry and redshift-space distortions from the relative angular clustering of two galaxy populations. The method isolates their relative angular response without modeling the common matter-spectrum shape, while accounting for leading nonlinear effects that differ between the populations. It benefits from multi-tracer sample-variance cancellation and requires neither a calibrated standard ruler nor a specific cosmological model. Using 1000 realizations of DESI-like LRG and ELG mocks at $z=0.95$ in periodic boxes of side $2\\,h^{-1}\\,\\mathrm{Gpc}$, we recover the AP geometry with negligible bias relative to single-realization statistical uncertainties. The growth-sensitive RSD parameter $β=f/b$ is constrained with precision comparable to full-shape analyses of the same data, while the AP measurement provides a complementary geometric check on standard BAO results.",
+   "submitted_utc": "2026-12-01T14:00:20+00:00",
+   "estimated_listing_date": "2026-12-02"
+  },
+  {
+   "id": "2612.02032",
+   "title": "Studies on clustering of dynamical dark energy",
+   "authors": "Yunliang Ren, Hoernisa Iminniyaz, Xiaofeng Yang, Xuwei Zhang, Jianfeng Meng",
+   "subjects": "astro-ph.CO; gr-qc; hep-ph",
+   "abstract": "Recent results from the Dark Energy Spectroscopic Instrument (DESI) suggest that the dark energy equation of state may evolve, motivating a test of its clustering properties. We use the Chevallier--Polarski--Linder (CPL) parametrization and the parameterized post-Friedmann (PPF) framework for dark energy perturbations, exploring the rest-frame sound speed with uniform priors on $c_s^2$ and $\\log_{10}c_s^2$ and considering the limiting case $c_s^2=0$. The main data combination includes Planck primary cosmic microwave background (CMB) data, the joint CMB lensing likelihood from the Atacama Cosmology Telescope (ACT) DR6 and Planck PR4, PantheonPlus supernovae, DESI DR2 baryon acoustic oscillation (BAO) data, and Weyl potential measurements. Alternative combinations include DES-Dovekie supernovae and a late-time combination with cosmic chronometer (CC) data. For the full data combination, the uniform $c_s^2$ prior gives an almost featureless posterior, while the logarithmic prior yields a broad non-Gaussian distribution with greater weight at larger $c_s^2$, although small values remain allowed. Model comparison indicates that the improvement over the standard $Λ$ cold dark matter ($Λ$CDM) model arises mainly from allowing the CPL equation of state to evolve, whereas introducing the sound speed as an additional free parameter provides no consistent advantage over smooth $w_0w_a$CDM. Overall, current observations leave the clustering properties of dynamical dark energy only weakly constrained, with no clear determination of a characteristic sound speed and no statistically compelling indication of substantial dark energy clustering.",
+   "submitted_utc": "2026-12-01T15:30:54+00:00",
+   "estimated_listing_date": "2026-12-02"
+  },
+  {
+   "id": "2612.02202",
+   "title": "A self-consistent interacting dark sector model",
+   "authors": "Sêcloka L. Guedezounme, Bikash R. Dinda, Roy Maartens",
+   "subjects": "astro-ph.CO",
+   "abstract": "Observational tests of dark energy based on background cosmological models are important probes of the standard model and its parameters. However such tests, and the conclusions drawn from them, are incomplete until the perturbed cosmological model is specified and tested. Without this, it remains unclear whether there is any self-consistent model that produces a given background model. This is particularly important in the case of dynamical dark energy models, including models defined only via an equation of state and models that interact with dark matter. We investigate a covariant and self-consistent model for interacting quintessence dark energy and dust dark matter, in which the background model is derived from the perturbed model. In order to ensure that dark matter obeys the Equivalence Principle, there is no momentum transfer in the dark matter rest frame. We constrain the model using CMB distance priors, DESI DR2 BAO, Pantheon+ and redshift-space distortion measurements from SDSS and DESI. The model provides a background fit that is comparable to $w_0w_a$CDM and has a better best-fit $χ^2$ than $Λ$CDM. Although the inclusion of growth measurements does not significantly improve the background parameter constraints, it does show consistency of the background and perturbed tests. The data prefer a transfer of energy from quintessence to dark matter at $\\sim\\!2σ$, consistent with a high matter density ($Ω_{{\\scriptscriptstyle{\\rm M},}0} \\approx 0.31$) and growth rate ($σ_{8,0}\\approx 0.85$) at late times.",
+   "submitted_utc": "2026-12-01T16:51:33+00:00",
+   "estimated_listing_date": "2026-12-02"
+  },
+  {
+   "id": "2612.02256",
+   "title": "Galactic sources of millimeter emission: opportunities for wide-field surveys",
+   "authors": "Thomas J. Maccarone, Elias Aydi, Laura Chomiuk, Barnali Das, Laura Driessen, Siegfried Eggl, Doug Johnstone, Agnes Kospal, Roland Kothes, Meredith MacGregor, Lynn D. Matthews, Bhaskar Mondal, Rachel Osten, Ingrid Pelisoli, Kaustubh Rajwade, Paul M. Ricker, Margaret E. Ridder, Roberta Paladini, Alexandra Tetarenko, Grazia M. Umana, T. Eftekhari, Philip Lubin, Bruce Partridge, Magaretha Pretorius, Joaquin Vieira",
+   "subjects": "astro-ph.CO; astro-ph.GA; astro-ph.HE; astro-ph.IM; astro-ph.SR",
+   "abstract": "Wide-field millimeter band surveys made for measuring the cosmic microwave background (CMB) and discovering clusters of galaxies exhibiting the Sunyaev-Zel'dovich effect have also started to reveal interesting foreground sources of emission. Future generations of CMB experiments are anticipated to include more coverage of the Galactic Plane than has been achieved in the past. This white paper contains ideas originally developed as part of the CMB-S4 Science Book, version 2, about Galactic sources of millimeter emission, both transient and persistent, that could have been expected from its deep-wide survey. Because much of the same science can still be done with other CMB and wide-field millimeter surveys, and because these ideas are mostly absent from past science cases for such projects, we are publishing this paper as a community resource.",
+   "submitted_utc": "2026-12-01T17:21:42+00:00",
+   "estimated_listing_date": "2026-12-02"
+  },
+  {
+   "id": "2612.02330",
+   "title": "21 cm Signatures of Mass-varying Dark Matter",
+   "authors": "Sourav Pal, Tanima Duary",
+   "subjects": "astro-ph.CO; gr-qc; hep-ph",
+   "abstract": "In mass-varying dark matter (MVDM) the dark matter particle is massless at early times and acquires its present-day mass $M$ around a transition redshift $z_t$. Perturbations that enter the horizon before the transition are erased by free streaming, which suppresses the formation of the low-mass halos that host the first galaxies. We present the first study of MVDM with the 21~cm signal from cosmic dawn and reionization, using semi-numerical simulations that include both Population~II stars in atomic-cooling halos and Population~III stars in molecular-cooling minihalos, with Lyman--Werner and streaming-velocity feedback, for $30\\leq M\\leq10^4$ eV and $10^5\\leq z_t\\leq10^7$. Models with $M\\lesssim100$ eV almost entirely erase the absorption trough of the global signal, a late transition ($z_t=10^5$) delays it to $z\\approx8$--$9$, and for $z_t\\gtrsim10^6$ and $M\\gtrsim10^3$ eV it is nearly twice as deep as in $Λ$CDM. All models differ significantly from $Λ$CDM in the 21~cm power spectrum measurable by HERA. The optical depth to reionization excludes $M\\lesssim100$ eV at more than $2σ$ for all $z_t$, which is confirmed by the late end of reionization in these models. A Fisher analysis shows that degeneracies with the stellar astrophysics, rather than instrumental sensitivity, limit the HERA constraints on $M$ and $z_t$.",
+   "submitted_utc": "2026-12-01T17:59:29+00:00",
+   "estimated_listing_date": "2026-12-02"
+  },
+  {
+   "id": "2612.02407",
+   "title": "An emulator-based halo model for galaxy assembly bias",
+   "authors": "Keitaro Ishikawa, Satoshi Tanaka, Yosuke Kobayashi, Hironao Miyatake, Takahiro Nishimichi",
+   "subjects": "astro-ph.CO",
+   "abstract": "Galaxy assembly bias, the dependence of the galaxy-halo connection on halo properties other than mass, is a potential systematic in cosmological analyses of galaxy clustering, yet halo models built on emulators of $N$-body simulations usually describe both halo clustering and galaxy occupation as functions of mass alone. Using the Dark Quest II simulations, we emulate the halo power spectrum in real and redshift space as a function of mass and concentration, at a single cosmology. On this emulator we build a halo model of the galaxy power spectrum in which centrals are reordered by concentration at fixed mass, with the mean occupation unchanged and the strength of the assembly bias set by one parameter, $σ_{ab}$. We fit the monopole, quadrupole and number density of mocks built on the same halos with a known $σ_{ab}$. Ignoring the assembly bias leaves the fit good and the Alcock-Paczynski (AP) parameters unbiased, but shifts the halo occupation distribution (HOD) parameters by up to $27σ$. With the total number density, $σ_{ab}$ is not determined: a change in the HOD can mimic most of the signal. With number densities split by host mass, $k \\leq 0.5\\,h$/Mpc and fixed AP parameters, we obtain $σ_{ab} = 0.103 \\pm 0.005$ (input 0.10) and every HOD parameter within $0.7σ$ of its input. Smaller scales bias $σ_{ab}$ through the accuracy of the model rather than the data, and freeing the AP parameters breaks the recovery. In a survey-like volume, again with $k \\leq 0.5\\,h$/Mpc, the assembly bias is not detected, but including it in the model still returns every parameter within $1.5σ$ of its input at the maximum of the posterior without deteriorating the precision of the AP parameters. Measuring this assembly bias requires both a constraint on the HOD that is blind to it and a model accurate to the level of the data.",
+   "submitted_utc": "2026-12-01T18:46:41+00:00",
+   "estimated_listing_date": "2026-12-02"
+  },
+  {
+   "id": "2612.02418",
+   "title": "The Kelpie groupfinder: Algorithm and application to GAMA",
+   "authors": "Sam Philipsborn, Jon Loveday, Trystan S. Lambert, Aaron S. G. Robotham, Elmo Tempel, Claudia del P. Lagos",
+   "subjects": "astro-ph.CO; astro-ph.GA",
+   "abstract": "The accurate identification of galaxy groups is essential for studies of galaxy environments and individual dark matter halos. In this paper, we present ``Kelpie'', a new galaxy group finding algorithm. Kelpie is a halo-finder based method, but by using fixed, empirically motivated assumptions on the stellar-to-halo mass relation (SHMR), we generate dynamical per-galaxy links that align with finders in the Friends-of-Friends (FoF) family. This hybrid method allows a unified tuning method with the FoF group finder ``Nessie'', furthering like-for-like performance comparisons on mock galaxy catalogues derived from the Shark semi-analytic model and IllustrisTNG simulation over the redshift range of $z < 0.3$. We find overall improvements of $\\sim$15\\% in completeness and $\\sim$10\\% in purity for Kelpie's group catalogues over Nessie's, with the gains largest at low multiplicity, where Kelpie groups are as reliable as Nessie groups containing one to two additional members. We also show that Kelpie is moderately insensitive to the specific SHMR assumed, as well as typical errors in stellar masses. We apply both group finders to the GAMA survey, finding consistent performance with application to mock catalogues. Finally we compare the Shark and GAMA group catalogues, with both Kelpie and Nessie showing a minor deficit of groups with halo masses $\\sim10^{13}M_{\\odot}h^{-1}$ in Shark, while only Kelpie suggests a slight overabundance of groups in Shark with halo masses $\\gtrsim 10^{14.5}M_{\\odot}h^{-1}$.",
+   "submitted_utc": "2026-12-01T18:52:23+00:00",
+   "estimated_listing_date": "2026-12-02"
+  }
+ ],
+ "backfilled": true,
+ "estimated_listing_date": "2026-12-02",
+ "source": "https://export.arxiv.org/api/query",
+ "date_method": "Reconstructed from arXiv API v1 submission timestamps using the standard 14:00 America/New_York cutoff and known holiday deferrals; listing dates are estimates, not archived daily snapshots. Metadata may reflect later revisions; cross-lists/replacements and moderation delays are not reconstructed."
+}

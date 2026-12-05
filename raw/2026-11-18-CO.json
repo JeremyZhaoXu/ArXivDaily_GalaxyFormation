@@ -1,0 +1,147 @@
+{
+ "category": "astro-ph.CO",
+ "fetched_utc": "2026-12-05T18:35:43.573688+00:00",
+ "listing_header": "Reconstructed listing for Wednesday, 18 November 2026 (estimated)",
+ "n_new": 15,
+ "papers": [
+  {
+   "id": "2611.21718",
+   "title": "Efficient and Optimal Analysis of Galaxy Surveys on Large Scales",
+   "authors": "Julius Adolff, Uroš Seljak",
+   "subjects": "astro-ph.CO",
+   "abstract": "On sufficiently large scales the galaxy overdensity field is approximately Gaussian, so its information can be losslessly compressed into the power spectrum. Standard power spectrum estimators are nevertheless suboptimal on the largest scales, where the survey window induces significant coupling between different modes. Optimal power spectrum analysis typically requires an inverse of the covariance matrix, which can be overly expensive. Here we develop an alternative field level approach, which is significantly faster. We assess its impact on constraining primordial non-Gaussianity of the local type, which is particularly sensitive to these largest scales. Relative to the standard power spectrum analysis, our field level likelihood forecasts a $14\\%$ improvement in constraining power. For the DESI DR2 LRG and QSO samples, our approach forecasts $σ(f_{\\rm NL})=4.1$, compared to $σ(f_{\\rm NL})=4.8$ from the power spectrum based analysis. The field level approach also enables efficient implementations of additional non-cosmological contributions to the signal. As an example, we present a novel non-parametric method to mitigate angular systematics, enabling efficient deprojection of contaminated modes.",
+   "submitted_utc": "2026-11-16T19:00:01+00:00",
+   "estimated_listing_date": "2026-11-18"
+  },
+  {
+   "id": "2611.21721",
+   "title": "Velocity Reconstruction from kSZ with SPT-3G and DESI-LS",
+   "authors": "Selim C. Hotinli, Edmond Chaussidon, Simone Ferraro, Kendrick M. Smith",
+   "subjects": "astro-ph.CO",
+   "abstract": "We reconstruct the large-scale radial velocity field from the kinetic Sunyaev-Zel'dovich effect for the first time with the South Pole Telescope, and measure the galaxy-velocity correlation and the velocity power spectrum. We cross-correlate the SPT-3G D1 maps at 95, 150, and 220 GHz with luminous red galaxies from the DESI Legacy Imaging Surveys over the SPT-3G Main field. For the extended galaxy sample, we detect the galaxy-velocity correlation at signal-to-noise ratio $11.2$ and the velocity power spectrum at $8.1$, combining the three frequencies. We detect the reconstructed velocities for the first time at 220 GHz with signal-to-noise ratios of 4.2 and 3.1 from the galaxy-velocity correlation dipole and monopole, and at 3.8 from the velocity power spectrum. We model and estimate foreground contributions to the monopole, detecting both the thermal Sunyaev-Zel'dovich effect and the cosmic infrared background contribution separately. On the around five percent of sky jointly covered by SPT-3G and DESI Legacy Imaging Surveys, reconstructed velocities give new constraints on local-type primordial non-Gaussianity at $f_{\\rm NL}=-38^{+61}_{-61}$, and adding galaxy clustering gives $f_{\\rm NL}=-20^{+40}_{-46}$. The galaxy-velocity correlation is consistent between the three frequencies.",
+   "submitted_utc": "2026-11-16T19:00:02+00:00",
+   "estimated_listing_date": "2026-11-18"
+  },
+  {
+   "id": "2611.21733",
+   "title": "Baryonification V: Thermal Sunyaev-Zel'dovich maps from dark-matter-only lightcones",
+   "authors": "Michael Kovač, Andrina Nicola, Jozef Bucko, Siyu Bian, Aurel Schneider, Robert Reischke, Jessica A. Cowell, Alexandre Refregier, Sambit K. Giri, Matthieu Schaller, Joop Schaye",
+   "subjects": "astro-ph.CO",
+   "abstract": "Baryonic feedback is a major theoretical uncertainty for Stage-IV weak lensing (WL) surveys. The thermal Sunyaev-Zel'dovich (tSZ) effect traces the hot gas redistributed by feedback, so combining it with WL can calibrate feedback and improve cosmological constraints. Doing so with simulation-based inference requires correlated lensing and Compton-$y$ maps across many cosmologies and feedback scenarios. We present two methods to generate Compton-$y$ maps from dark-matter-only $N$-body light cones using the component-wise baryonification (BFC) model, which produces separate gas and stellar fields and computes the gas pressure from hydrostatic equilibrium. The two methods, painting pressure profiles onto halos or redistributing the signal along the baryonified gas, agree to within a few per cent. We calibrate the model to the fiducial and strongest AGN feedback FLAMINGO simulations by jointly fitting gas mass fractions and thermal pressure profiles, measuring the non-thermal pressure from the simulated gas velocities rather than treating it as a free parameter. The predicted Compton-$y$ profiles match FLAMINGO within halo-to-halo scatter, and when painted onto the FLAMINGO halos we reproduce the tSZ power spectrum of both feedback models to $\\sim5\\%$ for $500\\lesssim\\ell\\lesssim3000$. Applied to a \\emph{CosmoGridV1-like} $N$-body simulation, our maps agree with FLAMINGO within $\\sim10\\%$ for $300\\lesssim\\ell\\lesssim8000$; the remaining differences come from the few hundred most massive clusters, and removing them from both halo catalogs brings the two into agreement. Our method thus enables accurate and efficient tSZ forward models from $N$-body simulation suites such as CosmoGridV1, an important step towards joint WL and tSZ simulation-based inference for Euclid, LSST, and the Simons Observatory.",
+   "submitted_utc": "2026-11-16T19:00:05+00:00",
+   "estimated_listing_date": "2026-11-18"
+  },
+  {
+   "id": "2611.21760",
+   "title": "The phase gradient spectrum: probing the squeezed bispectrum of the 21-cm signal during reionization",
+   "authors": "Sambit K. Giri, P. Daniel Meerburg, Léon V. E. Koopmans",
+   "subjects": "astro-ph.CO; astro-ph.GA; astro-ph.IM",
+   "abstract": "The 21-cm signal from the epoch of reionization is highly non-Gaussian. Standard analyses rely on the power spectrum, which is blind to the Fourier phases, while higher-order statistics such as the bispectrum are computationally expensive and spread information across triangle configurations. As an efficient alternative, we develop the \\textit{phase gradient spectrum}, which measures the circular coherence of phase differences between Fourier modes separated by a long-wavelength mode. We show analytically that this statistic measures the angle-averaged normalised squeezed bispectrum, which describes the response of small-scale power to long-wavelength fluctuations. Applied to reionization simulations with different ionizing source properties, the phase gradient spectrum of the 21-cm signal shows a characteristic non-monotonic evolution. At early times, the spectrum tracks the non-Gaussianity of the matter density field. Once the mean neutral fraction $\\langle x_\\mathrm{HI}\\rangle \\lesssim 0.9$, the spectrum follows the ionization topology. The phase coherence reaches a minimum midway through reionization and rises again as the remaining neutral regions shrink into isolated islands. Statistics that keep the sign of the squeezed bispectrum show that this minimum marks its sign change. This evolution holds for different reionization models and simulation frameworks. A Fisher forecast for a 1000-h Square Kilometre Array (SKA)-Low observation, combining five redshifts across reionization, shows that the phase gradient spectrum alone constrains the astrophysical parameters, and these constraints tighten by a factor of $\\gtrsim 2$ for a 10,000-h observation. Combining the phase gradient spectrum with the power spectrum tightens the marginalised constraints by up to $\\sim$20 per cent relative to the power spectrum alone.",
+   "submitted_utc": "2026-11-16T19:00:54+00:00",
+   "estimated_listing_date": "2026-11-18"
+  },
+  {
+   "id": "2611.21779",
+   "title": "Cross-correlating the SPHEREx extragalactic background light with CMB lensing I: theoretical predictions and forecasts",
+   "authors": "Azadeh Moradinezhad Dizgah, Zucheng Gao, Tom Chiesura",
+   "subjects": "astro-ph.CO",
+   "abstract": "The near-infrared extragalactic background light (EBL), which SPHEREx maps in 102 spectral channels, holds the emission lines of galaxies on top of a much brighter continuum from the integrated galaxy light (IGL) and the intrahalo light (IHL). Cross-correlating these maps with the lensing of the cosmic microwave background (CMB) isolates the emission that traces the matter, unbiased by uncorrelated foregrounds. The lines face two obstacles. Filtering along the line of sight removes the long radial modes that carry the cross-correlation, and the extragalactic continuum, a signal in its own right, is a correlated foreground for the lines. We forecast the detectability of all EBL components, in a common halo-model framework, for the SPHEREx deep fields and all-sky survey with lensing maps at the sensitivity level of Planck and the Simons Observatory (SO). Without filtering, and with all amplitudes fitted jointly, the cross-correlation with Planck lensing detects the IGL at $9σ$ in the deep fields, but not the lines. In the all-sky survey, it measures the IGL and IHL amplitudes to $1.0\\%$ and $3\\%$ and detects the five lines, fitted as one template, at $4.6σ$. With SO lensing, these become $0.6\\%$, $1.6\\%$ and $7.4σ$. In these joint fits, a filter removing radial modes longer than about $600$ Mpc costs every component $90\\%$ or more of its signal-to-noise ratio, so the lines are reached by fitting the continuum, not by filtering it. These values assume a known spectral shape of the continuum. Calibrating it with the continuum's auto-spectra keeps the lines at $7.3$--$7.4σ$; fitting it from the cross-spectrum alone leaves $1.4$--$2.3σ$. The line detections vary by a factor of seven to eleven across line models. The cross-correlation is thus a robust probe of the IGL and a viable route to the emission lines, provided the continuum is modeled across the channels.",
+   "submitted_utc": "2026-11-16T19:06:35+00:00",
+   "estimated_listing_date": "2026-11-18"
+  },
+  {
+   "id": "2611.21780",
+   "title": "Cross-correlating the SPHEREx extragalactic background light with CMB lensing II: theoretical predictions confronted with lightcone simulations",
+   "authors": "Azadeh Moradinezhad Dizgah, Zucheng Gao",
+   "subjects": "astro-ph.CO",
+   "abstract": "Cross-correlating intensity maps with the lensing of the cosmic microwave background (CMB) rejects the foregrounds and noise that do not trace the dark matter. In the near infrared, the remaining signal combines the integrated galaxy light (IGL), the intrahalo light (IHL) and several emission lines. Accurate modeling of all three is essential to forecast detectability and interpret measurements. We present simulated SPHEREx intensity maps of all three on a lightcone, painted on halos from the Hidden Valley $N$-body simulation, and the CMB-lensing convergence of the same lightcone, over $100\\,{\\rm deg}^2$ to $z \\approx 6$. We assign each halo its lines and continuum by stellar-population synthesis, in two models whose metallicities are fixed or follow its stellar mass. Halo-model predictions from the simulation's luminosity-halo mass relations and measured clustering, without free parameters, match the auto-spectra of the IGL and lines, and their cross-spectra with lensing, across the band: at $2.2\\,μ$m, to within $5\\%$ above $\\ell \\approx 400$ and $7\\%$ above $\\ell = 200$, respectively. The agreement requires nonlinear clustering: linear theory describes the cross-spectrum of a line up to $\\ell \\approx 1000$-$1600$ at $2.2\\,μ$m, but fails for the IGL and the convergence at multipoles of a few hundred. With the noise of a SPHEREx deep field and of Simons Observatory lensing, the unfiltered cross-spectra, each component taken alone, reach signal-to-noise ratios of $9$-$21$ for the lines, $20$ for the IGL and $15$ for the IHL. A filter that removes radial modes longer than about $600$ Mpc keeps $62\\%$ of the IGL's signal-to-noise and at most $20\\%$ of the lines', with fitted amplitudes within about $1σ$ of the predictions before and after filtering. The emission model changes a channel's intensity by up to a factor of three, but the line detectability only by tens of percent.",
+   "submitted_utc": "2026-11-16T19:06:53+00:00",
+   "estimated_listing_date": "2026-11-18"
+  },
+  {
+   "id": "2611.21798",
+   "title": "Spectro-Spatial Survey Fusion",
+   "authors": "Georgios N. Vassilakis, Miles Cranmer, Vasily Belokurov",
+   "subjects": "astro-ph.CO; astro-ph.IM",
+   "abstract": "Imaging and spectroscopy constrain complementary information about the same sky but are usually processed separately. We introduce Spectro-Spatial Survey Fusion, a framework that unifies these measurements by fitting a continuous spectral surface-brightness field jointly through each instrument's response. Adapting from Gaussian splatting in computer vision, we represent the field as a sum of adaptive spatial Gaussians, each carrying a spectrum built from a shared, learned dictionary of templates. We demonstrate this on 400 Sloan Digital Sky Survey (SDSS) $ugriz$ exposures and 800 fiber spectra across an $84^{\\prime}\\times84^{\\prime}$ region of COSMOS. The joint fit closely reproduces the spatial structure and broad spectral diversity of galaxies, stars, and quasars. For fitted SDSS observations, the summed predicted flux in source-selected pixels agrees with the data to within 2 percent in every band, and 96 percent of fitted spectra agree to within 10 percent in integrated flux. Sparse fiber spectra constrain a dictionary shared by every Gaussian component, so a model spectrum can be queried anywhere in the imaged area, including where no spectrum was fitted. Without refitting, the field predicts withheld SDSS images and spectra, and selected Hyper Suprime-Cam (HSC) images and Dark Energy Spectroscopic Instrument (DESI) spectra, which never enter the fit. The field predicts broad spiral-arm patterns in HSC images of two selected galaxies and DESI continuum shapes for galaxies without a fitted fiber. This framework provides a route to combining surveys so that spatial and spectral information from different observations and instruments can constrain a common representation of the sky.",
+   "submitted_utc": "2026-11-16T19:17:01+00:00",
+   "estimated_listing_date": "2026-11-18"
+  },
+  {
+   "id": "2611.21821",
+   "title": "A Forecast for Testing the Decreasing $H_0$ Trend in Time-Delay Cosmography",
+   "authors": "Shane Brady, Eoin Ó Colgáin, M. M. Sheikh-Jabbari",
+   "subjects": "astro-ph.CO; hep-ph",
+   "abstract": "In 2019 the H0LiCOW/TDCOSMO collaboration reported a decreasing Hubble constant $H_0$ trend with lens redshift in the flat $Λ$CDM model at low statistical significance ($< 2 σ$). The signal is expected if physics is missing from the $Λ$CDM model in the late universe. In the wake of recent TDCOSMO 2026 results, we revisit the feature. Although the statistical significance of the trend has increased in a like-for-like comparison with earlier studies, propagating mass-sheet transformation (MST) uncertainties reduces the significance to $\\sim 1 σ$. As a result, Akaike Information Criterion (AIC) currently favours a constant $H_0$ over a decreasing $H_0$ in the ratio 2.4:1. Nevertheless, we highlight good agreement on a negative slope with independent observables and forecast that approximately 40 and 90 lenses will be required to substantiate the trend at $\\sim 2 σ$ and $\\sim 3 σ$ significance, respectively, if the feature is physical and current uncertainties are representative. Even now, it is evident that the TDCOSMO 2026 $H_0$ constraint $H_0 \\approx 71$ km/s/Mpc reflects an average over the lens redshift distribution and is naturally anchored at intermediate lens redshifts.",
+   "submitted_utc": "2026-11-16T19:37:26+00:00",
+   "estimated_listing_date": "2026-11-18"
+  },
+  {
+   "id": "2611.22387",
+   "title": "Probing Velocity-Dependent WIMP Dark Matter Annihilation in Large-Scale Structure",
+   "authors": "Wen-Qing Guo",
+   "subjects": "astro-ph.CO; astro-ph.HE",
+   "abstract": "The unresolved gamma-ray background (UGRB) provides a promising avenue for probing the cosmological annihilation of weakly interacting massive particle (WIMP) dark matter through its cross-correlation with large-scale structure (LSS). While most previous studies have assumed a velocity-independent (s-wave) annihilation cross section, many well-motivated particle physics models predict annihilation rates that depend on the relative velocity of dark matter particles. In this work, we develop a generalized halo-model framework to investigate the cosmological signatures of velocity-dependent WIMP annihilation. Parameterizing the velocity-weighted annihilation cross section as $σv_{\\rm rel}\\propto v_{\\rm rel}^{n}$, we consider four representative cases corresponding to Sommerfeld-like (n=-1), s-wave (n=0), p-wave (n=2), and d-wave (n=4) annihilation. We show that velocity dependence modifies not only the overall annihilation emission but also the halo population dominating the signal, leading to distinct effective halo biases, redshift distributions, and angular clustering properties. As a result, different annihilation mechanisms leave characteristic signatures in the UGRB-LSS cross-correlation that cannot be captured by the overall gamma-ray intensity alone. As an illustration of the formalism, we perform a statistical forecast for the cross-correlation between the Fermi Large Area Telescope (LAT) UGRB and the Two Micron All Sky Survey Redshift Survey (2MRS) galaxy catalog and derive the projected sensitivities to the velocity-independent annihilation coefficient for these four annihilation scenarios. Our results demonstrate that cosmological cross-correlations provide a powerful and complementary probe of velocity-dependent dark matter annihilation, offering a new avenue for constraining the particle physics of dark matter through its imprints on large-scale structure.",
+   "submitted_utc": "2026-11-17T08:38:15+00:00",
+   "estimated_listing_date": "2026-11-18"
+  },
+  {
+   "id": "2611.22498",
+   "title": "Using the 0i Einstein equation to break dark-sector degeneracies",
+   "authors": "Camille Bonvin",
+   "subjects": "astro-ph.CO; gr-qc",
+   "abstract": "Over the past decade, cosmological observations have started to challenge the $Λ$CDM model. If these tensions persist, they immediately raise one fundamental question: what new physics could be responsible for them? More specifically, do these deviations arise from a modification of gravity, from an evolving or clustering dark energy component, or from dark matter properties beyond the cold dark matter paradigm? In this paper we show that, with current methods, any observed deviation can always be attributed to more than one sector, preventing us from determining if the tension is due to gravity, dark energy or dark matter. The main reason is that current tests rely on unobservable quantities. These quantities are then either related to observables by assuming the validity of specific equations, or compared with theoretical predictions computed within a given class of theories. Both approaches inevitably break the model independence of the tests, leading to degeneracies between gravity, dark energy, and dark matter. To overcome this limitation, we construct a set of three tests that rely only on observable quantities and that, when combined, can distinguish between the three sectors. We show that the $0i$ Einstein equation -- which is never tested in standard analyses -- adds crucial information to that provided by the gravitational slip equation and the Euler equation.",
+   "submitted_utc": "2026-11-17T09:52:34+00:00",
+   "estimated_listing_date": "2026-11-18"
+  },
+  {
+   "id": "2611.22719",
+   "title": "Effects of QCD Equation of State on Cosmological Parameters and Stochastic Gravitational-Waves Spectrum",
+   "authors": "André V. Giannini, Victor P. Gonçalves, Samuel M. Sanches",
+   "subjects": "astro-ph.CO; hep-ph",
+   "abstract": "We investigate the thermodynamic evolution of the early Universe across the QCD crossover and up to the electroweak (EW) scale, emphasizing the systematic impact of the QCD equation of state (EoS) and electroweak degrees of freedom on thermodynamic variables, cosmological parameters, and gravitational-wave observables. Using the HotQCD EoS as a baseline, we employ Gaussian Process (GP) regression to generate ensembles of 1000 thermodynamically consistent EoS samples, each extrapolated to high temperatures with and without EW contributions. For each ensemble, we solve the Friedmann equations to obtain the expansion history and compute gravitational-wave (GW) observables, including the instantaneous spectral tilt $n_{gw}(f)$ and the normalized GW energy density $Ω_{gw}(f)/Ω_{gw}^{\\rm rad}$. We find that including the EW sector is the dominant effect across all observables, outweighing differences among QCD baseline models that share the same lattice calibration. In particular, EW contributions drive the EoS toward the radiation-dominated limit earlier, reduce excursions of the speed of sound toward the causality bound, suppress transient fluctuations in the Hubble and kinematic parameters near $t \\sim 10^{-5}$ s, and qualitatively change the GW spectrum from a strongly frequency-dependent signal to a flat, suppressed plateau. These results demonstrate that accurate modeling of the electroweak sector is essential for an unbiased extraction of QCD-era physics from the stochastic gravitational-wave background.",
+   "submitted_utc": "2026-11-17T12:57:09+00:00",
+   "estimated_listing_date": "2026-11-18"
+  },
+  {
+   "id": "2611.23082",
+   "title": "Probing Lorentz-violating electrodynamics with CMB polarization. II. Updated constraints and forecasts for the Simons Observatory and LiteBIRD",
+   "authors": "Margherita Lembo, Luca Caloni, Martina Gerbino, Serena Giardiello, Giulia Gubitosi, Massimiliano Lattanzi, Luca Pagano, Nicolò Raffuzzi",
+   "subjects": "astro-ph.CO; gr-qc; hep-ph",
+   "abstract": "We update the constraints on Lorentz-violating electrodynamics from the polarization of the cosmic microwave background (CMB). Within the minimal Standard Model Extension, we consider the renormalizable CPT-odd and CPT-even operators of the photon sector, which source cosmic birefringence and circular polarization, respectively. Combining Planck, Atacama Cosmology Telescope (ACT) and South Pole Telescope (SPT) temperature and $E$-mode data with $B$-mode measurements from BICEP/Keck, SPT-3G D1 and SPTpol, we constrain the CPT-odd coefficients to $|k^{(3)}_{(V)00}|<7.75\\times10^{-45}$ GeV and $|\\mathbf{k_{AF}}|<3.82\\times10^{-45}$ GeV at 95% credible level. These are the strongest bounds to date from any probe, and are driven by the SPT-3G D1 $B$-mode data. For the first time in this type of analysis, we also include the Planck PR4 $EB$ spectrum, which yields a mild preference for a non-zero $|k^{(3)}_{(V)00}|$. For the CPT-even coefficient, we find $k_{F,E+B}<5.99\\times10^{-32}$. Including the latest circular polarization measurements from the Cosmology Large Angular Scale Surveyor (CLASS) tightens this bound by about 7%. This is the first time that CMB circular polarization data contribute to constraining this coefficient. Finally, we forecast the sensitivity of the Simons Observatory (SO) and LiteBIRD. With linear polarization only, the two experiments are complementary, with SO tightening the CPT-even bound by about 30% and LiteBIRD the CPT-odd ones by 40 to 45%. Exploiting the sensitivity to circular polarization provided by the non-idealities of its half-wave plate, LiteBIRD could also improve the CPT-even bound by more than an order of magnitude.",
+   "submitted_utc": "2026-11-17T17:07:27+00:00",
+   "estimated_listing_date": "2026-11-18"
+  },
+  {
+   "id": "2611.23084",
+   "title": "An Efficient Method for Directly Integrating the Vlasov Equation in Collisionless and Weakly-Collisional Simulations",
+   "authors": "Philip F. Hopkins",
+   "subjects": "astro-ph.CO; astro-ph.HE; astro-ph.IM; physics.plasm-ph",
+   "abstract": "We describe and test a new numerical method to solve the Vlasov/Boltzmann equation in systems with arbitrary levels of collisionality. The method combines recent ideas to evolve the distribution function (DF) directly in 6+1 dimensional phase-space in a manner which is Lagrangian in both position+velocity. The 'particles' of traditional Monte-Carlo/Particle-In-Cell/N-body (MC/PIC/NB) methods become mesh-generating points defining a volume partition, each of which carries a set of momentum-Lagrangian basis functions representing a local anisotropic momentum DF. The DF is then integrated between cells and bases via a higher-order reconstruction and Godunov-type method, evolving a 10 or 13-moment representation of each basis to ensure manifest mass/momentum/energy conservation. The method allows one to represent arbitrary DFs, including multiple independent streams but also collisional or phase-mixed or thermal distributions (unlike traditional 'moments' or waterbag/tessellation methods), and the cost is bounded to a modest multiplier of MC/PIC/NB costs. We provide an example implementation which uses a spatially-Lagrangian volume partition, second-order reconstruction, and simple set of bases which ensure constant cell masses and couple directly to existing MC/PIC/NB machinery, made public in the code GIZMO. We validate in a series of test problems, demonstrating manifest conservation, Galilean and translation and rotation invariance, and ability to represent complex DFs without spurious dissipation or instability. We discuss applications where this method can have advantages compared to traditional algorithms for simulations of dark matter, stellar, weakly-collisional neutral gas, and particulate/dust dynamics; multiphase/polydisperse flows; cosmic ray and radiation transport/hydrodynamics; and plasma physics.",
+   "submitted_utc": "2026-11-17T17:09:37+00:00",
+   "estimated_listing_date": "2026-11-18"
+  },
+  {
+   "id": "2611.23104",
+   "title": "Testing general relativity with galaxy cluster clustering from the DESI Legacy Imaging Surveys",
+   "authors": "Eleni Tsaprazi, Federico Marulli, Pier-Stefano Corasaniti, Amandine M. C. Le Brun, Yann Rasera",
+   "subjects": "astro-ph.CO",
+   "abstract": "Deviations from general relativity on cosmological scales have been proposed as possible explanations for dark energy and dark matter. Galaxy cluster clustering offers an independent probe of gravitational growth, benefiting from theoretically motivated halo-bias constraints and complementing cluster-abundance measurements. We analyse a subsample of the largest publicly available spectroscopic galaxy cluster catalogue to date, constructed from the DESI Legacy Imaging Surveys. Following our selection cuts, the sample comprises 85 818 clusters at $0.1\\leq z \\leq0.4$ with $M_{\\rm 500c}\\gtrsim 6\\times10^{13}\\,M_\\odot$. To enable a robust clustering analysis of this sample, we develop and validate methods for constructing random catalogues and calibrating the effective halo bias. We model the redshift-space two-point correlation function monopole and quadrupole over separations of $10$--$150\\,h^{-1}\\mathrm{Mpc}$ to jointly constrain gravitational growth and Alcock--Paczynski (AP) distortions, fixing the matter power-spectrum shape to that of a fiducial cosmology. We infer the product $fσ_8$ of the linear growth rate $f$ and the matter power spectrum normalisation $σ_8$, obtaining $fσ_8=0.45\\pm0.08$ at an effective redshift of $z_{\\rm eff}=0.28$, changing to $0.52\\pm0.03$ when excluding baryon acoustic oscillation scales with tight AP priors. Both results are consistent with general relativity within the adopted fiducial cosmology.",
+   "submitted_utc": "2026-11-17T17:26:10+00:00",
+   "estimated_listing_date": "2026-11-18"
+  },
+  {
+   "id": "2611.23200",
+   "title": "A Universal Ratio Linking Cosmic Expansion and the Growth of Structure",
+   "authors": "Anjan A Sen, Purba Mukherjee",
+   "subjects": "astro-ph.CO; gr-qc",
+   "abstract": "We identify a universal relation between the onset of cosmic acceleration ($z_t$) and the turnover ($z_{\\rm pk}$) of the linear growth observable $fσ_{8}$. In a spatially flat $Λ$CDM Universe, these two redshifts obey $R \\equiv (1+z_t)/(1+z_{\\rm pk}) = 1.1596$, independent of the present matter fraction and the overall expansion and growth normalisations. This provides a new consistency test for $Λ$CDM, linking both background and growth dynamics. We further establish the conditions under which this extends to broader classes of dark energy and modified gravity theories.",
+   "submitted_utc": "2026-11-17T18:40:53+00:00",
+   "estimated_listing_date": "2026-11-18"
+  }
+ ],
+ "backfilled": true,
+ "estimated_listing_date": "2026-11-18",
+ "source": "https://export.arxiv.org/api/query",
+ "date_method": "Reconstructed from arXiv API v1 submission timestamps using the standard 14:00 America/New_York cutoff and known holiday deferrals; listing dates are estimates, not archived daily snapshots. Metadata may reflect later revisions; cross-lists/replacements and moderation delays are not reconstructed."
+}
