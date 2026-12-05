@@ -1,0 +1,57 @@
+name: Backfill arXiv history
+on:
+  workflow_dispatch:
+    inputs:
+      start_date:
+        description: First missing listing date (UTC morning, YYYY-MM-DD)
+        required: true
+        default: '2026-11-02'
+      end_date:
+        description: Last missing listing date (inclusive)
+        required: true
+        default: '2026-12-03'
+  push:
+    branches: [main]
+    paths: ['backfill.py']
+permissions:
+  contents: write
+concurrency:
+  group: arxiv-history-backfill
+  cancel-in-progress: false
+jobs:
+  backfill:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Reconstruct missing listings
+        env:
+          START_DATE: ${{ inputs.start_date || '2026-11-02' }}
+          END_DATE: ${{ inputs.end_date || '2026-12-03' }}
+        run: |
+          python -m py_compile backfill.py
+          python backfill.py --self-test
+          python backfill.py --start "$START_DATE" --end "$END_DATE"
+      - name: Commit new historical files only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- raw/ Arxiv_Daily_Notice/
+          if git diff --cached --quiet; then
+            echo "No missing files to commit."
+            exit 0
+          fi
+          if ! git diff --cached --name-status | awk '$1 != "A" {bad=1} END {exit bad}'; then
+            echo "Refusing to change existing archives."
+            exit 1
+          fi
+          git diff --cached --stat
+          git commit -m "Backfill missing arXiv historical listings"
+          git pull --rebase origin main
+          git push origin HEAD:main
