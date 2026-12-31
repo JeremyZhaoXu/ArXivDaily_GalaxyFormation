@@ -1,4 +1,4 @@
-# Showing new listings for Wednesday, 30 December 2026
+# Showing new listings for Thursday, 31 December 2026
 Auto update Star Formation & Molecular Cloud papers at about 2:30am UTC (10:30am Beijing time) every weekday.
 
 
@@ -14,49 +14,49 @@ Excluded: ['exoplanet', 'protoplanetary', 'brown dwarf', 'standard candle', 'X-r
 
 
 ### Today: 4papers 
-#### Deep Optical Images of Three New Galactic Nebulae: Two Evolved PNe and an Ionized Nebula Around a DO Star
- - **Authors:** Yann Sainty, Julien De Winter, Justin Anderson, Zouhair Benkhaldoun, Robert A. Fesen
- - **Subjects:** Subjects:
-Solar and Stellar Astrophysics (astro-ph.SR)
- - **Arxiv link:** https://arxiv.org/abs/2612.46426
-
- - **Pdf link:** https://arxiv.org/pdf/2612.46426
-
- - **Abstract**
- Deep narrowband surveys are revealing many large, very faint emission nebulae around hot evolved stars. Deciding whether such objects are bona fide evolved planetary nebulae (PNe) or photoionized ambient interstellar gas is a recurring classification problem that must be addressed case by case. We present the first dedicated study of three large nebulae first reported in the Northern Sky Narrowband Survey (NSNS), located in Perseus, Cepheus, and Draco, to establish their nature and characterize their ionizing stars. We obtained deep H$\alpha$ and [O III] images of the three fields (up to 100 hr per field), measured each nebula in the NSNS DR0.2 [O III] and H$\alpha$ data, and analyzed the central stars using Gaia astrometry and photometry (DR3 and DR4), Johnson UBV photometry, GALEX photometry, and blackbody fits to their spectral energy distributions. The Perseus nebula is a 6' [O III]-dominated nebula centered on an 81 kK white dwarf at ~630 pc, implying a 1.1 pc diameter and a kinematic age of ~22 kyr. The Cepheus nebula is a 10' high-excitation nebula centered on a UV-bright compact star ($T_{\rm eff} \gtrsim 60$ kK, $R \approx 0.02$-0.035 $R_\odot$) at ~1 kpc, implying a ~3 pc diameter at the upper end of the known PN size distribution. Both are therefore apparent evolved PNe. In contrast, the Draco nebula, a 22' [O III] nebula around the luminous DO star HS 1830+7209 at 3.8 kpc, would be ~24 pc across, excluding a PN at high confidence if this star is the ionizing source. It is probably ambient halo gas photoionized in situ by the DO star, a smaller analog of the ionized nebulosity around PG 1034+001. Deep imaging combined with Gaia astrometry can classify such nebulae even before spectroscopy. Two of the three objects are apparent evolved PNe awaiting spectroscopic confirmation, while the third is probably a rare example of interstellar gas ionized in situ by a hot evolved star.
-#### JWST reveals a superluminous supernova associated with merger-candidate GRB 241105A at $z=2.681$
- - **Authors:** Yu-Han Mao, Lei Wang, Hao Wang, Hao Zhou, Yun Wang, Zhi-Ping Jin, Stefano Covino, Yi-Zhong Fan, Da-Ming Wei
- - **Subjects:** Subjects:
-High Energy Astrophysical Phenomena (astro-ph.HE)
- - **Arxiv link:** https://arxiv.org/abs/2612.46647
-
- - **Pdf link:** https://arxiv.org/pdf/2612.46647
-
- - **Abstract**
- The short initial spike and extended emission of GRB 241105A resemble the prompt emission of some compact-object merger events. Yet the burst occurred close to the center of a star-forming galaxy at $z=2.681$. We report photometric evidence for an associated superluminous supernova (SN). Subtracting JWST/NIRCam images obtained 318.0 days after the burst from those obtained at 47.4 days reveals a transient in all six filters. The measured flux differences far exceed those predicted by extrapolating the early optical decay. A joint fit to the broadband light curves with a forward-shock model and the Nugent Type Ib/c template indicates that the SN dominates the transient emission at the first JWST epoch. The inferred rest-frame peak absolute magnitude of $M_V\simeq-21.2$ mag is nearly two magnitudes brighter than the median of our GRB-SN sample. Scaling the spectra of SN 1998bw to the JWST flux differences yields a similar estimate. These observations provide compelling evidence for a GRB-associated superluminous SN at high redshift and suggest that massive-star collapse can produce bursts that resemble short GRBs with extended emission.
-#### Topology-aware machine learning of critical-point manifolds in black-hole accretion. I. Bondi and low-angular-momentum flows
- - **Authors:** Samik Mitra, Aniket Nath, Ramananda Santra
- - **Subjects:** Subjects:
-High Energy Astrophysical Phenomena (astro-ph.HE); Instrumentation and Methods for Astrophysics (astro-ph.IM)
- - **Arxiv link:** https://arxiv.org/abs/2612.46950
-
- - **Pdf link:** https://arxiv.org/pdf/2612.46950
-
- - **Abstract**
- Gas accreting onto a black hole normally passes through a sonic point, or through magnetosonic points if the flow is magnetised. In rotating low-angular-momentum flows, the competition between gravity, pressure and centrifugal support can produce several critical points. Finding their number and location is the first step in constructing transonic accretion solutions. We investigate how machine learning can simplify this step using Bondi accretion and 18,000 semi-analytical sub-Keplerian models in a Kerr effective potential. The intersections of the critical-energy curve with the Bernoulli parameter determine the critical radii, while its gradient distinguishes saddle-type and spiral-type (O-type) points. Among seven classification methods, a multilayer perceptron gives the best results. Predicting the number of critical points first and using separate neural networks to estimate the ordered radii of each family recovers the correct number and character, with every radius within 10 per cent of the direct value, for 99.3 per cent of models in three independent catalogues. A single neural network and the finer classical tabulation reach 97.6 and 97.9 per cent, respectively. Additional calculations guided by classifier uncertainty reduce the classification error from 1.11 to 0.43 per cent, compared with 0.99 per cent for random sampling. After training and calibration, predictions from the multilayer perceptron and Extra Trees guide numerical refinement and require 18--21 times fewer critical-energy evaluations than the adopted direct search on the test samples. This approach can be tested in more expensive transonic and transmagnetosonic accretion calculations.
-#### BEES: Ionization and gas dynamics around z~6 quasars with the JWST NIRSpec Integral Field Unit
- - **Authors:** Yuzo Ishikawa, Anna-Christina Eilers, Dominika Durovcikova, Minghao Yue, Fabrizio Arrigoni Battaia, Rebekka Bieri, Laura Blecha
+#### Spatially resolved evidence for localized negative feedback from a low-luminosity AGN
+ - **Authors:** Rogemar A. Riffel
  - **Subjects:** Subjects:
 Astrophysics of Galaxies (astro-ph.GA)
- - **Arxiv link:** https://arxiv.org/abs/2612.47004
+ - **Arxiv link:** https://arxiv.org/abs/2612.47303
 
- - **Pdf link:** https://arxiv.org/pdf/2612.47004
+ - **Pdf link:** https://arxiv.org/pdf/2612.47303
 
  - **Abstract**
- Observations of high-redshift quasars hosting $10^9M_{\odot}$ supermassive black holes (SMBHs) within the first Gyr of cosmic history challenge our understanding of early SMBH and galaxy growth. Using JWST/NIRSpec IFU, we have obtained spatially resolved spectroscopy of five quasars at z~6 that were selected based on their small proximity zone sizes observed in their rest0UV spectra, indicating short quasar lifetimes and thus recent triggering of their quasar activity. In 19 hour observations, we find that the nebular emission - i.e. H$\alpha$, [O III], H$\beta$, [N II], [S II], and [O I] - and gas dynamics vary widely among the targets. Both kinematic and line ratio ionization analyses indicate that the diffuse nebulae mostly trace star-forming gas. The stellar masses inferred from gas-phase metallicities appear to be broadly consistent with the local $M_{BH}$-$M_*$ scaling relation. We do not find any signs of quasar-driven outflows. One quasar, J158-14, shows signs of ordered rotation; this system was found to be much older than the rest of the sample, which are dispersion-dominated. These z~6 quasars appear to reside in star-forming host environments, possibly enabled by the short quasar lifetime and lack of early feedback. These results suggest that the earliest SMBHs can coexist with star-forming host galaxies.
+ A major focus of modern astrophysics is understanding how galaxies stop forming stars and evolve into quiescent systems. Feedback from active galactic nuclei (AGNs), through the coupling of radiation or radiation-driven outflows with the interstellar medium, is widely invoked as a primary quenching mechanism in massive galaxies, although this radiative mode is generally assumed to operate efficiently only in luminous AGNs. However, the mismatch between the short variability timescales of AGN activity ($\sim10^{4}$-$10^{7}$ yr) and the longer timescales traced by star formation indicators ($\sim10^{7}$-$10^{8}$ yr) makes it elusive to directly observe AGN feedback in the act of suppressing star formation. We present spatially resolved evidence for localized suppression of star formation associated with a low-luminosity AGN in the nearby galaxy NGC 4303. Using high-resolution observations from HST, JWST, ALMA, VLT/MUSE, and VLT/SINFONI, we resolve the AGN-associated ionized-gas outflow and the circumnuclear star-forming ring on scales of a few hundred parsecs. We find that the mean H$\alpha$-based star formation rate in the portions of the ring overlapping the projected outflow bicone is 40-45% lower than outside the bicone. This localized reduction is not explained by the observed spatial distribution of extinction, while comparisons with outflow kinematics and gas-excitation diagnostics do not uniquely distinguish between mechanical interaction and the AGN radiation field. These results establish a spatially resolved association between a low-luminosity AGN outflow and reduced circumnuclear star formation, suggesting that localized negative feedback can occur even in relatively weak AGNs. They highlight the potential role of low-luminosity AGNs in regulating star formation in galaxy nuclei and motivate further investigation of how this effect contributes to long-term galaxy evolution.
+#### Rest-UV absorption along the Dn4000 sequence: MgII as a statistical tracer of evolved stellar populations
+ - **Authors:** Cheng Cheng, Jia-sheng Huang, Wei-Jian Guo, Weichen Wang
+ - **Subjects:** Subjects:
+Astrophysics of Galaxies (astro-ph.GA)
+ - **Arxiv link:** https://arxiv.org/abs/2612.48319
+
+ - **Pdf link:** https://arxiv.org/pdf/2612.48319
+
+ - **Abstract**
+ As the 4000 Angstrom break becomes observationally inaccessible for typical optical or near-infrared spectroscopy beyond $z\sim1.5$, identifying reliable rest-UV features is essential for characterizing evolved stellar populations at high redshifts. We aim to establish the rest-frame MgII $\lambda\lambda2796,2803$ absorption doublet as a statistical tracer of evolved stellar populations by calibrating it against standard optical diagnostics. Using galaxy spectroscopy from the Dark Energy Spectroscopic Instrument (DESI) Data Release 1 at $0.4<z<0.8$, we stack galaxies in bins of the optical D$_n$4000 index. We then measure the mean equivalent widths (EWs) of MgII, MgI, and H$\delta$ along the stellar-population sequence. We find that the EWs of MgII and MgI increase monotonically with D$_n$4000, while H$\delta$ varies only mildly along the sequence and lies below the single-burst model predictions. The observed trends are broadly consistent with theoretical stellar population models. Strong rest-UV MgII absorption is therefore a practical population-level indicator of evolved galaxies, although it does not give a precise age for an individual object. The calibration offers a reference for narrow- and medium-band searches for strong MgII absorbers at high redshift.
+#### Constraining the High-mass End of the Stellar Mass Function at $z\sim2$ with a Wide-area Euclid Q1 Sample of Massive Red Galaxies
+ - **Authors:** Cheng Cheng, Jia-sheng Huang, Haojing Yan, Weichen Wang, Yaru Shi
+ - **Subjects:** Subjects:
+Astrophysics of Galaxies (astro-ph.GA)
+ - **Arxiv link:** https://arxiv.org/abs/2612.48320
+
+ - **Pdf link:** https://arxiv.org/pdf/2612.48320
+
+ - **Abstract**
+ We present a study of massive red galaxies at cosmic noon ($z\sim2$) using Euclid Quick Release 1 near-infrared imaging in the North Ecliptic Pole field. A simple $Y-J$ and $J-H$ color selection isolates galaxies whose Balmer/4000 Angstrom break falls between the $Y$ and $J$ bands, targeting the progenitors of today's most massive quiescent systems. Combined with deep optical and mid-infrared data, we construct a stellar mass function over a large cosmological volume, reaching the rare high-mass regime where pencil-beam surveys are limited by small-number statistics and cosmic variance. Our measurements agree well with the massive end of the quiescent stellar mass function from deeper multi-wavelength catalogues, confirming that the simple Euclid selection captures the same dominant population. The wide survey area significantly reduces statistical uncertainties and provides a more robust census of galaxies with {$M_\star \gtrsim 10^{11}\,M_\odot$} at $z\sim2$. Far-infrared detections indicate that dusty star-forming contaminants are not a major concern. A radial neighbor-count analysis further shows that the most massive galaxies ($\log M_\star/M_\odot>11$) have an excess of similarly red neighbor galaxies on halo-like scales ($\lesssim 75$ kpc), suggesting that environmental assembly is already underway at $z\sim2$. These results highlight the power of wide-field space-based near-infrared surveys to bridge the gap between ultra-deep fields and statistically meaningful samples of rare objects. Future Euclid data releases, with complementary ground- and space-based observations, will sharpen constraints on the assembly and quenching of the most massive galaxies at early cosmic times.
+#### The halo streaming model in $f(R)$ gravity -- I. Matter, halo and galaxy clustering
+ - **Authors:** Cheng-Zong Ruan, Baojiu Li
+ - **Subjects:** Subjects:
+Cosmology and Nongalactic Astrophysics (astro-ph.CO)
+ - **Arxiv link:** https://arxiv.org/abs/2612.48482
+
+ - **Pdf link:** https://arxiv.org/pdf/2612.48482
+
+ - **Abstract**
+ This is the first of two papers that build a complete halo streaming model of galaxy clustering in Hu--Sawicki $f(R)$ gravity using ingredients emulated from $N$-body simulations. We present \textsc{haloemu}, Gaussian-process emulators of the matter power spectrum, halo mass function and halo correlation functions as functions of $(\Omega_{\rm m0}, h, n_{\rm s}, S_8, \log|f_{R0}|)$; a companion paper will present the emulators of pairwise velocities. The emulators are trained on the 64 \textsc{DEGRACE}-pilot cosmologies, each run as five $f(R)$ and $\Lambda$CDM pairs with matched initial conditions in a $1024\mathrm{Mpc}/h$ box. By emulating the ratios of statistics to the $\Lambda$CDM counterpart, in which sample variance largely cancels, and then multiplying by a $\Lambda$CDM emulator, we achieve $0.5\%$--$0.6\%$ accuracies for the matter power spectrum and halo mass function. For halo correlation functions, we use one-loop Lagrangian perturbation theory with one emulated linear bias per halo sample for scales above $50\mathrm{Mpc}/h$, and an emulated smooth correction to extend that down to $0.5\mathrm{Mpc}/h$. The emulator prediction has a median accuracy of $0.3\%$ in $\Lambda$CDM and $0.8\%$--$1.0\%$ in $f(R)$ gravity, for pairs of halo samples in the separate range $0.5$--$120\mathrm{Mpc}/h$. Combining these with the velocity emulators from Paper~II, the halo streaming model is found to faithfully recover the truth parameter values of $f(R)$ gravity using galaxy clustering data, when applied to Stage-IV-like mock galaxy catalogues. \textsc{haloemu} is available on \href{this https URL}{GitHub}.
 
 
 by ZhaoXu. 
 
 
-2026-12-30
+2026-12-31
